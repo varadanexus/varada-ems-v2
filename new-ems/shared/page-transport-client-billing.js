@@ -241,7 +241,16 @@ function bindEvents() {
     const billDate = qs("#clientBillingDate")?.value || "";
     if (!transportClientId) return showToast("Client is required.", TOAST_TYPES.ERROR);
     if (!billDate) return showToast("Bill date is required.", TOAST_TYPES.ERROR);
-    await loadEligibleTrips(transportClientId);
+    try {
+      await loadEligibleTrips(transportClientId);
+    } catch (error) {
+      PAGE_STATE.rows = [];
+      PAGE_STATE.selectedTripIds.clear();
+      renderTripRows();
+      syncSelectAll();
+      updatePreview();
+      showToast(error?.message || "Could not load trip rates.", TOAST_TYPES.ERROR);
+    }
   });
 
   qs("#clientBillingType")?.addEventListener("change", () => {
@@ -254,7 +263,7 @@ function bindEvents() {
 
   qs("#clientBillingSelectAll")?.addEventListener("change", (event) => {
     const checked = Boolean(event.target?.checked);
-    PAGE_STATE.selectedTripIds = checked ? new Set(PAGE_STATE.rows.map((row) => String(row.trip_id))) : new Set();
+    PAGE_STATE.selectedTripIds = new Set(checked ? PAGE_STATE.rows.filter(hasBillingRates).map((row) => String(row.trip_id)) : []);
     renderTripRows();
     updatePreview();
   });
@@ -323,8 +332,7 @@ async function loadEligibleTrips(transportClientId) {
   }
   PAGE_STATE.rows = rows;
   PAGE_STATE.selectedTripIds = new Set();
-  const selectAll = qs("#clientBillingSelectAll");
-  if (selectAll) selectAll.checked = false;
+  syncSelectAll();
   renderTripRows();
   updatePreview();
 }
@@ -737,6 +745,10 @@ function closeBillDetailsModal() {
   qs("#clientBillDetailsModal")?.setAttribute("hidden", "hidden");
 }
 
+function hasBillingRates(row) {
+  return row.client_rate_per_mt != null && row.transporter_rate_per_mt != null;
+}
+
 function renderTripRows() {
   const body = qs("#clientBillingTripBody");
   if (!body) return;
@@ -749,14 +761,15 @@ function renderTripRows() {
   body.innerHTML = PAGE_STATE.rows.map((row) => {
     const checked = PAGE_STATE.selectedTripIds.has(String(row.trip_id)) ? "checked" : "";
     return `<tr>
-      <td><input data-trip-check="${row.trip_id}" type="checkbox" ${checked} /></td>
+      <td><input data-trip-check="${row.trip_id}" type="checkbox" ${checked} ${hasBillingRates(row) ? "" : "disabled"} /></td>
       <td>${escapeHtml(row.trip_no || "—")}</td>
       <td>${escapeHtml(row.trip_date || "—")}</td>
       <td>${formatQty(row.quantity_mt)}</td>
-      <td>${formatMoney(row.client_rate_per_mt, 3)}</td>
-      <td>${formatMoney(row.client_gross_amount)}</td>
+      <td>${row.client_rate_per_mt == null ? "Missing client rate" : formatMoney(row.client_rate_per_mt, 3)}
+        ${hasBillingRates(row) ? "" : `<small>${row.transporter_rate_per_mt == null ? "Missing transporter rate. " : ""}Check Rate Master for the trip date, then reload.</small>`}</td>
+      <td>${row.client_gross_amount == null ? "—" : formatMoney(row.client_gross_amount)}</td>
       <td>${formatMoney(row.support_deduction_amount)}</td>
-      <td>${formatMoney(row.client_net_receivable)}</td>
+      <td>${row.client_net_receivable == null ? "—" : formatMoney(row.client_net_receivable)}</td>
     </tr>`;
   }).join("");
   body.querySelectorAll("input[data-trip-check]").forEach((checkbox) => {
@@ -774,7 +787,9 @@ function renderTripRows() {
 function syncSelectAll() {
   const selectAll = qs("#clientBillingSelectAll");
   if (!selectAll) return;
-  selectAll.checked = PAGE_STATE.rows.length > 0 && PAGE_STATE.rows.every((row) => PAGE_STATE.selectedTripIds.has(String(row.trip_id)));
+  const priced = PAGE_STATE.rows.filter(hasBillingRates);
+  selectAll.disabled = priced.length === 0;
+  selectAll.checked = priced.length > 0 && priced.every((row) => PAGE_STATE.selectedTripIds.has(String(row.trip_id)));
 }
 
 async function loadClientPaidExpenses(rows) {
