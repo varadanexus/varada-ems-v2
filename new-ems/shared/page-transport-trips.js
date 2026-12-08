@@ -634,8 +634,8 @@ async function init() {
       <label>Trip Date</label><input data-e="trip_date" type="date" value="${row.trip_date || ""}" ${isCompleted ? "disabled" : ""} />
       <label>Quantity (KG)</label><input data-e="quantity_kg" type="number" min="1" step="1" value="${row.quantity_kg || ""}" ${isCompleted ? "disabled" : ""} />
       <label>Quantity (MT)</label><input data-e="quantity_mt" type="number" step="0.001" value="${row.quantity_mt || ""}" readonly />
-      <label>Client Rate / MT <span id="tripEditClientRateSourceBadge" class="meta-pill" style="background:#fef3c7;color:#92400e;">MANUAL OVERRIDE</span></label><input data-e="client_rate_per_mt" type="number" min="0" step="0.001" value="${row.client_rate_per_mt || ""}" ${isCompleted ? "disabled" : ""} />
-      <label>Transporter Rate / MT <span id="tripEditTransporterRateSourceBadge" class="meta-pill" style="background:#fef3c7;color:#92400e;">MANUAL OVERRIDE</span></label><input data-e="transporter_rate_per_mt" type="number" min="0" step="0.001" value="${row.transporter_rate_per_mt || ""}" ${isCompleted ? "disabled" : ""} />
+      <label>Client Rate / MT <span id="tripEditClientRateSourceBadge" class="meta-pill" style="background:#fef3c7;color:#92400e;">MANUAL OVERRIDE</span></label><input data-e="client_rate_per_mt" type="number" min="0" step="0.001" value="${row.client_rate_per_mt ?? ""}" ${isCompleted ? "disabled" : ""} />
+      <label>Transporter Rate / MT <span id="tripEditTransporterRateSourceBadge" class="meta-pill" style="background:#fef3c7;color:#92400e;">MANUAL OVERRIDE</span></label><input data-e="transporter_rate_per_mt" type="number" min="0" step="0.001" value="${row.transporter_rate_per_mt ?? ""}" ${isCompleted ? "disabled" : ""} />
       <div id="tripEditRateStatus" class="meta-pill" style="grid-column:1/-1;background:#f3f4f6;color:#111827;">Rate status: waiting for trip parameters</div>
       <div id="tripEditFinancialPreview" class="meta-pill" style="grid-column:1/-1;background:#f3f4f6;color:#111827;">Preview: Qty MT 0.000 | Client Gross ₹0.00 | Transporter Gross ₹0.00 | Estimated Margin ₹0.00</div>
       <label>Notes</label><input data-e="notes" value="${row.notes || ""}" />
@@ -811,8 +811,8 @@ async function init() {
           payload.route_id = qs("[data-e='route_id']")?.value || null;
           payload.transport_commodity_id = qs("[data-e='transport_commodity_id']")?.value || null;
           payload.quantity_kg = Number(qs("[data-e='quantity_kg']")?.value || 0);
-          payload.client_rate_per_mt = Number(qs("[data-e='client_rate_per_mt']")?.value || 0);
-          payload.transporter_rate_per_mt = Number(qs("[data-e='transporter_rate_per_mt']")?.value || 0);
+          payload.client_rate_per_mt = qs("[data-e='client_rate_per_mt']")?.value || null;
+          payload.transporter_rate_per_mt = qs("[data-e='transporter_rate_per_mt']")?.value || null;
           payload.client_rate_source = qs("[data-e='client_rate_source']")?.value || "MANUAL_OVERRIDE";
           payload.transporter_rate_source = qs("[data-e='transporter_rate_source']")?.value || "MANUAL_OVERRIDE";
           if (!payload.trip_date || !payload.transport_client_id || !payload.transport_transporter_id || !payload.truck_id || !payload.driver_id || !payload.route_id || !payload.transport_commodity_id) return showToast("Fill required edit fields", TOAST_TYPES.ERROR);
@@ -820,7 +820,7 @@ async function init() {
           if (payload.client_rate_per_mt < 0) return showToast("Client rate must be >= 0", TOAST_TYPES.ERROR);
           if (payload.transporter_rate_per_mt < 0) return showToast("Transporter rate must be >= 0", TOAST_TYPES.ERROR);
           payload.quantity_mt = (payload.quantity_kg / 1000).toFixed(3);
-          if (payload.transporter_rate_per_mt > payload.client_rate_per_mt) {
+          if (Number(payload.transporter_rate_per_mt) > Number(payload.client_rate_per_mt)) {
             showToast("Warning: transporter rate is higher than client rate. This trip will create negative margin.", TOAST_TYPES.WARNING);
           }
           if ((payload.client_rate_per_mt - payload.transporter_rate_per_mt) < 0) {
