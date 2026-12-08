@@ -32,4 +32,3 @@ as $$
          round(qty * rate - deduction, 2)
   from priced where rate is not null order by trip_date, trip_no;
 $$;
-
