@@ -29,6 +29,10 @@ function env(name: string, fallback = "") {
   return Deno.env.get(name) || fallback;
 }
 
+function trimText(value: unknown = "") {
+  return String(value ?? "").trim();
+}
+
 function adminClient() {
   return createClient(env("SUPABASE_URL"), env("SUPABASE_SERVICE_ROLE_KEY"));
 }
