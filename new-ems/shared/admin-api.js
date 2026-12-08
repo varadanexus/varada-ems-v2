@@ -933,7 +933,7 @@ export async function listRateRoutesForCommodity({ divisionId = null, transportC
 export async function listTransportClientBillableTrips({ divisionId = null, transportClientId = null } = {}) {
   if (!divisionId || !transportClientId) return [];
   const client = getSupabaseClient();
-  const { data, error } = await client.rpc("list_transport_client_billable_trips", {
+  const { data, error } = await client.rpc("preview_transport_client_bill_trips", {
     p_division_id: divisionId,
     p_transport_client_id: transportClientId
   });
