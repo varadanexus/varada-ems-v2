@@ -22,6 +22,7 @@ The integration:
 4. Inserts it in `08 � Project control` in the same position.
 5. Leaves the existing iframe `sandbox="allow-scripts allow-modals"`, CSP, authentication, watermark, print/download controls and access checks unchanged.
 6. Stores preview decisions in browser-local storage through a dedicated `vn-brand-preview-state` message. It does not use the live `vnHealthcareExecution` save channel.
+7. Detects an already-integrated permanent document and skips local reinjection, preventing duplicate workspaces after publication.
 
 Local files:
 
@@ -30,7 +31,7 @@ Local files:
 - `assets/international-healthcare-brand-discovery-preview.css`
 - `assets/international-healthcare-brand-discovery-preview.js`
 
-## Permanent integration prepared for approval
+## Permanent integration and candidate review interaction
 
 The release builder is intentionally separate from the local preview:
 
@@ -42,17 +43,18 @@ node scripts/prepare-international-healthcare-brand-discovery-release.cjs `
 
 The builder refuses to run if required navigation markers are missing, duplicated, or already integrated. It creates a new release file and never connects to Supabase.
 
-For the permanent release only, the builder changes the storage adapter from browser-local preview state to `executionState.brandDiscovery` inside the existing `vnHealthcareExecution` persistence channel. This preserves the current per-user protected state model and requires no schema migration.
+For the permanent release, the builder changes the storage adapter from browser-local preview state to `executionState.brandDiscovery` inside the existing `vnHealthcareExecution` persistence channel. This preserves the current per-user protected state model and requires no schema migration.
 
-## Approval sequence
+The master register stays compact. Selecting a candidate name opens an accessible, responsive candidate-detail modal containing the complete research record, weighted researcher and management scoring, comparison bars, nine identity previews, decision actions, comments and decision history.
 
-1. Export or obtain the then-current remote `document_html` again; do not reuse version 30 if a newer version exists.
-2. Save the unmodified export as a release backup.
-3. Run the release builder against that exact export.
-4. Repeat syntax, navigation, mobile, presentation, persistence and sandbox regression tests.
-5. Review the generated HTML diff and candidate-state payload.
-6. Only after explicit approval, publish through the existing DPR administrator upload flow so its normal versioning and audit controls remain authoritative.
-7. Confirm the new remote version, reopen as administrator and contributor, and verify save/reload behavior.
+## Published release record
 
-No GitHub push, git commit, Supabase write, deployment or production publication is part of the local implementation.
+- Published through the existing protected DPR administrator upload flow on 12 December 2026.
+- Supabase document version: `31`.
+- Stored document length: `687,492` characters.
+- Permanent marker: present.
+- Verified permanent workspace definitions: one page title and one `masterPage()` definition.
+- Verified navigation: 86 workspaces total and 14 workspaces under Project control.
+- Verified candidate modal: 33 record fields, 9 weighted criteria, 9 identity previews and 7 decision actions.
+- Verified desktop and 390 px mobile layouts without horizontal overflow.
 
