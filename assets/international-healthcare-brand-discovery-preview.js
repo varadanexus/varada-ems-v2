@@ -60,16 +60,125 @@
   const blankScores=()=>Object.fromEntries(criteria.map(([key])=>[key,0]));
   const scoreSeed=(values={})=>Object.assign(blankScores(),values);
   const DOMAIN_CHECK_DATE='2026-12-12',DOMAIN_SOURCE='Namecheap real-time domain availability check';
-  function buildSeedCandidate({id,brandName,pronunciation,syllables,meaning,tagline,commercialUsage,advantages,disadvantages,researchNotes='',researcherScores={}}){
+  const EXPANDED_COM_AVAILABLE=new Set(['livarena','lexavie','vayentra','saanvia']);
+  const EXPANDED_IN_AVAILABLE=new Set(['livanta','luminexia','liorava','lenovara','lusoria','livarena','lexavie','lunavell','virelia','vayentra','veravie','velesa','reliora','relyvia','raviona','reavon','rivenor','ryvanta','resovia','nurevia','nerovia','novelya','nurenta','navelia','nevala','solivara','seriora','serevia','saanvia','seliora','sorenta','solenya','suravia','sorevia','synara','senuvia','solviera','seranex','selavon','luviora','loravena','lumavie','livenor','lioraen','vireluna','velavie','vayonis','vitarelle','relavie','rovevia','revanel','nuvarelle','neovira','navaren','noviora']);
+  function buildSeedCandidate({id,brandName,pronunciation,syllables,meaning,tagline,commercialUsage,advantages,disadvantages,researchNotes='',researcherScores={},acronym='',origin='Invented / contemporary',domainStatus='Available',indiaDomainStatus='Available'}){
     const slugName=brandName.toLowerCase();return{
-      id,brandName,pronunciation,letters:brandName.replace(/[^a-z]/gi,'').length,syllables,meaning,acronym:'',origin:'Invented / contemporary',tagline,
-      domain:slugName+'.com',domainStatus:'Available',registrar:'Namecheap',price:12.08,currency:'USD',premiumDomain:'Unknown',domainVerificationDate:DOMAIN_CHECK_DATE,domainVerificationSource:DOMAIN_SOURCE,acceptablePrice:false,
-      indiaDomain:slugName+'.in',indiaDomainStatus:'Available',indiaRegistrar:'Namecheap',indiaPrice:9.98,indiaCurrency:'USD',indiaPremiumDomain:'Unknown',indiaDomainVerificationDate:DOMAIN_CHECK_DATE,indiaDomainVerificationSource:DOMAIN_SOURCE,
+      id,brandName,pronunciation,letters:brandName.replace(/[^a-z]/gi,'').length,syllables,meaning,acronym,origin,tagline,
+      domain:slugName+'.com',domainStatus,registrar:'Namecheap',price:domainStatus==='Available'?12.08:'',currency:'USD',premiumDomain:'Unknown',domainVerificationDate:DOMAIN_CHECK_DATE,domainVerificationSource:DOMAIN_SOURCE,acceptablePrice:false,
+      indiaDomain:slugName+'.in',indiaDomainStatus,indiaRegistrar:'Namecheap',indiaPrice:indiaDomainStatus==='Available'?9.98:'',indiaCurrency:'USD',indiaPremiumDomain:'Unknown',indiaDomainVerificationDate:DOMAIN_CHECK_DATE,indiaDomainVerificationSource:DOMAIN_SOURCE,
       commercialUsage,indianTm:'Pending research',wipoTm:'Pending research',usptoTm:'Pending research',euipoTm:'Pending research',ukTm:'Pending research',tmClasses:'9, 35, 39, 42, 43, 44 (working scope)',
-      linguisticConcerns:'Screen native-speaker interpretation and phonetic similarity in priority markets before approval.',advantages,disadvantages,researchNotes:(researchNotes?researchNotes+' ':'')+'Both exact domains were available at the recorded check; availability and pricing can change. No trademark clearance is claimed.',
+      linguisticConcerns:'Screen native-speaker interpretation and phonetic similarity in priority markets before approval.',advantages,disadvantages,researchNotes:(researchNotes?researchNotes+' ':'')+'Exact .com: '+domainStatus+'. Exact .in: '+indiaDomainStatus+' at the recorded check; availability and pricing can change. No trademark clearance is claimed.',
       managementFeedback:'',candidateStatus:'Awaiting review',dateAdded:DOMAIN_CHECK_DATE,lastUpdated:nowStamp(),comments:[],decisions:[],scores:{researcher:scoreSeed(researcherScores),management:blankScores()}
     }
   }
+  const EXPANDED_TAGLINES={L:'Lighting the way to trusted care.',V:'A clearer way to care.',R:'Your route to better care.',N:'A new standard for care journeys.',S:'Seamless care, wherever you are.'};
+  const expandedCandidateData=[
+    {n:'Lumivara',p:'loo-mee-vah-rah',s:4,m:'A coined blend of lumen, meaning light, and vara, suggesting choice or blessing: clearer healthcare choices.'},
+    {n:'Liforia',p:'lye-for-ee-ah',s:4,m:'Life combined with euphoria: renewed confidence and optimism through a supported care journey.'},
+    {n:'Livanta',p:'lee-vahn-tah',s:3,m:'Life blended with avant, meaning forward: progressive international patient coordination.',a:'Linked International Value, Access, Navigation, Treatment and Assistance.'},
+    {n:'Luminexia',p:'loo-mee-nek-see-ah',s:5,m:'Lumen plus nexus: an illuminated connection between patients, hospitals and care pathways.'},
+    {n:'Lucentra',p:'loo-sen-trah',s:3,m:'Lucid plus centre: a clear, dependable centre for healthcare navigation.'},
+    {n:'Liorava',p:'lee-or-ah-vah',s:4,m:'Inspired by light and via, a pathway: guidance through complex cross-border care.'},
+    {n:'Leviora',p:'leh-vee-or-ah',s:4,m:'Inspired by Latin levare, to lift or ease: reducing the burden of healthcare coordination.'},
+    {n:'Lumevia',p:'loo-meh-vee-ah',s:4,m:'Lumen plus via: a well-lit route through hospitals, travel and recovery planning.'},
+    {n:'Lenovara',p:'leh-no-vah-rah',s:4,m:'A coined story of a new lens and better choices: seeing the right care path clearly.'},
+    {n:'Lusoria',p:'loo-sor-ee-ah',s:4,m:'Inspired by lux, light, with a calm institutional ending: clarity with reassurance.'},
+    {n:'Lumera',p:'loo-meh-rah',s:3,m:'Lumen plus era: a new era of transparent international healthcare coordination.'},
+    {n:'Livenza',p:'lee-ven-zah',s:3,m:'Life with a forward-moving cadence: energy, recovery and confident progress.'},
+    {n:'Livarena',p:'lee-vah-reh-nah',s:4,m:'Life plus arena: one coordinated environment for the complete international patient journey.'},
+    {n:'Lexavie',p:'leks-ah-vee',s:3,m:'Lex, suggesting order, plus la vie, life: structured coordination centred on life.'},
+    {n:'Lunavell',p:'loo-nah-vel',s:3,m:'Luna plus well: calm, reassuring support and wellness across every stage.'},
+    {n:'Luviora',p:'loo-vee-or-ah',s:4,m:'Love, via and aura combined: compassionate guidance with a premium international character.'},
+    {n:'Loravena',p:'lor-ah-veh-nah',s:4,m:'A coined blend suggesting lore, trust and avenue: informed guidance along the care route.'},
+    {n:'Lumavie',p:'loo-mah-vee',s:3,m:'Lumen plus la vie, life: bringing clarity to important healthcare decisions.'},
+    {n:'Livenor',p:'lee-veh-nor',s:3,m:'Life plus north: a dependable compass for international patients and families.'},
+    {n:'Lioraen',p:'lee-or-ayn',s:3,m:'Inspired by Lior, associated with light, and aeon: enduring guidance and trust.'},
+
+    {n:'Virelia',p:'vih-reh-lee-ah',s:4,m:'Vitality blended with reliability: dependable support for better-health journeys.'},
+    {n:'Valiora',p:'vah-lee-or-ah',s:4,m:'Value plus aurora: a new dawn of accountable, patient-centred coordination.'},
+    {n:'Veyora',p:'vay-or-ah',s:3,m:'Way plus aurora: a brighter pathway to trusted hospitals and treatment.'},
+    {n:'Velmora',p:'vel-mor-ah',s:3,m:'A calm coined name suggesting protection, momentum and a premium service layer.'},
+    {n:'Vitanza',p:'vee-tahn-zah',s:3,m:'Latin vita, life, blended with advance: moving life and care forward.'},
+    {n:'Veridia',p:'veh-ri-dee-ah',s:4,m:'Verity plus dia, day: truth, transparency and a better day in healthcare.'},
+    {n:'Vireva',p:'vih-reh-vah',s:3,m:'Vitality plus revive: renewed health confidence through coordinated access.'},
+    {n:'Vayentra',p:'vay-en-trah',s:3,m:'Way plus entry: the trusted entry point to an international healthcare network.'},
+    {n:'Veliora',p:'veh-lee-or-ah',s:4,m:'Velocity and light combined: timely coordination with clarity.'},
+    {n:'Vionara',p:'vee-oh-nah-rah',s:4,m:'Via plus onward: a composed, forward-looking journey through care.'},
+    {n:'Veravie',p:'veh-rah-vee',s:3,m:'Latin vera, true, plus French vie, life: true support for life and health.'},
+    {n:'Velesa',p:'veh-leh-sah',s:3,m:'Velocity plus ease: faster coordination without losing the human touch.'},
+    {n:'Varenza',p:'vah-ren-zah',s:3,m:'A coined institutional name suggesting valued care, resilience and progress.'},
+    {n:'Visentra',p:'vih-sen-trah',s:3,m:'Vision plus centre: one clear centre for decisions, evidence and coordination.'},
+    {n:'Vireon',p:'vih-ree-on',s:3,m:'Vitality plus eon: enduring health partnership with international reach.'},
+    {n:'Vireluna',p:'vih-reh-loo-nah',s:4,m:'Vitality plus luna: capable healthcare coordination delivered with calm.'},
+    {n:'Velavie',p:'veh-lah-vee',s:3,m:'Velocity plus la vie, life: timely access designed around the patient.'},
+    {n:'Vayonis',p:'vay-oh-nis',s:3,m:'Voyage plus a modern institutional ending: care that travels with the patient.'},
+    {n:'Veranova',p:'veh-rah-no-vah',s:4,m:'Vera, truth, plus nova, new: a transparent new model for care journeys.'},
+    {n:'Vitarelle',p:'vee-tah-rel',s:3,m:'Vita, life, with a refined caring cadence: premium assistance centred on wellbeing.'},
+
+    {n:'Reviora',p:'reh-vee-or-ah',s:4,m:'Revive plus aura: renewed confidence around every healthcare decision.'},
+    {n:'Reliora',p:'reh-lee-or-ah',s:4,m:'Relief plus light: reassurance and clarity for patients and families.'},
+    {n:'Rovea',p:'roh-vee-ah',s:3,m:'Route plus via: a simple, memorable story of finding the right care path.'},
+    {n:'Relyvia',p:'reh-lye-vee-ah',s:4,m:'Rely plus via: a dependable route through cross-border healthcare.'},
+    {n:'Raviona',p:'rah-vee-oh-nah',s:4,m:'Inspired by ravi, sun, and onward movement: warmth, clarity and progress.'},
+    {n:'Rivenza',p:'rih-ven-zah',s:3,m:'River plus advance: a smooth, continuously coordinated patient journey.'},
+    {n:'Rosavia',p:'roh-zah-vee-ah',s:4,m:'Rosa plus via: compassionate care delivered through a graceful pathway.'},
+    {n:'Renara',p:'reh-nah-rah',s:3,m:'Renewal with a calm institutional form: helping patients begin again.'},
+    {n:'Reavon',p:'ree-ah-von',s:3,m:'Reach plus onward: extending trusted healthcare access across borders.'},
+    {n:'Rivenor',p:'rih-veh-nor',s:3,m:'River plus north: a steady flow guided by a dependable compass.'},
+    {n:'Revalis',p:'reh-vah-lis',s:3,m:'Renewal plus value: better outcomes supported by accountable coordination.'},
+    {n:'Riora',p:'ree-or-ah',s:3,m:'River and aura associations: a calm, fluid path through healthcare.'},
+    {n:'Ryvanta',p:'rye-vahn-tah',s:3,m:'Rise plus avant: forward movement from illness toward recovery.'},
+    {n:'Resovia',p:'reh-soh-vee-ah',s:4,m:'Resolve plus via: solving complexity along the patient pathway.'},
+    {n:'Rovella',p:'roh-vel-ah',s:3,m:'Route plus well: a polished name for guided healthcare access.'},
+    {n:'Relavie',p:'reh-lah-vee',s:3,m:'Relief plus la vie, life: compassionate navigation when it matters most.'},
+    {n:'Rovevia',p:'roh-veh-vee-ah',s:4,m:'Rove plus via: international mobility supported by one coordinated route.'},
+    {n:'Renastra',p:'reh-nah-strah',s:3,m:'Renew plus astra, stars: a confident new direction for the care journey.'},
+    {n:'Raviora',p:'rah-vee-or-ah',s:4,m:'Ravi, sun, plus aura: warm, reassuring coordination with a premium tone.'},
+    {n:'Revanel',p:'reh-vah-nel',s:3,m:'Revive plus channel: one managed channel connecting patients and providers.'},
+
+    {n:'Nuviora',p:'new-vee-or-ah',s:4,m:'New plus via and aura: a fresh, confident route to care.'},
+    {n:'Nevara',p:'neh-vah-rah',s:3,m:'New plus vara, choice or blessing: better choices for important treatment decisions.'},
+    {n:'Novelia',p:'noh-veh-lee-ah',s:4,m:'Novel plus a soft institutional ending: a new approach to international patient support.'},
+    {n:'Nurevia',p:'nur-eh-vee-ah',s:4,m:'Nurture plus via: a caring route through treatment and recovery.'},
+    {n:'Naviora',p:'nah-vee-or-ah',s:4,m:'Navigate plus aura: confident guidance around every clinical and travel step.'},
+    {n:'Neoriva',p:'nee-oh-ree-vah',s:4,m:'Neo, new, plus river: a renewed, flowing model of coordination.'},
+    {n:'Nivella',p:'nih-vel-ah',s:3,m:'New plus vela, sail: guided movement across borders toward care.'},
+    {n:'Novanta',p:'noh-vahn-tah',s:3,m:'Nova plus avant: a progressive new standard for patient journeys.'},
+    {n:'Nexora',p:'nek-sor-ah',s:3,m:'Nexus plus aura: a connected international healthcare ecosystem.',a:'Networked Excellence for Cross-border Organisation, Referral and Assistance.'},
+    {n:'Nerovia',p:'neh-roh-vee-ah',s:4,m:'New route plus via: a clearly managed path to the right provider.'},
+    {n:'Novelya',p:'noh-vel-yah',s:3,m:'Novelty expressed in a warm, human form: modern care with empathy.'},
+    {n:'Nurenta',p:'new-ren-tah',s:3,m:'Nurture plus entire: whole-journey assistance from enquiry through recovery.'},
+    {n:'Navelia',p:'nah-veh-lee-ah',s:4,m:'Navigate plus a graceful institutional form: direction with reassurance.'},
+    {n:'Nuvanta',p:'new-vahn-tah',s:3,m:'New plus avant: forward-looking healthcare access and coordination.'},
+    {n:'Nevala',p:'neh-vah-lah',s:3,m:'New value and calm associations: a composed, service-led healthcare brand.'},
+    {n:'Nuvarelle',p:'new-vah-rel',s:3,m:'New plus care with a refined ending: contemporary, premium patient assistance.'},
+    {n:'Neovira',p:'nee-oh-vee-rah',s:4,m:'Neo plus vitality: new energy and confidence through coordinated care.'},
+    {n:'Nurelia',p:'new-reh-lee-ah',s:4,m:'Nurture plus reliability: caring assistance patients can depend on.'},
+    {n:'Navaren',p:'nah-vah-ren',s:3,m:'Navigation plus care: an institutional name for guided international treatment.'},
+    {n:'Noviora',p:'noh-vee-or-ah',s:4,m:'Nova plus via and aura: a brighter new pathway to healthcare.'},
+
+    {n:'Solivara',p:'soh-lee-vah-rah',s:4,m:'Sol, sun, plus life and vara: warm guidance and better care choices.'},
+    {n:'Seriora',p:'seh-ree-or-ah',s:4,m:'Serenity plus aura: calm confidence throughout the care journey.'},
+    {n:'Senvora',p:'sen-vor-ah',s:3,m:'Sense plus forward: informed decisions and steady progress.'},
+    {n:'Saluvia',p:'sah-loo-vee-ah',s:4,m:'Latin salus, health, plus via: a pathway to health and wellbeing.'},
+    {n:'Seviora',p:'seh-vee-or-ah',s:4,m:'Service plus via and aura: premium coordination with a human touch.'},
+    {n:'Serevia',p:'seh-reh-vee-ah',s:4,m:'Serenity plus via: a calmer route through complex healthcare.'},
+    {n:'Saanvia',p:'sahn-vee-ah',s:3,m:'A soft South Asian-inspired coined form joined with via, suggesting an approachable care pathway.'},
+    {n:'Seliora',p:'seh-lee-or-ah',s:4,m:'Serenity plus light: reassurance supported by clear information.'},
+    {n:'Sorenta',p:'soh-ren-tah',s:3,m:'Solace plus orientation: comfort together with dependable direction.'},
+    {n:'Solenya',p:'soh-len-yah',s:3,m:'Solace plus new beginnings: compassionate support for a better next chapter.'},
+    {n:'Suravia',p:'soo-rah-vee-ah',s:4,m:'Sure plus via: a confident, well-managed route to care.'},
+    {n:'Saviora',p:'sah-vee-or-ah',s:4,m:'Safe plus via and aura: protection, guidance and reassurance.'},
+    {n:'Serenza',p:'seh-ren-zah',s:3,m:'Serene plus a forward cadence: calm coordination with momentum.'},
+    {n:'Sorevia',p:'soh-reh-vee-ah',s:4,m:'Solace and recovery plus via: support along the road to recovery.'},
+    {n:'Synara',p:'sye-nah-rah',s:3,m:'Synergy plus care: patients, hospitals and coordinators working as one.'},
+    {n:'Senuvia',p:'seh-new-vee-ah',s:4,m:'Serene plus new and via: a calmer new way to navigate care.',a:'Seamless End-to-end Navigation for Unified Virtual and International Assistance.'},
+    {n:'Solviera',p:'sol-vee-eh-rah',s:4,m:'Solve plus via: practical resolution of complex healthcare logistics.'},
+    {n:'Seranex',p:'seh-rah-neks',s:3,m:'Serene plus nexus: a calm connection to an international care network.'},
+    {n:'Selavon',p:'seh-lah-von',s:3,m:'Service plus elevation and onward movement: raising the standard of support.'},
+    {n:'Suviora',p:'soo-vee-or-ah',s:4,m:'Support plus via and aura: dependable assistance across every stage.'}
+  ];
   const seedCandidates=[
     buildSeedCandidate({id:'VN-BR-0001',brandName:'Neovah',pronunciation:'nee-oh-vah',syllables:3,meaning:'A modern, internationally pronounceable working candidate with a sense of newness and forward care.',tagline:'Care beyond borders',commercialUsage:'Complete company, healthcare, app-store and broader public-web screening before advancement.',advantages:'Short, visually balanced and easy to convert into a corporate wordmark.',disadvantages:'Meaning is not self-evident and requires a clear brand story.',researcherScores:{memorability:4,pronunciation:4.2,spelling:3.8,premium:4,corporate:3.8,compassion:3.7,distinctiveness:4.1,scalability:4,healthcare:2.8}}),
     buildSeedCandidate({id:'VN-BR-0002',brandName:'Truaven',pronunciation:'troo-ay-ven',syllables:3,meaning:'A coined blend inspired by true and avenue: a reliable route to better healthcare.',tagline:'A trusted way forward.',commercialUsage:'A surname-variant listing surfaced in preliminary public-web screening; no obvious exact healthcare business was identified.',advantages:'Signals trust and a guided healthcare pathway with an institutional sound.',disadvantages:'Spelling may be heard as Trueaven and three-syllable recall needs testing.',researchNotes:'Prior screening source: namesdir.com/S_Turaven.'}),
@@ -79,15 +188,16 @@
     buildSeedCandidate({id:'VN-BR-0006',brandName:'Seravay',pronunciation:'seh-ra-vay',syllables:3,meaning:'A coined name inspired by serenity and forward movement.',tagline:'Confidence in every step.',commercialUsage:'Existing surname usage surfaced in preliminary public-web screening.',advantages:'Calm, premium sound suited to coordinated international care.',disadvantages:'Final spelling and three-syllable recall need testing.',researchNotes:'Prior screening source: forebears.io/surnames/seraviy.'}),
     buildSeedCandidate({id:'VN-BR-0007',brandName:'Merivow',pronunciation:'meh-ri-vow',syllables:3,meaning:'A coined blend inspired by merit and a commitment to patients.',tagline:'Committed to better care.',commercialUsage:'Limited preliminary web queries did not surface a clear exact healthcare match.',advantages:'Conveys merit, commitment and a formal service promise.',disadvantages:'The vow-based construction may feel artificial or less corporate to some audiences.'}),
     buildSeedCandidate({id:'VN-BR-0008',brandName:'Avowus',pronunciation:'a-vow-us',syllables:3,meaning:'Inspired by avow, meaning to declare openly; a creative story of transparent patient support.',tagline:'Care with conviction.',commercialUsage:'No clear exact healthcare business surfaced in limited preliminary public-web results.',advantages:'Strong transparency and accountability story.',disadvantages:'Pronunciation and word separation may be ambiguous.'}),
-    buildSeedCandidate({id:'VN-BR-0009',brandName:'Ravaren',pronunciation:'ra-va-ren',syllables:3,meaning:'An invented institutional name with a calm, measured rhythm.',tagline:'Healthcare with humanity.',commercialUsage:'Exact fictional uses surfaced; no healthcare conflict was established, but distinctiveness needs further review.',advantages:'Balanced, formal and adaptable to a corporate identity.',disadvantages:'Fictional usage and three-syllable recall require testing.',researchNotes:'Prior screening source: worldanvil.com/w/raveran-jaydedeyes/a/ravaren-empire-article.'})
+    buildSeedCandidate({id:'VN-BR-0009',brandName:'Ravaren',pronunciation:'ra-va-ren',syllables:3,meaning:'An invented institutional name with a calm, measured rhythm.',tagline:'Healthcare with humanity.',commercialUsage:'Exact fictional uses surfaced; no healthcare conflict was established, but distinctiveness needs further review.',advantages:'Balanced, formal and adaptable to a corporate identity.',disadvantages:'Fictional usage and three-syllable recall require testing.',researchNotes:'Prior screening source: worldanvil.com/w/raveran-jaydedeyes/a/ravaren-empire-article.'}),
+    ...expandedCandidateData.map((item,index)=>{const key=item.n.toLowerCase(),com=EXPANDED_COM_AVAILABLE.has(key),india=EXPANDED_IN_AVAILABLE.has(key);return buildSeedCandidate({id:'VN-BR-'+String(index+10).padStart(4,'0'),brandName:item.n,pronunciation:item.p,syllables:item.s,meaning:item.m,acronym:item.a||'',origin:item.o||'Invented / contemporary',tagline:EXPANDED_TAGLINES[item.n[0]],domainStatus:com?'Available':'Unavailable',indiaDomainStatus:india?'Available':'Unavailable',commercialUsage:'Preliminary creative candidate. Exact-name company, healthcare, app-store and broader public-web usage screening remains pending.',advantages:'Purposeful international-healthcare story, corporate wordmark potential and a pronounceable structure for management testing.',disadvantages:com?'Consumer pronunciation, spelling and linguistic testing are still required before advancement.':'Exact .com was unavailable at the recorded check, so the candidate is retained as a creative reference but is excluded by the current eligibility gate.'})})
   ];
   const seedCandidate=seedCandidates[0];
 
   const incoming=window.__VN_BRAND_DISCOVERY_PREVIEW_SEED__||{};
-  const SEED_REVISION=2;
+  const SEED_REVISION=3;
   const state={
     candidates:Array.isArray(incoming.candidates)&&incoming.candidates.length?incoming.candidates:[],seedRevision:Number(incoming.seedRevision)||0,
-    view:incoming.view||'cards',search:'',status:'Active recommendations',domain:'All domain states',sort:incoming.sort||'rank',activeId:incoming.activeId||'',
+    view:incoming.view||'cards',search:'',status:'Active recommendations',initial:'All initials',domain:'All domain states',sort:incoming.sort||'rank',activeId:incoming.activeId||'',
     previousRanks:incoming.previousRanks||{},selectedId:'',modal:'',rejectionAction:'',rejectionId:''
   };
   if(state.seedRevision<SEED_REVISION){
@@ -138,6 +248,7 @@
       <div class="bd-dashboard" id="bdDashboard"></div>
       <div class="bd-toolbar">
         <input id="bdSearch" type="search" placeholder="Search name, meaning, domain, notes or candidate ID" aria-label="Search naming candidates">
+        <select id="bdInitialFilter" aria-label="Filter by starting letter"><option>All initials</option><option>L</option><option>V</option><option>R</option><option>N</option><option>S</option><option>Other</option></select>
         <select id="bdStatusFilter" aria-label="Filter by candidate status"></select>
         <select id="bdDomainFilter" aria-label="Filter by domain status"></select>
         <select id="bdSort" aria-label="Sort naming candidates"><option value="rank">Highest score</option><option value="name">Brand name A-Z</option><option value="updated">Recently updated</option><option value="added">Recently added</option></select>
@@ -165,7 +276,8 @@
     const query=state.search.toLowerCase();let list=state.candidates.filter(candidate=>{
       const haystack=[candidate.id,candidate.brandName,candidate.pronunciation,candidate.meaning,candidate.domain,candidate.indiaDomain,candidate.researchNotes,candidate.managementFeedback,candidate.candidateStatus].join(' ').toLowerCase();
       const active=!['Not interested','Rejected permanently'].includes(candidate.candidateStatus);
-      return(!query||haystack.includes(query))&&(state.status==='All statuses'||(state.status==='Active recommendations'&&active)||candidate.candidateStatus===state.status)&&(state.domain==='All domain states'||candidate.domainStatus===state.domain);
+      const initial=String(candidate.brandName||'').charAt(0).toUpperCase(),initialMatch=state.initial==='All initials'||(state.initial==='Other'?!['L','V','R','N','S'].includes(initial):initial===state.initial);
+      return(!query||haystack.includes(query))&&initialMatch&&(state.status==='All statuses'||(state.status==='Active recommendations'&&active)||candidate.candidateStatus===state.status)&&(state.domain==='All domain states'||candidate.domainStatus===state.domain);
     });
     list.sort((a,b)=>state.sort==='name'?a.brandName.localeCompare(b.brandName):state.sort==='updated'?String(b.lastUpdated).localeCompare(String(a.lastUpdated)):state.sort==='added'?String(b.dateAdded).localeCompare(String(a.dateAdded)):score(b)-score(a));
     return list;
@@ -240,12 +352,12 @@
     const fields=detailFields.map(([key,label])=>[key,label]),rows=[fields.map(([,label])=>label),...state.candidates.map(candidate=>fields.map(([key])=>key==='price'?money(candidate):key==='indiaPrice'?indiaMoney(candidate):candidate[key]??''))];
     const csv=rows.map(row=>row.map(value=>'"'+String(value).replace(/"/g,'""')+'"').join(',')).join('\r\n'),url=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'})),link=document.createElement('a');link.href=url;link.download='Varada_Nexus_Brand_Naming_Register_'+nowDate()+'.csv';link.click();setTimeout(()=>URL.revokeObjectURL(url),500);
   }
-  function resetPreview(){if(!confirm('Reset all browser-local Brand Discovery preview data to the initial candidate?'))return;state.candidates=[JSON.parse(JSON.stringify(seedCandidate))];state.activeId=state.candidates[0].id;state.previousRanks={};persist();renderAll()}
+  function resetPreview(){if(!confirm('Reset all browser-local Brand Discovery preview data to the complete researched candidate bank?'))return;state.candidates=seedCandidates.map(candidate=>JSON.parse(JSON.stringify(candidate)));state.seedRevision=SEED_REVISION;state.activeId=state.candidates[0].id;state.previousRanks={};persist();renderAll()}
 
   root.innerHTML=shell();
-  const statusFilter=document.getElementById('bdStatusFilter'),domainFilter=document.getElementById('bdDomainFilter');
-  statusFilter.innerHTML='<option>Active recommendations</option><option>All statuses</option>'+candidateStatuses.map(value=>`<option>${value}</option>`).join('');statusFilter.value=state.status;domainFilter.setAttribute('aria-label','Filter by .com domain status');domainFilter.innerHTML='<option>All domain states</option>'+domainStatuses.map(value=>`<option>${value}</option>`).join('');document.getElementById('bdSort').value=state.sort;
-  document.getElementById('bdSearch').addEventListener('input',event=>{state.search=event.target.value.trim();renderRegister()});statusFilter.addEventListener('change',event=>{state.status=event.target.value;renderRegister()});domainFilter.addEventListener('change',event=>{state.domain=event.target.value;renderRegister()});document.getElementById('bdSort').addEventListener('change',event=>{state.sort=event.target.value;persist();renderRegister()});
+  const initialFilter=document.getElementById('bdInitialFilter'),statusFilter=document.getElementById('bdStatusFilter'),domainFilter=document.getElementById('bdDomainFilter');
+  initialFilter.value=state.initial;statusFilter.innerHTML='<option>Active recommendations</option><option>All statuses</option>'+candidateStatuses.map(value=>`<option>${value}</option>`).join('');statusFilter.value=state.status;domainFilter.setAttribute('aria-label','Filter by .com domain status');domainFilter.innerHTML='<option>All domain states</option>'+domainStatuses.map(value=>`<option>${value}</option>`).join('');document.getElementById('bdSort').value=state.sort;
+  document.getElementById('bdSearch').addEventListener('input',event=>{state.search=event.target.value.trim();renderRegister()});initialFilter.addEventListener('change',event=>{state.initial=event.target.value;renderRegister()});statusFilter.addEventListener('change',event=>{state.status=event.target.value;renderRegister()});domainFilter.addEventListener('change',event=>{state.domain=event.target.value;renderRegister()});document.getElementById('bdSort').addEventListener('change',event=>{state.sort=event.target.value;persist();renderRegister()});
   root.addEventListener('input',event=>{if(!event.target.matches('[data-score-role]'))return;const candidate=activeCandidate();if(!candidate)return;captureRanks();candidate.scores[event.target.dataset.scoreRole][event.target.dataset.scoreKey]=Number(event.target.value);stampCandidate(candidate);event.target.nextElementSibling.value=Number(event.target.value).toFixed(1);persist();document.querySelectorAll('[data-live-score-total]').forEach(node=>node.textContent=score(candidate).toFixed(1));document.querySelectorAll('[data-live-researcher]').forEach(node=>node.textContent=ratingTotal(candidate,'researcher').toFixed(1));document.querySelectorAll('[data-live-management]').forEach(node=>node.textContent=ratingTotal(candidate,'management').toFixed(1));const hasManagement=criteria.some(([key])=>Number(candidate.scores.management[key])>0);criteria.forEach(([key])=>{const researcher=Number(candidate.scores.researcher[key])||0,management=Number(candidate.scores.management[key])||0,value=hasManagement?(researcher+management)/2:researcher,bar=document.querySelector(`[data-score-bar="${key}"]`);if(bar){bar.querySelector('i').style.width=Math.max(0,Math.min(5,value))/5*100+'%';bar.querySelector('b').textContent=value.toFixed(1)}});renderRegister()});
   document.addEventListener('click',event=>{
     const view=event.target.closest('[data-bd-view]');if(view){state.view=view.dataset.bdView;persist();renderRegister();return}
