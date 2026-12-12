@@ -62,6 +62,8 @@
   const DOMAIN_CHECK_DATE='2026-12-12',DOMAIN_SOURCE='Namecheap real-time domain availability check';
   const EXPANDED_COM_AVAILABLE=new Set(['livarena','lexavie','vayentra','saanvia']);
   const EXPANDED_IN_AVAILABLE=new Set(['livanta','luminexia','liorava','lenovara','lusoria','livarena','lexavie','lunavell','virelia','vayentra','veravie','velesa','reliora','relyvia','raviona','reavon','rivenor','ryvanta','resovia','nurevia','nerovia','novelya','nurenta','navelia','nevala','solivara','seriora','serevia','saanvia','seliora','sorenta','solenya','suravia','sorevia','synara','senuvia','solviera','seranex','selavon','luviora','loravena','lumavie','livenor','lioraen','vireluna','velavie','vayonis','vitarelle','relavie','rovevia','revanel','nuvarelle','neovira','navaren','noviora']);
+  const SECOND_COM_AVAILABLE=new Set(['lioranexa','levantoria','lucenvara','lumezoria','lifavanta','lorenzavia','luminorelle','livoresta','lusivanta','lenovielle','lucaviora','livenastra','loravienta','levonaria','luseravia','liorenova','laventira','vionastra','valenovia','virecenta','valioraen','virevania','vayorenta','rovenaria','renasovia','revialume','raveliora','rivenastra','relanovia','ravioren','relycenta','revonaria','rioranexa','rovianelle','revaliora','nuvacenta','nurenovia','nivalenta','nuveliora','nurestara','nevalume','nuviantra','novacenta','nelyviora','solanovia','serevanta','selanexa','suvicentra','sorianexa','senaviora','serecenta','sylavanta','soreliora','suranovia','solavienta','selaviora','suvenastra','sorianelle']);
+  const SECOND_IN_AVAILABLE=new Set(['luminavera','lioranexa','levantoria','lucenvara','lumezoria','lifavanta','lorenzavia','luminorelle','livoresta','lusivanta','lenovielle','lucaviora','lumirevia','livenastra','loravienta','levonaria','luseravia','liorenova','laventira','luminovia','vayloria','virelanta','velanovia','vitanoria','veralume','vionastra','valenovia','virecenta','veloravia','verivanta','vitanelle','varenovia','virestara','valioraen','velanexa','veraliora','virevania','vayorenta','relivanta','rovenaria','renasovia','revialume','raveliora','rivenastra','rosaventa','relanovia','renavelle','ravioren','relycenta','revonaria','ravelume','rioranexa','rovianelle','relynova','rivenelle','raventoria','revaliora','nuvacenta','neovanta','navilume','nurenovia','novarenta','nexaviora','nivalenta','neoravia','nuveliora','navanexa','novirelle','nurestara','nevalume','nuviantra','navorelia','novacenta','nelyviora','nurevanta','neovella','solanovia','serevanta','selanexa','suvicentra','serenovia','saluvanta','sorianexa','solivelle','senaviora','serecenta','sylavanta','soreliora','suranovia','solavienta','senorelle','seralume','selaviora','suvenastra','sorianelle','serenexa']);
   function buildSeedCandidate({id,brandName,pronunciation,syllables,meaning,tagline,commercialUsage,advantages,disadvantages,researchNotes='',researcherScores={},acronym='',origin='Invented / contemporary',domainStatus='Available',indiaDomainStatus='Available'}){
     const slugName=brandName.toLowerCase();return{
       id,brandName,pronunciation,letters:brandName.replace(/[^a-z]/gi,'').length,syllables,meaning,acronym,origin,tagline,
@@ -179,6 +181,113 @@
     {n:'Selavon',p:'seh-lah-von',s:3,m:'Service plus elevation and onward movement: raising the standard of support.'},
     {n:'Suviora',p:'soo-vee-or-ah',s:4,m:'Support plus via and aura: dependable assistance across every stage.'}
   ];
+  const expandedCandidateData2=[
+    {n:'Luminavera',p:'loo-mee-nah-veh-rah',s:5,m:'Lumen, light, plus vera, truth: transparent guidance through important healthcare choices.'},
+    {n:'Lioranexa',p:'lee-or-ah-nek-sah',s:5,m:'Light-inspired Liora plus nexus: a clear connection between patients and trusted providers.'},
+    {n:'Levantoria',p:'leh-vahn-tor-ee-ah',s:5,m:'Inspired by levare, to lift, and a journey: easing the burden of international care.'},
+    {n:'Lucenvara',p:'loo-sen-vah-rah',s:4,m:'Lucid clarity plus vara, choice or blessing: clearer, more confident treatment decisions.'},
+    {n:'Lumezoria',p:'loo-meh-zor-ee-ah',s:5,m:'Lumen plus horizon: illuminating a broader world of healthcare possibilities.'},
+    {n:'Lifavanta',p:'lye-fah-vahn-tah',s:4,m:'Life plus avant, forward: progressive coordination designed around recovery.'},
+    {n:'Lorenzavia',p:'loh-ren-zah-vee-ah',s:5,m:'A coined blend suggesting informed knowledge and via, a pathway: an informed route to care.'},
+    {n:'Luminorelle',p:'loo-mee-noh-rel',s:4,m:'Luminous guidance with a refined institutional ending: clarity delivered with premium care.'},
+    {n:'Livoresta',p:'lee-voh-res-tah',s:4,m:'Life plus restore: coordinated support focused on renewal and recovery.'},
+    {n:'Lusivanta',p:'loo-see-vahn-tah',s:4,m:'Lux, light, plus avant: forward healthcare access supported by clarity.'},
+    {n:'Lenovielle',p:'leh-noh-vee-el',s:4,m:'Lens plus novel: a fresh, clearer way to evaluate international care options.'},
+    {n:'Lucaviora',p:'loo-kah-vee-or-ah',s:5,m:'Lucid, via and aura combined: a clear route delivered with calm confidence.'},
+    {n:'Lumirevia',p:'loo-mee-reh-vee-ah',s:5,m:'Lumen plus revive and via: lighting the pathway from treatment to renewed wellbeing.'},
+    {n:'Livenastra',p:'lee-veh-nah-strah',s:4,m:'Life plus astra, stars: a confident new direction for better health.'},
+    {n:'Loravienta',p:'lor-ah-vee-en-tah',s:5,m:'Knowledge, via and momentum: informed assistance that keeps the care journey moving.'},
+    {n:'Levonaria',p:'leh-voh-nah-ree-ah',s:5,m:'Inspired by lifting and onward movement: reducing complexity across the patient journey.'},
+    {n:'Luseravia',p:'loo-seh-rah-vee-ah',s:5,m:'Light, serenity and via: a calmer, clearer pathway through healthcare.'},
+    {n:'Lumivelle',p:'loo-mee-vel',s:3,m:'Lumen plus well: clear guidance supporting health and wellbeing.'},
+    {n:'Liorenova',p:'lee-or-eh-noh-vah',s:5,m:'Light plus renewal: a brighter new beginning in international care.'},
+    {n:'Laventira',p:'lah-ven-tee-rah',s:4,m:'Life, venture and entirety: whole-journey support from enquiry to recovery.'},
+    {n:'Luminovia',p:'loo-mee-noh-vee-ah',s:5,m:'Lumen, nova and via: a bright new route to trusted healthcare.'},
+
+    {n:'Vayloria',p:'vay-lor-ee-ah',s:4,m:'Way plus a luminous institutional ending: confident direction throughout care.'},
+    {n:'Virelanta',p:'vih-reh-lahn-tah',s:4,m:'Vitality, reliability and forward movement combined in one international brand story.'},
+    {n:'Velanovia',p:'veh-lah-noh-vee-ah',s:5,m:'Velocity plus a new pathway: timely coordination with a modern outlook.'},
+    {n:'Vitanoria',p:'vee-tah-nor-ee-ah',s:5,m:'Vita, life, plus navigation: guidance centred on life and health.'},
+    {n:'Veralume',p:'veh-rah-loom',s:3,m:'Vera, truth, plus lumen, light: transparent information and clear choices.'},
+    {n:'Vionastra',p:'vee-oh-nah-strah',s:4,m:'Via, onward, and astra, stars: a guided journey toward a better future.'},
+    {n:'Valenovia',p:'vah-leh-noh-vee-ah',s:5,m:'Value plus a new route: accountable coordination and better access.'},
+    {n:'Virecenta',p:'vih-reh-sen-tah',s:4,m:'Vitality plus centre: one dependable centre for the complete care journey.'},
+    {n:'Veloravia',p:'veh-loh-rah-vee-ah',s:5,m:'Velocity plus a reliable route: timely, organised international patient support.'},
+    {n:'Vaylentra',p:'vay-len-trah',s:3,m:'Way plus entry: a clear entry point into a trusted provider network.'},
+    {n:'Verivanta',p:'veh-ree-vahn-tah',s:4,m:'Verity plus avant: truthful, forward-looking healthcare coordination.'},
+    {n:'Vitanelle',p:'vee-tah-nel',s:3,m:'Vita, life, with a refined caring cadence: premium assistance for wellbeing.'},
+    {n:'Varenovia',p:'vah-reh-noh-vee-ah',s:5,m:'Choice plus a new pathway: helping patients select care with confidence.'},
+    {n:'Virestara',p:'vih-reh-stah-rah',s:4,m:'Vitality plus star: a reassuring point of direction during complex care.'},
+    {n:'Valioraen',p:'vah-lee-or-ayn',s:4,m:'Value, light and endurance: dependable support built for long-term trust.'},
+    {n:'Velanexa',p:'veh-lah-nek-sah',s:4,m:'Velocity plus nexus: faster connection to the right care network.'},
+    {n:'Vitanexa',p:'vee-tah-nek-sah',s:4,m:'Vita plus nexus: connecting life and health to trusted providers.'},
+    {n:'Veraliora',p:'veh-rah-lee-or-ah',s:5,m:'Truth plus light: clear, ethical guidance for international patients.'},
+    {n:'Virevania',p:'vih-reh-vah-nee-ah',s:5,m:'Vitality plus a journey-inspired form: support from first enquiry through recovery.'},
+    {n:'Vayorenta',p:'vay-or-en-tah',s:4,m:'Way plus orientation: dependable direction across clinical and travel decisions.'},
+
+    {n:'Relivanta',p:'reh-lee-vahn-tah',s:4,m:'Relief, life and forward movement: reducing burdens while advancing care.'},
+    {n:'Rovenaria',p:'roh-veh-nah-ree-ah',s:5,m:'Route plus caring navigation: a managed pathway across borders.'},
+    {n:'Renasovia',p:'reh-nah-soh-vee-ah',s:5,m:'Renewal, resolution and via: solving complexity on the road to recovery.'},
+    {n:'Revialume',p:'reh-vee-ah-loom',s:4,m:'Revive plus lumen: renewed health confidence supported by clarity.'},
+    {n:'Raveliora',p:'rah-veh-lee-or-ah',s:5,m:'Route plus light: illuminating the safest and most suitable care pathway.'},
+    {n:'Rivenastra',p:'rih-veh-nah-strah',s:4,m:'River plus stars: a steady journey guided toward a better future.'},
+    {n:'Rosaventa',p:'roh-zah-ven-tah',s:4,m:'Compassionate warmth plus forward movement: human care with momentum.'},
+    {n:'Relanovia',p:'reh-lah-noh-vee-ah',s:5,m:'Relief plus a new route: making international healthcare easier to navigate.'},
+    {n:'Renavelle',p:'reh-nah-vel',s:3,m:'Renewal plus well: a composed story of recovery and wellbeing.'},
+    {n:'Ravioren',p:'rah-vee-or-en',s:4,m:'Ravi, sun, plus orientation: warm, confident direction through care.'},
+    {n:'Resolvia',p:'reh-zol-vee-ah',s:4,m:'Resolve plus via: practical solutions along every stage of the patient pathway.'},
+    {n:'Relycenta',p:'reh-lye-sen-tah',s:4,m:'Rely plus centre: one dependable centre for care coordination.'},
+    {n:'Revonaria',p:'reh-voh-nah-ree-ah',s:5,m:'Revive, onward and caring navigation: coordinated progress toward recovery.'},
+    {n:'Ravelume',p:'rah-veh-loom',s:3,m:'Route plus lumen: a clear path to the right hospital and treatment.'},
+    {n:'Rioranexa',p:'ree-or-ah-nek-sah',s:5,m:'River plus nexus: a smooth connection across the healthcare ecosystem.'},
+    {n:'Rovianelle',p:'roh-vee-ah-nel',s:4,m:'Route, via and a caring ending: guided international assistance with a premium tone.'},
+    {n:'Relynova',p:'reh-lye-noh-vah',s:4,m:'Reliability plus new beginnings: trusted support for a new chapter.'},
+    {n:'Rivenelle',p:'rih-veh-nel',s:3,m:'River plus well: a smooth pathway focused on wellbeing.'},
+    {n:'Raventoria',p:'rah-ven-tor-ee-ah',s:5,m:'Route, venture and care: an organised international treatment journey.'},
+    {n:'Revaliora',p:'reh-vah-lee-or-ah',s:5,m:'Renewal, value and light: accountable care coordination with clarity.'},
+
+    {n:'Nuvacenta',p:'new-vah-sen-tah',s:4,m:'New plus centre: a modern central point for international patient support.'},
+    {n:'Neovanta',p:'nee-oh-vahn-tah',s:4,m:'Neo plus avant: a progressive new model for healthcare access.'},
+    {n:'Navilume',p:'nah-vee-loom',s:3,m:'Navigate plus lumen: lighting the way through care decisions.'},
+    {n:'Nurenovia',p:'new-reh-noh-vee-ah',s:5,m:'Nurture plus a new pathway: compassionate coordination for a better journey.'},
+    {n:'Novarenta',p:'noh-vah-ren-tah',s:4,m:'Nova plus orientation: a new and well-directed healthcare experience.'},
+    {n:'Nexaviora',p:'nek-sah-vee-or-ah',s:5,m:'Nexus, via and aura: a connected care network delivered with confidence.'},
+    {n:'Nivalenta',p:'nih-vah-len-tah',s:4,m:'New value plus forward movement: better access with accountable service.'},
+    {n:'Neoravia',p:'nee-oh-rah-vee-ah',s:5,m:'Neo plus route and via: a new, clearly managed path to treatment.'},
+    {n:'Nuveliora',p:'new-veh-lee-or-ah',s:5,m:'New plus light: clearer choices and renewed confidence.'},
+    {n:'Navanexa',p:'nah-vah-nek-sah',s:4,m:'Navigation plus nexus: connecting patients to the right care ecosystem.'},
+    {n:'Novirelle',p:'noh-vee-rel',s:3,m:'New plus vitality with a refined ending: contemporary support for wellbeing.'},
+    {n:'Nurestara',p:'new-reh-stah-rah',s:4,m:'Nurture plus star: compassionate direction when patients need it most.'},
+    {n:'Nevalume',p:'neh-vah-loom',s:3,m:'New value plus light: transparent, accountable healthcare guidance.'},
+    {n:'Nuviantra',p:'new-vee-ahn-trah',s:4,m:'New, via and entry: a modern entry point to international care.'},
+    {n:'Navorelia',p:'nah-voh-reh-lee-ah',s:5,m:'Navigation plus reliability: dependable guidance across every stage.'},
+    {n:'Novacenta',p:'noh-vah-sen-tah',s:4,m:'Nova plus centre: a new central hub for international patient coordination.'},
+    {n:'Nelyviora',p:'neh-lee-vee-or-ah',s:5,m:'New life plus light: a brighter, more reassuring care journey.'},
+    {n:'Nurevanta',p:'new-reh-vahn-tah',s:4,m:'Nurture plus advance: compassionate support that keeps care moving forward.'},
+    {n:'Nexalume',p:'nek-sah-loom',s:3,m:'Nexus plus lumen: a clearly connected healthcare network.'},
+    {n:'Neovella',p:'nee-oh-vel-ah',s:4,m:'Neo plus well: a modern, approachable story of health and wellbeing.'},
+
+    {n:'Solanovia',p:'soh-lah-noh-vee-ah',s:5,m:'Sol, sun, plus a new pathway: warm guidance toward better care.'},
+    {n:'Serevanta',p:'seh-reh-vahn-tah',s:4,m:'Serenity plus advance: calm support that moves the patient journey forward.'},
+    {n:'Selanexa',p:'seh-lah-nek-sah',s:4,m:'Service plus nexus: one connected service across hospitals, travel and recovery.'},
+    {n:'Suvicentra',p:'soo-vee-sen-trah',s:4,m:'Support, via and centre: a central coordination point for the complete journey.'},
+    {n:'Serenovia',p:'seh-reh-noh-vee-ah',s:5,m:'Serene plus a new route: a calmer way to navigate healthcare.'},
+    {n:'Saluvanta',p:'sah-loo-vahn-tah',s:4,m:'Latin salus, health, plus advance: moving health and care forward.'},
+    {n:'Sorianexa',p:'sor-ee-ah-nek-sah',s:5,m:'Solace plus nexus: compassionate connection to a trusted care network.'},
+    {n:'Solivelle',p:'soh-lee-vel',s:3,m:'Sun, life and wellbeing: a warm, reassuring healthcare identity.'},
+    {n:'Senaviora',p:'seh-nah-vee-or-ah',s:5,m:'Sense, navigation and aura: informed guidance delivered with confidence.'},
+    {n:'Serecenta',p:'seh-reh-sen-tah',s:4,m:'Serenity plus centre: one calm centre for complex healthcare decisions.'},
+    {n:'Sylavanta',p:'sye-lah-vahn-tah',s:4,m:'A nature-inspired softness plus forward movement: human care with progress.'},
+    {n:'Soreliora',p:'soh-reh-lee-or-ah',s:5,m:'Solace, relief and light: compassionate reassurance supported by clarity.'},
+    {n:'Suranovia',p:'soo-rah-noh-vee-ah',s:5,m:'Sure plus a new route: confident, well-managed international care.'},
+    {n:'Solavienta',p:'soh-lah-vee-en-tah',s:5,m:'Solace, life and journey: whole-person support across the care pathway.'},
+    {n:'Senorelle',p:'seh-noh-rel',s:3,m:'Sense plus a refined caring ending: thoughtful, premium coordination.'},
+    {n:'Seralume',p:'seh-rah-loom',s:3,m:'Serenity plus lumen: calm support illuminated by clear information.'},
+    {n:'Selaviora',p:'seh-lah-vee-or-ah',s:5,m:'Service, via and aura: guided assistance with a confident international tone.'},
+    {n:'Suvenastra',p:'soo-veh-nah-strah',s:4,m:'Support plus astra, stars: dependable guidance toward a better future.'},
+    {n:'Sorianelle',p:'sor-ee-ah-nel',s:4,m:'Solace with a refined caring cadence: compassionate premium assistance.'},
+    {n:'Serenexa',p:'seh-reh-nek-sah',s:4,m:'Serene plus nexus: a calm connection to international healthcare.'}
+  ];
   const seedCandidates=[
     buildSeedCandidate({id:'VN-BR-0001',brandName:'Neovah',pronunciation:'nee-oh-vah',syllables:3,meaning:'A modern, internationally pronounceable working candidate with a sense of newness and forward care.',tagline:'Care beyond borders',commercialUsage:'Complete company, healthcare, app-store and broader public-web screening before advancement.',advantages:'Short, visually balanced and easy to convert into a corporate wordmark.',disadvantages:'Meaning is not self-evident and requires a clear brand story.',researcherScores:{memorability:4,pronunciation:4.2,spelling:3.8,premium:4,corporate:3.8,compassion:3.7,distinctiveness:4.1,scalability:4,healthcare:2.8}}),
     buildSeedCandidate({id:'VN-BR-0002',brandName:'Truaven',pronunciation:'troo-ay-ven',syllables:3,meaning:'A coined blend inspired by true and avenue: a reliable route to better healthcare.',tagline:'A trusted way forward.',commercialUsage:'A surname-variant listing surfaced in preliminary public-web screening; no obvious exact healthcare business was identified.',advantages:'Signals trust and a guided healthcare pathway with an institutional sound.',disadvantages:'Spelling may be heard as Trueaven and three-syllable recall needs testing.',researchNotes:'Prior screening source: namesdir.com/S_Turaven.'}),
@@ -189,12 +298,13 @@
     buildSeedCandidate({id:'VN-BR-0007',brandName:'Merivow',pronunciation:'meh-ri-vow',syllables:3,meaning:'A coined blend inspired by merit and a commitment to patients.',tagline:'Committed to better care.',commercialUsage:'Limited preliminary web queries did not surface a clear exact healthcare match.',advantages:'Conveys merit, commitment and a formal service promise.',disadvantages:'The vow-based construction may feel artificial or less corporate to some audiences.'}),
     buildSeedCandidate({id:'VN-BR-0008',brandName:'Avowus',pronunciation:'a-vow-us',syllables:3,meaning:'Inspired by avow, meaning to declare openly; a creative story of transparent patient support.',tagline:'Care with conviction.',commercialUsage:'No clear exact healthcare business surfaced in limited preliminary public-web results.',advantages:'Strong transparency and accountability story.',disadvantages:'Pronunciation and word separation may be ambiguous.'}),
     buildSeedCandidate({id:'VN-BR-0009',brandName:'Ravaren',pronunciation:'ra-va-ren',syllables:3,meaning:'An invented institutional name with a calm, measured rhythm.',tagline:'Healthcare with humanity.',commercialUsage:'Exact fictional uses surfaced; no healthcare conflict was established, but distinctiveness needs further review.',advantages:'Balanced, formal and adaptable to a corporate identity.',disadvantages:'Fictional usage and three-syllable recall require testing.',researchNotes:'Prior screening source: worldanvil.com/w/raveran-jaydedeyes/a/ravaren-empire-article.'}),
-    ...expandedCandidateData.map((item,index)=>{const key=item.n.toLowerCase(),com=EXPANDED_COM_AVAILABLE.has(key),india=EXPANDED_IN_AVAILABLE.has(key);return buildSeedCandidate({id:'VN-BR-'+String(index+10).padStart(4,'0'),brandName:item.n,pronunciation:item.p,syllables:item.s,meaning:item.m,acronym:item.a||'',origin:item.o||'Invented / contemporary',tagline:EXPANDED_TAGLINES[item.n[0]],domainStatus:com?'Available':'Unavailable',indiaDomainStatus:india?'Available':'Unavailable',commercialUsage:'Preliminary creative candidate. Exact-name company, healthcare, app-store and broader public-web usage screening remains pending.',advantages:'Purposeful international-healthcare story, corporate wordmark potential and a pronounceable structure for management testing.',disadvantages:com?'Consumer pronunciation, spelling and linguistic testing are still required before advancement.':'Exact .com was unavailable at the recorded check, so the candidate is retained as a creative reference but is excluded by the current eligibility gate.'})})
+    ...expandedCandidateData.map((item,index)=>{const key=item.n.toLowerCase(),com=EXPANDED_COM_AVAILABLE.has(key),india=EXPANDED_IN_AVAILABLE.has(key);return buildSeedCandidate({id:'VN-BR-'+String(index+10).padStart(4,'0'),brandName:item.n,pronunciation:item.p,syllables:item.s,meaning:item.m,acronym:item.a||'',origin:item.o||'Invented / contemporary',tagline:EXPANDED_TAGLINES[item.n[0]],domainStatus:com?'Available':'Unavailable',indiaDomainStatus:india?'Available':'Unavailable',commercialUsage:'Preliminary creative candidate. Exact-name company, healthcare, app-store and broader public-web usage screening remains pending.',advantages:'Purposeful international-healthcare story, corporate wordmark potential and a pronounceable structure for management testing.',disadvantages:com?'Consumer pronunciation, spelling and linguistic testing are still required before advancement.':'Exact .com was unavailable at the recorded check, so the candidate is retained as a creative reference but is excluded by the current eligibility gate.'})}),
+    ...expandedCandidateData2.map((item,index)=>{const key=item.n.toLowerCase(),com=SECOND_COM_AVAILABLE.has(key),india=SECOND_IN_AVAILABLE.has(key);return buildSeedCandidate({id:'VN-BR-'+String(index+110).padStart(4,'0'),brandName:item.n,pronunciation:item.p,syllables:item.s,meaning:item.m,acronym:item.a||'',origin:item.o||'Invented / contemporary',tagline:EXPANDED_TAGLINES[item.n[0]],domainStatus:com?'Available':'Unavailable',indiaDomainStatus:india?'Available':'Unavailable',commercialUsage:'Second-round creative candidate. Exact-name company, healthcare, app-store and broader public-web usage screening remains pending.',advantages:'A more distinctive, longer construction intended to improve domain ownability while retaining an international healthcare story.',disadvantages:com?'Longer length requires management testing for memorability, pronunciation and spelling.':'Exact .com was unavailable at the recorded check, so the candidate is retained as a creative reference but is excluded by the current eligibility gate.'})})
   ];
   const seedCandidate=seedCandidates[0];
 
   const incoming=window.__VN_BRAND_DISCOVERY_PREVIEW_SEED__||{};
-  const SEED_REVISION=3;
+  const SEED_REVISION=4;
   const state={
     candidates:Array.isArray(incoming.candidates)&&incoming.candidates.length?incoming.candidates:[],seedRevision:Number(incoming.seedRevision)||0,
     view:incoming.view||'cards',search:'',status:'Active recommendations',initial:'All initials',domain:'All domain states',sort:incoming.sort||'rank',activeId:incoming.activeId||'',
