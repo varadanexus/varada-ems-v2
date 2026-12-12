@@ -50,15 +50,18 @@ The master register stays compact. Selecting a candidate name opens an accessibl
 ## Published release record
 
 - Published through the existing protected DPR administrator upload flow on 12 December 2026.
-- Supabase document version: `32`.
-- Stored document length: `696,574` characters.
+- Supabase document version: `33`.
+- Stored document length: `711,540` characters.
 - Permanent marker: present.
 - Verified permanent workspace definitions: one page title and one `masterPage()` definition.
 - Verified navigation: 86 workspaces total and 14 workspaces under Project control.
-- Verified tracked candidates: Neovah, Truaven, Alluvay, Amevell, Paxkind, Seravay, Merivow, Avowus and Ravaren.
-- Verified exact-domain register: all nine `.com` and all nine `.in` domains were reported available by Namecheap on 12 December 2026. The recorded check prices were USD 12.08 for each `.com` and USD 9.98 for each `.in`; availability and pricing remain time-sensitive until registration.
+- Verified tracked candidates: 109 total. The expansion adds 100 candidates, with 20 names each beginning with L, V, R, N and S, while retaining the original nine records and their decision history.
+- Every expanded candidate includes pronunciation, meaning or brand story, an acronym expansion where applicable, tagline, and individual `.com` and `.in` verification fields.
+- Verified exact-domain register: all 200 domain variants for the 100-name expansion were checked through Namecheap on 12 December 2026. Four expanded candidates had both exact extensions available: Livarena, Lexavie, Vayentra and Saanvia. In total, 55 expanded `.in` domains and four expanded `.com` domains were reported available. Combined with the original nine verified names, the register contains 13 dual-domain-available candidates.
+- Recorded available-domain prices were USD 12.08 for `.com` and USD 9.98 for `.in`; availability and pricing remain time-sensitive until registration.
 - No domain was purchased or reserved, and trademark fields remain pending formal research.
 - Verified candidate modal: 41 record fields, 9 weighted criteria, 9 identity previews and 7 decision actions.
+- Verified initial-letter filter for L, V, R, N, S and other names.
 - Verified desktop and 390 px mobile layouts without horizontal overflow.
 - The localhost preview deliberately uses browser-local preview state. On the protected published DPR, edits continue through `vnHealthcareExecution` and the existing authenticated `save_state` workflow.
 
