@@ -37,6 +37,7 @@
 
   async function inject(source){
     if(!isLocalPreview())return source;
+    if(source.includes('VN_BRAND_DISCOVERY_PERMANENT')||source.includes("pageTitles['brand-discovery']"))return source;
     const bundle=await loadBundle();
     if(!bundle)return source;
 
