@@ -50,14 +50,16 @@ The master register stays compact. Selecting a candidate name opens an accessibl
 ## Published release record
 
 - Published through the existing protected DPR administrator upload flow on 12 December 2026.
-- Supabase document version: `33`.
-- Stored document length: `711,540` characters.
+- Supabase document version: `34`.
+- Stored document length: `726,919` characters.
 - Permanent marker: present.
 - Verified permanent workspace definitions: one page title and one `masterPage()` definition.
 - Verified navigation: 86 workspaces total and 14 workspaces under Project control.
-- Verified tracked candidates: 109 total. The expansion adds 100 candidates, with 20 names each beginning with L, V, R, N and S, while retaining the original nine records and their decision history.
+- Verified tracked candidates: 210 total. The first expansion added 100 candidates and the second expansion added exactly 101 additional candidates, while retaining the original nine records and their decision history.
+- Current requested-initial distribution: 41 L names, 40 V names, 41 R names, 41 N names and 41 S names, plus six original candidates beginning with other letters.
 - Every expanded candidate includes pronunciation, meaning or brand story, an acronym expansion where applicable, tagline, and individual `.com` and `.in` verification fields.
 - Verified exact-domain register: all 200 domain variants for the 100-name expansion were checked through Namecheap on 12 December 2026. Four expanded candidates had both exact extensions available: Livarena, Lexavie, Vayentra and Saanvia. In total, 55 expanded `.in` domains and four expanded `.com` domains were reported available. Combined with the original nine verified names, the register contains 13 dual-domain-available candidates.
+- The second 101-name expansion checked 202 additional domain variants through Namecheap on 12 December 2026. Of this round, 58 candidates had both exact extensions available and 96 had an available exact `.in` domain. The complete register now contains 71 candidates with both exact extensions recorded as available.
 - Recorded available-domain prices were USD 12.08 for `.com` and USD 9.98 for `.in`; availability and pricing remain time-sensitive until registration.
 - No domain was purchased or reserved, and trademark fields remain pending formal research.
 - Verified candidate modal: 41 record fields, 9 weighted criteria, 9 identity previews and 7 decision actions.
