@@ -50,11 +50,15 @@ The master register stays compact. Selecting a candidate name opens an accessibl
 ## Published release record
 
 - Published through the existing protected DPR administrator upload flow on 12 December 2026.
-- Supabase document version: `31`.
-- Stored document length: `687,492` characters.
+- Supabase document version: `32`.
+- Stored document length: `696,574` characters.
 - Permanent marker: present.
 - Verified permanent workspace definitions: one page title and one `masterPage()` definition.
 - Verified navigation: 86 workspaces total and 14 workspaces under Project control.
-- Verified candidate modal: 33 record fields, 9 weighted criteria, 9 identity previews and 7 decision actions.
+- Verified tracked candidates: Neovah, Truaven, Alluvay, Amevell, Paxkind, Seravay, Merivow, Avowus and Ravaren.
+- Verified exact-domain register: all nine `.com` and all nine `.in` domains were reported available by Namecheap on 12 December 2026. The recorded check prices were USD 12.08 for each `.com` and USD 9.98 for each `.in`; availability and pricing remain time-sensitive until registration.
+- No domain was purchased or reserved, and trademark fields remain pending formal research.
+- Verified candidate modal: 41 record fields, 9 weighted criteria, 9 identity previews and 7 decision actions.
 - Verified desktop and 390 px mobile layouts without horizontal overflow.
+- The localhost preview deliberately uses browser-local preview state. On the protected published DPR, edits continue through `vnHealthcareExecution` and the existing authenticated `save_state` workflow.
 
