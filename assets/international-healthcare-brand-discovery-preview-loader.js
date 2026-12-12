@@ -35,9 +35,17 @@
     return source.replace(needle,replacement);
   }
 
+  function replaceElementContent(source,openTag,closeTag,content,label){
+    const first=source.indexOf(openTag),last=source.lastIndexOf(openTag);
+    if(first<0)throw new Error('Integrated Brand Discovery marker not found: '+label);
+    if(first!==last)throw new Error('Integrated Brand Discovery marker is not unique: '+label);
+    const contentStart=first+openTag.length,end=source.indexOf(closeTag,contentStart);
+    if(end<0)throw new Error('Integrated Brand Discovery closing marker not found: '+label);
+    return source.slice(0,contentStart)+content+source.slice(end);
+  }
+
   async function inject(source){
     if(!isLocalPreview())return source;
-    if(source.includes('VN_BRAND_DISCOVERY_PERMANENT')||source.includes("pageTitles['brand-discovery']"))return source;
     const bundle=await loadBundle();
     if(!bundle)return source;
 
@@ -45,10 +53,17 @@
     try{previewState=JSON.parse(window.localStorage.getItem(STORAGE_KEY)||'{}')}catch{previewState={}}
 
     let html=source;
+    const permanentlyIntegrated=source.includes('VN_BRAND_DISCOVERY_PERMANENT');
+    if(permanentlyIntegrated){
+      html=replaceElementContent(html,'<style id="vn-brand-discovery-style">','</style>',bundle.css,'permanent style');
+      html=replaceElementContent(html,'<script id="vn-brand-discovery-script">','</script>',bundle.script,'permanent script');
+      return insertOnce(html,'</head>','<script>window.__VN_BRAND_DISCOVERY_PREVIEW_SEED__='+escapeInlineJson(previewState)+'</script></head>','local preview state');
+    }
+    if(source.includes("pageTitles['brand-discovery']"))return source;
     html=insertOnce(
       html,
       'const pageTitles={',
-      "masterPage('brand-discovery','Brand discovery and naming register','NAMING CONTROL � RESEARCH � MANAGEMENT DECISION','C8','<div id=\"vnBrandDiscoveryRoot\"></div>');\n    const pageTitles={",
+      "masterPage('brand-discovery','Brand discovery and naming register','NAMING CONTROL · RESEARCH · MANAGEMENT DECISION','C8','<div id=\"vnBrandDiscoveryRoot\"></div>');\n    const pageTitles={",
       'page creation'
     );
     html=insertOnce(
@@ -90,4 +105,3 @@
 
   window.VNBrandDiscoveryPreview={isLocalPreview,inject,storageKey:STORAGE_KEY};
 })();
-

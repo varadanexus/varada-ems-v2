@@ -1,4 +1,4 @@
-# International Healthcare DPR - Brand Discovery integration
+# International Healthcare DPR — Brand Discovery integration
 
 ## Current inspected baseline
 
@@ -19,7 +19,7 @@ The integration:
 1. Creates the workspace through the existing `masterPage()` factory.
 2. Adds `brand-discovery` to `pageTitles`.
 3. Inserts it in `pageOrder` after `launch-requirements` and before `launch-evidence-pack`.
-4. Inserts it in `08 � Project control` in the same position.
+4. Inserts it in `08 · Project control` in the same position.
 5. Leaves the existing iframe `sandbox="allow-scripts allow-modals"`, CSP, authentication, watermark, print/download controls and access checks unchanged.
 6. Stores preview decisions in browser-local storage through a dedicated `vn-brand-preview-state` message. It does not use the live `vnHealthcareExecution` save channel.
 7. Detects an already-integrated permanent document and skips local reinjection, preventing duplicate workspaces after publication.
@@ -67,3 +67,13 @@ The master register stays compact. Selecting a candidate name opens an accessibl
 - Verified desktop and 390 px mobile layouts without horizontal overflow.
 - The localhost preview deliberately uses browser-local preview state. On the protected published DPR, edits continue through `vnHealthcareExecution` and the existing authenticated `save_state` workflow.
 
+## Prepared 290-name dual-domain expansion
+
+- Prepared locally on 12 December 2026 for the next controlled DPR release; the published Supabase document remains version 34 until a separate publication is approved.
+- Added exactly 290 new candidate records, balanced as 58 names each under L, V, R, N and S.
+- All 580 exact domain variants were checked through Namecheap. Every new candidate had both its exact `.com` and exact `.in` reported available at the recorded check.
+- Case-insensitive candidate-name, exact `.com`, and exact `.in` duplicate audits passed with 500 unique values in each field across the full register.
+- Prepared register totals: 500 candidates, 361 exact `.com` domains available, 450 exact `.in` domains available, and 361 candidates with both requested extensions available.
+- Prepared initial distribution: 99 L names, 98 V names, 99 R names, 99 N names, 99 S names and six names under other initials.
+- Seed revision advanced to 5 so existing decisions, comments and management ratings remain in place while the new controlled records are appended.
+- No domain was purchased or reserved. Availability and pricing remain time-sensitive, and trademark screening remains an independent exclusion gate.
