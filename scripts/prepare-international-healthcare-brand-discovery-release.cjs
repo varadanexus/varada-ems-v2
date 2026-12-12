@@ -20,15 +20,22 @@ const source=fs.readFileSync(inputPath,'utf8');
 const css=fs.readFileSync(cssPath,'utf8');
 let app=fs.readFileSync(appPath,'utf8');
 
-if(source.includes('id="vnBrandDiscoveryRoot"')||source.includes('VN_BRAND_DISCOVERY_PERMANENT')){
-  throw new Error('The source document already appears to contain Brand Discovery integration.');
-}
+const isIntegrated=source.includes('id="vnBrandDiscoveryRoot"')||source.includes('VN_BRAND_DISCOVERY_PERMANENT');
 
 function insertOnce(html,needle,replacement,label){
   const first=html.indexOf(needle),last=html.lastIndexOf(needle);
   if(first<0)throw new Error('Required DPR marker not found: '+label);
   if(first!==last)throw new Error('DPR marker is not unique: '+label);
   return html.replace(needle,replacement);
+}
+
+function replaceElementContent(html,openTag,closeTag,content,label){
+  const first=html.indexOf(openTag),last=html.lastIndexOf(openTag);
+  if(first<0)throw new Error('Integrated DPR marker not found: '+label);
+  if(first!==last)throw new Error('Integrated DPR marker is not unique: '+label);
+  const contentStart=first+openTag.length,end=html.indexOf(closeTag,contentStart);
+  if(end<0)throw new Error('Integrated DPR closing marker not found: '+label);
+  return html.slice(0,contentStart)+content+html.slice(end);
 }
 
 app=insertOnce(
@@ -49,14 +56,19 @@ app=app
   .replace('<button class="bd-btn subtle small" type="button" data-bd-action="reset-preview">Reset preview data</button>','<span class="bd-chip teal">Execution-state persistence active</span>');
 
 let html=source;
-html=insertOnce(html,'const pageTitles={',"masterPage('brand-discovery','Brand discovery and naming register','NAMING CONTROL � RESEARCH � MANAGEMENT DECISION','C8','<div id=\"vnBrandDiscoveryRoot\"></div>');\n    const pageTitles={",'page creation');
-html=insertOnce(html,"pageTitles['launch-requirements']='Project registrations and launch documents';","pageTitles['launch-requirements']='Project registrations and launch documents';\n    pageTitles['brand-discovery']='Brand discovery and naming register';",'page title');
-html=insertOnce(html,"pageOrder.splice(pageOrder.indexOf('launch-evidence-pack'),0,'launch-requirements');","pageOrder.splice(pageOrder.indexOf('launch-evidence-pack'),0,'launch-requirements');\n    pageOrder.splice(pageOrder.indexOf('launch-evidence-pack'),0,'brand-discovery');",'page order');
-html=insertOnce(html,"groups.find(group=>group[0].includes('Project control'))?.[1].unshift('launch-requirements');","groups.find(group=>group[0].includes('Project control'))?.[1].unshift('launch-requirements');\n    groups.find(group=>group[0].includes('Project control'))?.[1].splice(1,0,'brand-discovery');",'project control group');
-html=insertOnce(html,'</head>','<style id="vn-brand-discovery-style">'+css+'</style>\n<!-- VN_BRAND_DISCOVERY_PERMANENT -->\n</head>','document head');
-html=insertOnce(html,'</body>','<script id="vn-brand-discovery-script">'+app+'</script>\n</body>','document body');
+if(isIntegrated){
+  html=replaceElementContent(html,'<style id="vn-brand-discovery-style">','</style>',css,'Brand Discovery style');
+  html=replaceElementContent(html,'<script id="vn-brand-discovery-script">','</script>',app,'Brand Discovery script');
+}else{
+  html=insertOnce(html,'const pageTitles={',"masterPage('brand-discovery','Brand discovery and naming register','NAMING CONTROL � RESEARCH � MANAGEMENT DECISION','C8','<div id=\"vnBrandDiscoveryRoot\"></div>');\n    const pageTitles={",'page creation');
+  html=insertOnce(html,"pageTitles['launch-requirements']='Project registrations and launch documents';","pageTitles['launch-requirements']='Project registrations and launch documents';\n    pageTitles['brand-discovery']='Brand discovery and naming register';",'page title');
+  html=insertOnce(html,"pageOrder.splice(pageOrder.indexOf('launch-evidence-pack'),0,'launch-requirements');","pageOrder.splice(pageOrder.indexOf('launch-evidence-pack'),0,'launch-requirements');\n    pageOrder.splice(pageOrder.indexOf('launch-evidence-pack'),0,'brand-discovery');",'page order');
+  html=insertOnce(html,"groups.find(group=>group[0].includes('Project control'))?.[1].unshift('launch-requirements');","groups.find(group=>group[0].includes('Project control'))?.[1].unshift('launch-requirements');\n    groups.find(group=>group[0].includes('Project control'))?.[1].splice(1,0,'brand-discovery');",'project control group');
+  html=insertOnce(html,'</head>','<style id="vn-brand-discovery-style">'+css+'</style>\n<!-- VN_BRAND_DISCOVERY_PERMANENT -->\n</head>','document head');
+  html=insertOnce(html,'</body>','<script id="vn-brand-discovery-script">'+app+'</script>\n</body>','document body');
+}
 
 fs.mkdirSync(path.dirname(outputPath),{recursive:true});
 fs.writeFileSync(outputPath,html,'utf8');
-console.log(JSON.stringify({input:inputPath,output:outputPath,sourceCharacters:source.length,releaseCharacters:html.length,remoteChangesPerformed:false},null,2));
+console.log(JSON.stringify({input:inputPath,output:outputPath,mode:isIntegrated?'update':'initial-integration',sourceCharacters:source.length,releaseCharacters:html.length,remoteChangesPerformed:false},null,2));
 
