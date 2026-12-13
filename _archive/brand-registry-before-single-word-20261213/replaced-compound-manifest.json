@@ -1,0 +1,1723 @@
+{
+  "created_at": "2026-12-13T21:25:00+05:30",
+  "purpose": "Pre-replacement manifest. All shortlisted candidates excluded. These 245 compound candidates were replaced with dual-domain-available single-word acronym candidates.",
+  "removed_count": 245,
+  "records": [
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1048",
+      "candidate_name": "LumenFlow",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1049",
+      "candidate_name": "LioraNexus",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1050",
+      "candidate_name": "LivenCare",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:51:55.523+00:00",
+      "candidate_id": "VN-BR-1051",
+      "candidate_name": "LivaNexus",
+      "record_version": 2,
+      "candidate_status": "Rejected permanently"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1052",
+      "candidate_name": "LivaBridge",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1053",
+      "candidate_name": "LumenLight",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1054",
+      "candidate_name": "LenorNexus",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1055",
+      "candidate_name": "LorinAlly",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1056",
+      "candidate_name": "LumeraWay",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1057",
+      "candidate_name": "LivenHaven",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1058",
+      "candidate_name": "LumaLight",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1059",
+      "candidate_name": "LumenSpan",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1060",
+      "candidate_name": "LioraWay",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1061",
+      "candidate_name": "LavenHope",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1062",
+      "candidate_name": "LarevFlow",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1063",
+      "candidate_name": "LenorWell",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1064",
+      "candidate_name": "LucenCare",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1065",
+      "candidate_name": "LarisPulse",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1066",
+      "candidate_name": "LuneaEase",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1067",
+      "candidate_name": "LorinWorld",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1068",
+      "candidate_name": "LumeraFlow",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1069",
+      "candidate_name": "LenorGlow",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1070",
+      "candidate_name": "LevitaPath",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1071",
+      "candidate_name": "LuceraHeal",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1072",
+      "candidate_name": "LavenWay",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1073",
+      "candidate_name": "LivenGlow",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1074",
+      "candidate_name": "LarisVita",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1075",
+      "candidate_name": "LivenReach",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1077",
+      "candidate_name": "LunorVita",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1078",
+      "candidate_name": "LunorHope",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1079",
+      "candidate_name": "LorinVita",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1080",
+      "candidate_name": "LinovaPath",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1081",
+      "candidate_name": "LumenTrust",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1082",
+      "candidate_name": "LarevWell",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:52:53.024+00:00",
+      "candidate_id": "VN-BR-1083",
+      "candidate_name": "LumaGuide",
+      "record_version": 2,
+      "candidate_status": "Rejected permanently"
+    },
+    {
+      "updated_at": "2026-12-13T11:51:14.542+00:00",
+      "candidate_id": "VN-BR-1084",
+      "candidate_name": "LivaFlow",
+      "record_version": 2,
+      "candidate_status": "Rejected permanently"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1085",
+      "candidate_name": "LenorHeal",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1086",
+      "candidate_name": "LivaAlly",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1087",
+      "candidate_name": "LorinEase",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1088",
+      "candidate_name": "LeviaPulse",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1089",
+      "candidate_name": "LuceraCare",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1090",
+      "candidate_name": "LuceraLink",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1091",
+      "candidate_name": "LucenWay",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1092",
+      "candidate_name": "LorinWell",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1093",
+      "candidate_name": "LinovaLink",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1094",
+      "candidate_name": "LeviaWise",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1095",
+      "candidate_name": "LenorCare",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1096",
+      "candidate_name": "LioraReach",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1097",
+      "candidate_name": "LioraCare",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1147",
+      "candidate_name": "VelorVita",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1148",
+      "candidate_name": "VivenAlly",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1149",
+      "candidate_name": "VenaSure",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1150",
+      "candidate_name": "VitaraHeal",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1151",
+      "candidate_name": "VitaraSpan",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1152",
+      "candidate_name": "VivenTrust",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1153",
+      "candidate_name": "VeyraHope",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1154",
+      "candidate_name": "VelorGuide",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1155",
+      "candidate_name": "VivenGuide",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1156",
+      "candidate_name": "VelenaAid",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1157",
+      "candidate_name": "VeyraLight",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1158",
+      "candidate_name": "VeniaAid",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1159",
+      "candidate_name": "VioraFlow",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1160",
+      "candidate_name": "VelorEase",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1161",
+      "candidate_name": "VesanSpan",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1162",
+      "candidate_name": "VivraHaven",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1163",
+      "candidate_name": "VenaReach",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1164",
+      "candidate_name": "VeyraWay",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1165",
+      "candidate_name": "VenaHeal",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1166",
+      "candidate_name": "ValenLink",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1167",
+      "candidate_name": "VitaReach",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:49:00.902+00:00",
+      "candidate_id": "VN-BR-1168",
+      "candidate_name": "VeraLink",
+      "record_version": 2,
+      "candidate_status": "Rejected permanently"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1169",
+      "candidate_name": "VelorWell",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1170",
+      "candidate_name": "VivraHope",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1171",
+      "candidate_name": "VesanTrust",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1172",
+      "candidate_name": "VeraPulse",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1173",
+      "candidate_name": "ValenHope",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1174",
+      "candidate_name": "VestaVita",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1175",
+      "candidate_name": "VitaTrust",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1176",
+      "candidate_name": "VestaCare",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1177",
+      "candidate_name": "VelenaWell",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1178",
+      "candidate_name": "VivraWorld",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1179",
+      "candidate_name": "VarenEase",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1180",
+      "candidate_name": "VioraHope",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1181",
+      "candidate_name": "ValoraSure",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1182",
+      "candidate_name": "VeyanWell",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1183",
+      "candidate_name": "VenaWise",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1184",
+      "candidate_name": "VivenWise",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1185",
+      "candidate_name": "VitaraWise",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1186",
+      "candidate_name": "VirelSure",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1187",
+      "candidate_name": "VirelWay",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1188",
+      "candidate_name": "ValenWay",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1189",
+      "candidate_name": "VelaLink",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1190",
+      "candidate_name": "VitaGlow",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1191",
+      "candidate_name": "VelenaPath",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1192",
+      "candidate_name": "VeyanWay",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1193",
+      "candidate_name": "VeyraEase",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1194",
+      "candidate_name": "ValoraWay",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1195",
+      "candidate_name": "VeyanAlly",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1244",
+      "candidate_name": "RenorWise",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1245",
+      "candidate_name": "RayenPath",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1246",
+      "candidate_name": "RayenWay",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1247",
+      "candidate_name": "RioraAlly",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1248",
+      "candidate_name": "RenasCare",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1249",
+      "candidate_name": "RenasGuide",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1250",
+      "candidate_name": "ReliaCare",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1251",
+      "candidate_name": "RosanNexus",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1252",
+      "candidate_name": "RinelGlow",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1253",
+      "candidate_name": "ReliaPath",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1254",
+      "candidate_name": "RemeHope",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1255",
+      "candidate_name": "RivanSpan",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1256",
+      "candidate_name": "RenorLight",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1257",
+      "candidate_name": "RinelNexus",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1258",
+      "candidate_name": "RavelVita",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1259",
+      "candidate_name": "RevalWorld",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1260",
+      "candidate_name": "RevalSpan",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1261",
+      "candidate_name": "RilanWise",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1262",
+      "candidate_name": "RenaWise",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1263",
+      "candidate_name": "RelyWise",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1264",
+      "candidate_name": "ReliHaven",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1265",
+      "candidate_name": "RemeWell",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1266",
+      "candidate_name": "RovenSure",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1267",
+      "candidate_name": "RenorWay",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1268",
+      "candidate_name": "RevaHaven",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1269",
+      "candidate_name": "RoviaHope",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1270",
+      "candidate_name": "RevaGlow",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1271",
+      "candidate_name": "RilanAlly",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1272",
+      "candidate_name": "RovenGuide",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1273",
+      "candidate_name": "RoviaNexus",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1274",
+      "candidate_name": "RemePath",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1275",
+      "candidate_name": "RevalPulse",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1276",
+      "candidate_name": "RivaLink",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1277",
+      "candidate_name": "RenorHaven",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1278",
+      "candidate_name": "RoviaAid",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1279",
+      "candidate_name": "RinelGuide",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1280",
+      "candidate_name": "RioraLight",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1281",
+      "candidate_name": "RosanPulse",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1282",
+      "candidate_name": "RenaPath",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1283",
+      "candidate_name": "RevitaFlow",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1284",
+      "candidate_name": "RevalWise",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1285",
+      "candidate_name": "RenasPulse",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1286",
+      "candidate_name": "RevaWise",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1287",
+      "candidate_name": "RayenHeal",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1288",
+      "candidate_name": "RenaSure",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1289",
+      "candidate_name": "RoviaFlow",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1290",
+      "candidate_name": "RioraSure",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1291",
+      "candidate_name": "RivaWise",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1292",
+      "candidate_name": "RemeGuide",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1340",
+      "candidate_name": "NioraAlly",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1342",
+      "candidate_name": "NavenWise",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1343",
+      "candidate_name": "NevaEase",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1344",
+      "candidate_name": "NeriaWell",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1345",
+      "candidate_name": "NuralReach",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1346",
+      "candidate_name": "NavenNexus",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1347",
+      "candidate_name": "NuralVita",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1348",
+      "candidate_name": "NuriaEase",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1349",
+      "candidate_name": "NumenWise",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1350",
+      "candidate_name": "NalenWise",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1352",
+      "candidate_name": "NioraReach",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1354",
+      "candidate_name": "NuviaWay",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1355",
+      "candidate_name": "NuriaHeal",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1356",
+      "candidate_name": "NavisCare",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1357",
+      "candidate_name": "NeriaCare",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1358",
+      "candidate_name": "NuraGlow",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1359",
+      "candidate_name": "NavisVita",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1360",
+      "candidate_name": "NesanEase",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1361",
+      "candidate_name": "NorenSure",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1362",
+      "candidate_name": "NuviaLight",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1363",
+      "candidate_name": "NuviaHeal",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1364",
+      "candidate_name": "NuraLink",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1365",
+      "candidate_name": "NevinWorld",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1366",
+      "candidate_name": "NorenVita",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1367",
+      "candidate_name": "NivaBridge",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1368",
+      "candidate_name": "NuraEase",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1369",
+      "candidate_name": "NivarWise",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1370",
+      "candidate_name": "NuviaTrust",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1371",
+      "candidate_name": "NuralHaven",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1372",
+      "candidate_name": "NivaGlow",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1373",
+      "candidate_name": "NavenPath",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1374",
+      "candidate_name": "NovaWise",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1375",
+      "candidate_name": "NuraGuide",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1376",
+      "candidate_name": "NivaReach",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1377",
+      "candidate_name": "NeriaHaven",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1378",
+      "candidate_name": "NumenGlow",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1379",
+      "candidate_name": "NesanFlow",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1380",
+      "candidate_name": "NivaLink",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1381",
+      "candidate_name": "NavenSure",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:50:47.955+00:00",
+      "candidate_id": "VN-BR-1382",
+      "candidate_name": "NevaPath",
+      "record_version": 2,
+      "candidate_status": "Rejected permanently"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1383",
+      "candidate_name": "NuralWay",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1384",
+      "candidate_name": "NorenTrust",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1385",
+      "candidate_name": "NivaNexus",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1386",
+      "candidate_name": "NeriaWorld",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1387",
+      "candidate_name": "NalenSure",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1388",
+      "candidate_name": "NorenAlly",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1389",
+      "candidate_name": "NivaEase",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1390",
+      "candidate_name": "NivarNexus",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1391",
+      "candidate_name": "NovaHaven",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1441",
+      "candidate_name": "SanoHeal",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1442",
+      "candidate_name": "SoraEase",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1443",
+      "candidate_name": "SarinPulse",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1444",
+      "candidate_name": "SarinWell",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1445",
+      "candidate_name": "SelorAlly",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1446",
+      "candidate_name": "SanorHope",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1447",
+      "candidate_name": "SaviNexus",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1448",
+      "candidate_name": "SurePulse",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1449",
+      "candidate_name": "SeraSpan",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1450",
+      "candidate_name": "SoraAlly",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1451",
+      "candidate_name": "SuvenEase",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1452",
+      "candidate_name": "SaviTrust",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1453",
+      "candidate_name": "SanaPulse",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1454",
+      "candidate_name": "SuvenHaven",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1455",
+      "candidate_name": "SeraHope",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1456",
+      "candidate_name": "SarinTrust",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1457",
+      "candidate_name": "SoraWise",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1458",
+      "candidate_name": "SuviHealth",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1459",
+      "candidate_name": "SerenHope",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1460",
+      "candidate_name": "SanoAlly",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1461",
+      "candidate_name": "SinorLight",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1462",
+      "candidate_name": "SuvenNexus",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1463",
+      "candidate_name": "SeraFlow",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1464",
+      "candidate_name": "SolenSure",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1465",
+      "candidate_name": "SanaWorld",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1466",
+      "candidate_name": "SaviGlow",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1467",
+      "candidate_name": "SerenVita",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1468",
+      "candidate_name": "SelorWay",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1469",
+      "candidate_name": "SaviaHaven",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1470",
+      "candidate_name": "SanaWell",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1471",
+      "candidate_name": "SanoBridge",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1472",
+      "candidate_name": "SoraBridge",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1473",
+      "candidate_name": "SaviWell",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1474",
+      "candidate_name": "SeraSure",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1475",
+      "candidate_name": "SylanFlow",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1476",
+      "candidate_name": "SelaBridge",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1477",
+      "candidate_name": "SanorFlow",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1478",
+      "candidate_name": "SanoNexus",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1479",
+      "candidate_name": "SaviHealth",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1480",
+      "candidate_name": "SenaPath",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1481",
+      "candidate_name": "SorelReach",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1482",
+      "candidate_name": "SylanLink",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1483",
+      "candidate_name": "SeraVita",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1484",
+      "candidate_name": "SanaTrust",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1485",
+      "candidate_name": "SolenSpan",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1486",
+      "candidate_name": "SelaWell",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1487",
+      "candidate_name": "SolenNexus",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1488",
+      "candidate_name": "SinorGuide",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1489",
+      "candidate_name": "SoliSure",
+      "record_version": 1,
+      "candidate_status": "Awaiting review"
+    }
+  ]
+}
+
