@@ -5,9 +5,9 @@
 - Supabase project: `VARADA EMS 2.0` (`ftejxcycoiagbslnzaab`)
 - Protected DPR document: `public.international_healthcare_dpr_documents`
 - Document slug: `international-healthcare-strategy`
-- Published document version: `36`
-- Published document SHA-256: `cf81e7bbcb5ea18b67e8910d4d445393f033f1fc908306311d08a7f03dbb2899`
-- Edge Function: `hostinger-domain-intelligence`, version `3`
+- Published document version: `39`
+- Published document SHA-256: `708bad8ca30b2eb838847e997d902597882bb89d09bb09781a746fdbd8cfa4c7`
+- Edge Function: `hostinger-domain-intelligence`, version `4`
 - The existing `sandbox="allow-scripts allow-modals"`, CSP, authentication, watermarking, permissions, print controls and access restrictions remain unchanged.
 
 ## Database-first persistence
@@ -33,6 +33,9 @@ All Brand Discovery tables have RLS enabled, direct `anon`/`authenticated` acces
 - Taxes and domain-specific premium prices remain explicitly unavailable because the API does not expose them.
 - Failures append audit history and never overwrite a previous successful current result.
 - Bulk checks use a persistent Supabase queue with pause, resume, cancel, retry and scheduled worker support.
+- The worker processes up to 25 queued domain items per invocation, checks three candidate groups concurrently, and is scheduled every minute.
+- The DPR automatically polls active jobs every four seconds so progress and final availability refresh without a manual page reload.
+- Candidate-form checks render compact inline `.com available` and `.in available` status chips beside the check control.
 - No purchase, payment, DNS, registration, or reservation action is implemented.
 
 ## Candidate workspace
@@ -41,12 +44,13 @@ Selecting a candidate name opens a responsive modal with seven sections: overvie
 
 Current verified database state on 13 December 2026:
 
-- 508 unique candidate records.
-- 508 candidates with non-zero subjective researcher ratings.
-- 10 candidates with recorded management decisions.
-- 9 shortlisted candidates and 1 visual-identity request.
-- Existing management records are retained; archive actions never delete candidate history.
-- `livunet.com` and `livunet.in` were live-verified through Hostinger and stored with INR first-year and standard renewal catalogue pricing.
+- 500 unique candidate records.
+- 500 candidates with non-zero subjective researcher ratings.
+- 32 shortlisted candidates preserved without alteration.
+- 245 new single-word acronym candidates, with 49 names each beginning with L, V, R, N and S.
+- All 245 new candidates are 8-10 letters long and include a full healthcare-oriented acronym expansion and brand meaning.
+- All 490 exact domains for the new candidates (`.com` and `.in`) were live-checked as available and recorded with immutable verification evidence and current-domain rows.
+- Existing management records are retained; archive actions never delete candidate event history.
 
 Creative scores are subjective branding assessments, not measured consumer research. Domain availability and acceptable pricing remain mandatory gates, and trademark conflicts remain independent exclusion criteria.
 
@@ -54,7 +58,7 @@ Creative scores are subjective branding assessments, not measured consumer resea
 
 The protected Supabase candidate table is the sole source of truth for the naming register. The DPR no longer recreates historical embedded seed candidates when a record has been removed by management.
 
-The 13 December 2026 management reset retains the 10 shortlisted records and adds 490 new, unique, meaning-led candidates beginning with L, V, R, N or S. Every newly generated name is 8-10 letters long, has non-zero provisional researcher ratings, and keeps both `.com` and `.in` explicitly marked as unverified until a live Hostinger check is completed. The active register contains exactly 500 unique names.
+The 13 December 2026 management reset retains all 32 shortlisted records unchanged. Non-shortlisted compound candidates were replaced with 245 unique, single-word, meaning-led healthcare acronyms beginning with L, V, R, N or S. Each new name is 8-10 letters long, has non-zero provisional researcher ratings, and had both exact `.com` and `.in` domains live-verified as available at the recorded check time. The active register contains exactly 500 unique names. Domain availability is time-sensitive and is not guaranteed until registration is completed.
 
 ## Release preparation
 
@@ -62,8 +66,8 @@ The release builder replaces only the embedded Brand Discovery CSS and JavaScrip
 
 ```powershell
 node scripts/prepare-international-healthcare-brand-discovery-release.cjs `
-  .\.tmp\international-healthcare-brand-discovery-v36.html `
-  .\.tmp\international-healthcare-domain-intelligence-v37.html
+  .\.tmp\international-healthcare-brand-domains-v38.html `
+  .\.tmp\international-healthcare-brand-domains-v39.html
 ```
 
 The outer protected page provides a narrow postMessage bridge for approved Brand Discovery actions. The DPR iframe never receives the protected session token or the Hostinger secret.
