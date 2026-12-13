@@ -38,22 +38,10 @@ function replaceElementContent(html,openTag,closeTag,content,label){
   return html.slice(0,contentStart)+content+html.slice(end);
 }
 
-app=insertOnce(
-  app,
-  'const incoming=window.__VN_BRAND_DISCOVERY_PREVIEW_SEED__||{};',
-  "const executionState=(()=>{try{return JSON.parse(localStorage.getItem('vnHealthcareExecution')||'{}')}catch{return{}}})();\n  const incoming=executionState.brandDiscovery||{};",
-  'preview state seed'
-);
-app=insertOnce(
-  app,
-  "parent.postMessage({type:'vn-brand-preview-state',value:JSON.stringify(payload)},'*');",
-  "executionState.brandDiscovery=payload;localStorage.setItem('vnHealthcareExecution',JSON.stringify(executionState));",
-  'preview persistence adapter'
-);
 app=app
   .replace('Local implementation preview','Controlled naming workspace')
   .replace('Browser-local candidate data � no Supabase document or production record is being changed','Candidate decisions are saved through the existing protected DPR execution-state channel')
-  .replace('<button class="bd-btn subtle small" type="button" data-bd-action="reset-preview">Reset preview data</button>','<span class="bd-chip teal">Execution-state persistence active</span>');
+  .replace('Reset preview data','Reload from Supabase');
 
 let html=source;
 if(isIntegrated){
