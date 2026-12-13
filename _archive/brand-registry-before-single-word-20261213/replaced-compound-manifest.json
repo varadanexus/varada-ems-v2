@@ -1,6 +1,6 @@
 {
   "created_at": "2026-12-13T21:25:00+05:30",
-  "purpose": "Pre-replacement manifest. All shortlisted candidates excluded. These 245 compound candidates were replaced with dual-domain-available single-word acronym candidates.",
+  "purpose": "Pre-replacement candidate manifest prepared before 245 dual-domain-available single-word acronym candidates were inserted. Candidates that became shortlisted during execution were retained untouched; the additional removal manifest records the final non-shortlisted removals used to maintain exactly 500 active candidates.",
   "removed_count": 245,
   "records": [
     {
