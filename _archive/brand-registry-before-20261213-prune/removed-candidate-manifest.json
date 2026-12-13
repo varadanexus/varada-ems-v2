@@ -1,0 +1,4491 @@
+{
+  "created_at": "2026-12-13T16:45:00+05:30",
+  "document_slug": "international-healthcare-strategy",
+  "purpose": "Pre-deletion manifest for management-requested registry replacement. Shortlisted candidates were excluded.",
+  "removed_count": 498,
+  "records": [
+    {
+      "in_domain": "neovah.in",
+      "com_domain": "neovah.com",
+      "updated_at": "2026-12-13T06:21:42.005+00:00",
+      "candidate_id": "VN-BR-0001",
+      "candidate_name": "Neovah",
+      "record_version": 2,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "truaven.in",
+      "com_domain": "truaven.com",
+      "updated_at": "2026-12-13T10:42:13.647+00:00",
+      "candidate_id": "VN-BR-0002",
+      "candidate_name": "Truaven",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "alluvay.in",
+      "com_domain": "alluvay.com",
+      "updated_at": "2026-12-13T10:42:13.647+00:00",
+      "candidate_id": "VN-BR-0003",
+      "candidate_name": "Alluvay",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "amevell.in",
+      "com_domain": "amevell.com",
+      "updated_at": "2026-12-13T10:42:13.647+00:00",
+      "candidate_id": "VN-BR-0004",
+      "candidate_name": "Amevell",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "paxkind.in",
+      "com_domain": "paxkind.com",
+      "updated_at": "2026-12-13T10:42:13.647+00:00",
+      "candidate_id": "VN-BR-0005",
+      "candidate_name": "Paxkind",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "seravay.in",
+      "com_domain": "seravay.com",
+      "updated_at": "2026-12-13T10:42:13.647+00:00",
+      "candidate_id": "VN-BR-0006",
+      "candidate_name": "Seravay",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "merivow.in",
+      "com_domain": "merivow.com",
+      "updated_at": "2026-12-13T10:42:13.647+00:00",
+      "candidate_id": "VN-BR-0007",
+      "candidate_name": "Merivow",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "avowus.in",
+      "com_domain": "avowus.com",
+      "updated_at": "2026-12-13T10:42:13.647+00:00",
+      "candidate_id": "VN-BR-0008",
+      "candidate_name": "Avowus",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "ravaren.in",
+      "com_domain": "ravaren.com",
+      "updated_at": "2026-12-13T10:42:13.647+00:00",
+      "candidate_id": "VN-BR-0009",
+      "candidate_name": "Ravaren",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "lumivara.in",
+      "com_domain": "lumivara.com",
+      "updated_at": "2026-12-13T10:42:13.647+00:00",
+      "candidate_id": "VN-BR-0010",
+      "candidate_name": "Lumivara",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "liforia.in",
+      "com_domain": "liforia.com",
+      "updated_at": "2026-12-13T10:42:13.647+00:00",
+      "candidate_id": "VN-BR-0011",
+      "candidate_name": "Liforia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "livanta.in",
+      "com_domain": "livanta.com",
+      "updated_at": "2026-12-13T10:42:13.647+00:00",
+      "candidate_id": "VN-BR-0012",
+      "candidate_name": "Livanta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "luminexia.in",
+      "com_domain": "luminexia.com",
+      "updated_at": "2026-12-13T10:42:13.647+00:00",
+      "candidate_id": "VN-BR-0013",
+      "candidate_name": "Luminexia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "lucentra.in",
+      "com_domain": "lucentra.com",
+      "updated_at": "2026-12-13T10:42:13.647+00:00",
+      "candidate_id": "VN-BR-0014",
+      "candidate_name": "Lucentra",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "liorava.in",
+      "com_domain": "liorava.com",
+      "updated_at": "2026-12-13T10:42:13.647+00:00",
+      "candidate_id": "VN-BR-0015",
+      "candidate_name": "Liorava",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "leviora.in",
+      "com_domain": "leviora.com",
+      "updated_at": "2026-12-13T10:42:13.647+00:00",
+      "candidate_id": "VN-BR-0016",
+      "candidate_name": "Leviora",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "lumevia.in",
+      "com_domain": "lumevia.com",
+      "updated_at": "2026-12-13T10:42:13.647+00:00",
+      "candidate_id": "VN-BR-0017",
+      "candidate_name": "Lumevia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "lenovara.in",
+      "com_domain": "lenovara.com",
+      "updated_at": "2026-12-13T10:42:13.647+00:00",
+      "candidate_id": "VN-BR-0018",
+      "candidate_name": "Lenovara",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "lusoria.in",
+      "com_domain": "lusoria.com",
+      "updated_at": "2026-12-13T10:42:13.647+00:00",
+      "candidate_id": "VN-BR-0019",
+      "candidate_name": "Lusoria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "lumera.in",
+      "com_domain": "lumera.com",
+      "updated_at": "2026-12-13T10:42:13.647+00:00",
+      "candidate_id": "VN-BR-0020",
+      "candidate_name": "Lumera",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "livenza.in",
+      "com_domain": "livenza.com",
+      "updated_at": "2026-12-13T10:42:13.647+00:00",
+      "candidate_id": "VN-BR-0021",
+      "candidate_name": "Livenza",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "livarena.in",
+      "com_domain": "livarena.com",
+      "updated_at": "2026-12-13T10:42:13.647+00:00",
+      "candidate_id": "VN-BR-0022",
+      "candidate_name": "Livarena",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "lexavie.in",
+      "com_domain": "lexavie.com",
+      "updated_at": "2026-12-13T10:42:13.647+00:00",
+      "candidate_id": "VN-BR-0023",
+      "candidate_name": "Lexavie",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "lunavell.in",
+      "com_domain": "lunavell.com",
+      "updated_at": "2026-12-13T10:42:13.647+00:00",
+      "candidate_id": "VN-BR-0024",
+      "candidate_name": "Lunavell",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "luviora.in",
+      "com_domain": "luviora.com",
+      "updated_at": "2026-12-13T10:42:13.647+00:00",
+      "candidate_id": "VN-BR-0025",
+      "candidate_name": "Luviora",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "loravena.in",
+      "com_domain": "loravena.com",
+      "updated_at": "2026-12-13T10:42:13.647+00:00",
+      "candidate_id": "VN-BR-0026",
+      "candidate_name": "Loravena",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "lumavie.in",
+      "com_domain": "lumavie.com",
+      "updated_at": "2026-12-13T10:42:13.647+00:00",
+      "candidate_id": "VN-BR-0027",
+      "candidate_name": "Lumavie",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "lioraen.in",
+      "com_domain": "lioraen.com",
+      "updated_at": "2026-12-13T10:42:13.647+00:00",
+      "candidate_id": "VN-BR-0029",
+      "candidate_name": "Lioraen",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "virelia.in",
+      "com_domain": "virelia.com",
+      "updated_at": "2026-12-13T10:42:13.647+00:00",
+      "candidate_id": "VN-BR-0030",
+      "candidate_name": "Virelia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "valiora.in",
+      "com_domain": "valiora.com",
+      "updated_at": "2026-12-13T10:42:13.647+00:00",
+      "candidate_id": "VN-BR-0031",
+      "candidate_name": "Valiora",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "veyora.in",
+      "com_domain": "veyora.com",
+      "updated_at": "2026-12-13T10:42:13.647+00:00",
+      "candidate_id": "VN-BR-0032",
+      "candidate_name": "Veyora",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "velmora.in",
+      "com_domain": "velmora.com",
+      "updated_at": "2026-12-13T10:42:13.647+00:00",
+      "candidate_id": "VN-BR-0033",
+      "candidate_name": "Velmora",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "vitanza.in",
+      "com_domain": "vitanza.com",
+      "updated_at": "2026-12-13T10:42:13.647+00:00",
+      "candidate_id": "VN-BR-0034",
+      "candidate_name": "Vitanza",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "veridia.in",
+      "com_domain": "veridia.com",
+      "updated_at": "2026-12-13T10:42:13.647+00:00",
+      "candidate_id": "VN-BR-0035",
+      "candidate_name": "Veridia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "vireva.in",
+      "com_domain": "vireva.com",
+      "updated_at": "2026-12-13T10:42:13.647+00:00",
+      "candidate_id": "VN-BR-0036",
+      "candidate_name": "Vireva",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "vayentra.in",
+      "com_domain": "vayentra.com",
+      "updated_at": "2026-12-13T10:42:13.647+00:00",
+      "candidate_id": "VN-BR-0037",
+      "candidate_name": "Vayentra",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "veliora.in",
+      "com_domain": "veliora.com",
+      "updated_at": "2026-12-13T10:42:13.647+00:00",
+      "candidate_id": "VN-BR-0038",
+      "candidate_name": "Veliora",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "vionara.in",
+      "com_domain": "vionara.com",
+      "updated_at": "2026-12-13T10:42:13.647+00:00",
+      "candidate_id": "VN-BR-0039",
+      "candidate_name": "Vionara",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "veravie.in",
+      "com_domain": "veravie.com",
+      "updated_at": "2026-12-13T10:42:13.647+00:00",
+      "candidate_id": "VN-BR-0040",
+      "candidate_name": "Veravie",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "velesa.in",
+      "com_domain": "velesa.com",
+      "updated_at": "2026-12-13T10:42:13.647+00:00",
+      "candidate_id": "VN-BR-0041",
+      "candidate_name": "Velesa",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "varenza.in",
+      "com_domain": "varenza.com",
+      "updated_at": "2026-12-13T10:42:13.647+00:00",
+      "candidate_id": "VN-BR-0042",
+      "candidate_name": "Varenza",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "visentra.in",
+      "com_domain": "visentra.com",
+      "updated_at": "2026-12-13T10:42:13.647+00:00",
+      "candidate_id": "VN-BR-0043",
+      "candidate_name": "Visentra",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "vireon.in",
+      "com_domain": "vireon.com",
+      "updated_at": "2026-12-13T10:42:13.647+00:00",
+      "candidate_id": "VN-BR-0044",
+      "candidate_name": "Vireon",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "vireluna.in",
+      "com_domain": "vireluna.com",
+      "updated_at": "2026-12-13T10:42:13.647+00:00",
+      "candidate_id": "VN-BR-0045",
+      "candidate_name": "Vireluna",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "velavie.in",
+      "com_domain": "velavie.com",
+      "updated_at": "2026-12-13T10:42:13.647+00:00",
+      "candidate_id": "VN-BR-0046",
+      "candidate_name": "Velavie",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "vayonis.in",
+      "com_domain": "vayonis.com",
+      "updated_at": "2026-12-13T10:42:13.647+00:00",
+      "candidate_id": "VN-BR-0047",
+      "candidate_name": "Vayonis",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "veranova.in",
+      "com_domain": "veranova.com",
+      "updated_at": "2026-12-13T10:42:13.647+00:00",
+      "candidate_id": "VN-BR-0048",
+      "candidate_name": "Veranova",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "vitarelle.in",
+      "com_domain": "vitarelle.com",
+      "updated_at": "2026-12-13T10:42:13.647+00:00",
+      "candidate_id": "VN-BR-0049",
+      "candidate_name": "Vitarelle",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "reviora.in",
+      "com_domain": "reviora.com",
+      "updated_at": "2026-12-13T10:42:13.647+00:00",
+      "candidate_id": "VN-BR-0050",
+      "candidate_name": "Reviora",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "reliora.in",
+      "com_domain": "reliora.com",
+      "updated_at": "2026-12-13T10:42:13.647+00:00",
+      "candidate_id": "VN-BR-0051",
+      "candidate_name": "Reliora",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "rovea.in",
+      "com_domain": "rovea.com",
+      "updated_at": "2026-12-13T10:42:21.497+00:00",
+      "candidate_id": "VN-BR-0052",
+      "candidate_name": "Rovea",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "relyvia.in",
+      "com_domain": "relyvia.com",
+      "updated_at": "2026-12-13T10:42:21.497+00:00",
+      "candidate_id": "VN-BR-0053",
+      "candidate_name": "Relyvia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "raviona.in",
+      "com_domain": "raviona.com",
+      "updated_at": "2026-12-13T10:42:21.497+00:00",
+      "candidate_id": "VN-BR-0054",
+      "candidate_name": "Raviona",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "rivenza.in",
+      "com_domain": "rivenza.com",
+      "updated_at": "2026-12-13T10:42:21.497+00:00",
+      "candidate_id": "VN-BR-0055",
+      "candidate_name": "Rivenza",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "rosavia.in",
+      "com_domain": "rosavia.com",
+      "updated_at": "2026-12-13T10:42:21.497+00:00",
+      "candidate_id": "VN-BR-0056",
+      "candidate_name": "Rosavia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "renara.in",
+      "com_domain": "renara.com",
+      "updated_at": "2026-12-13T10:42:21.497+00:00",
+      "candidate_id": "VN-BR-0057",
+      "candidate_name": "Renara",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "reavon.in",
+      "com_domain": "reavon.com",
+      "updated_at": "2026-12-13T10:42:21.497+00:00",
+      "candidate_id": "VN-BR-0058",
+      "candidate_name": "Reavon",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "rivenor.in",
+      "com_domain": "rivenor.com",
+      "updated_at": "2026-12-13T10:42:21.497+00:00",
+      "candidate_id": "VN-BR-0059",
+      "candidate_name": "Rivenor",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "revalis.in",
+      "com_domain": "revalis.com",
+      "updated_at": "2026-12-13T10:42:21.497+00:00",
+      "candidate_id": "VN-BR-0060",
+      "candidate_name": "Revalis",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "riora.in",
+      "com_domain": "riora.com",
+      "updated_at": "2026-12-13T10:42:21.497+00:00",
+      "candidate_id": "VN-BR-0061",
+      "candidate_name": "Riora",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "ryvanta.in",
+      "com_domain": "ryvanta.com",
+      "updated_at": "2026-12-13T10:42:21.497+00:00",
+      "candidate_id": "VN-BR-0062",
+      "candidate_name": "Ryvanta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "resovia.in",
+      "com_domain": "resovia.com",
+      "updated_at": "2026-12-13T10:42:21.497+00:00",
+      "candidate_id": "VN-BR-0063",
+      "candidate_name": "Resovia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "rovella.in",
+      "com_domain": "rovella.com",
+      "updated_at": "2026-12-13T10:42:21.497+00:00",
+      "candidate_id": "VN-BR-0064",
+      "candidate_name": "Rovella",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "relavie.in",
+      "com_domain": "relavie.com",
+      "updated_at": "2026-12-13T10:42:21.497+00:00",
+      "candidate_id": "VN-BR-0065",
+      "candidate_name": "Relavie",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "rovevia.in",
+      "com_domain": "rovevia.com",
+      "updated_at": "2026-12-13T10:42:21.497+00:00",
+      "candidate_id": "VN-BR-0066",
+      "candidate_name": "Rovevia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "renastra.in",
+      "com_domain": "renastra.com",
+      "updated_at": "2026-12-13T10:42:21.497+00:00",
+      "candidate_id": "VN-BR-0067",
+      "candidate_name": "Renastra",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "raviora.in",
+      "com_domain": "raviora.com",
+      "updated_at": "2026-12-13T10:42:21.497+00:00",
+      "candidate_id": "VN-BR-0068",
+      "candidate_name": "Raviora",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "revanel.in",
+      "com_domain": "revanel.com",
+      "updated_at": "2026-12-13T10:42:21.497+00:00",
+      "candidate_id": "VN-BR-0069",
+      "candidate_name": "Revanel",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "nuviora.in",
+      "com_domain": "nuviora.com",
+      "updated_at": "2026-12-13T10:42:21.497+00:00",
+      "candidate_id": "VN-BR-0070",
+      "candidate_name": "Nuviora",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "nevara.in",
+      "com_domain": "nevara.com",
+      "updated_at": "2026-12-13T10:42:21.497+00:00",
+      "candidate_id": "VN-BR-0071",
+      "candidate_name": "Nevara",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "novelia.in",
+      "com_domain": "novelia.com",
+      "updated_at": "2026-12-13T10:42:21.497+00:00",
+      "candidate_id": "VN-BR-0072",
+      "candidate_name": "Novelia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "nurevia.in",
+      "com_domain": "nurevia.com",
+      "updated_at": "2026-12-13T10:42:21.497+00:00",
+      "candidate_id": "VN-BR-0073",
+      "candidate_name": "Nurevia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "naviora.in",
+      "com_domain": "naviora.com",
+      "updated_at": "2026-12-13T10:42:21.497+00:00",
+      "candidate_id": "VN-BR-0074",
+      "candidate_name": "Naviora",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "neoriva.in",
+      "com_domain": "neoriva.com",
+      "updated_at": "2026-12-13T10:42:21.497+00:00",
+      "candidate_id": "VN-BR-0075",
+      "candidate_name": "Neoriva",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "nivella.in",
+      "com_domain": "nivella.com",
+      "updated_at": "2026-12-13T10:42:21.497+00:00",
+      "candidate_id": "VN-BR-0076",
+      "candidate_name": "Nivella",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "novanta.in",
+      "com_domain": "novanta.com",
+      "updated_at": "2026-12-13T10:42:21.497+00:00",
+      "candidate_id": "VN-BR-0077",
+      "candidate_name": "Novanta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "nexora.in",
+      "com_domain": "nexora.com",
+      "updated_at": "2026-12-13T10:42:21.497+00:00",
+      "candidate_id": "VN-BR-0078",
+      "candidate_name": "Nexora",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "nerovia.in",
+      "com_domain": "nerovia.com",
+      "updated_at": "2026-12-13T10:42:21.497+00:00",
+      "candidate_id": "VN-BR-0079",
+      "candidate_name": "Nerovia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "novelya.in",
+      "com_domain": "novelya.com",
+      "updated_at": "2026-12-13T10:42:21.497+00:00",
+      "candidate_id": "VN-BR-0080",
+      "candidate_name": "Novelya",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "nurenta.in",
+      "com_domain": "nurenta.com",
+      "updated_at": "2026-12-13T10:42:21.497+00:00",
+      "candidate_id": "VN-BR-0081",
+      "candidate_name": "Nurenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "navelia.in",
+      "com_domain": "navelia.com",
+      "updated_at": "2026-12-13T10:42:21.497+00:00",
+      "candidate_id": "VN-BR-0082",
+      "candidate_name": "Navelia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "nuvanta.in",
+      "com_domain": "nuvanta.com",
+      "updated_at": "2026-12-13T10:42:21.497+00:00",
+      "candidate_id": "VN-BR-0083",
+      "candidate_name": "Nuvanta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "nevala.in",
+      "com_domain": "nevala.com",
+      "updated_at": "2026-12-13T10:42:21.497+00:00",
+      "candidate_id": "VN-BR-0084",
+      "candidate_name": "Nevala",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "nuvarelle.in",
+      "com_domain": "nuvarelle.com",
+      "updated_at": "2026-12-13T10:42:21.497+00:00",
+      "candidate_id": "VN-BR-0085",
+      "candidate_name": "Nuvarelle",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "neovira.in",
+      "com_domain": "neovira.com",
+      "updated_at": "2026-12-13T10:42:21.497+00:00",
+      "candidate_id": "VN-BR-0086",
+      "candidate_name": "Neovira",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "nurelia.in",
+      "com_domain": "nurelia.com",
+      "updated_at": "2026-12-13T10:42:21.497+00:00",
+      "candidate_id": "VN-BR-0087",
+      "candidate_name": "Nurelia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "navaren.in",
+      "com_domain": "navaren.com",
+      "updated_at": "2026-12-13T10:42:21.497+00:00",
+      "candidate_id": "VN-BR-0088",
+      "candidate_name": "Navaren",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "noviora.in",
+      "com_domain": "noviora.com",
+      "updated_at": "2026-12-13T10:42:21.497+00:00",
+      "candidate_id": "VN-BR-0089",
+      "candidate_name": "Noviora",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "solivara.in",
+      "com_domain": "solivara.com",
+      "updated_at": "2026-12-13T10:42:21.497+00:00",
+      "candidate_id": "VN-BR-0090",
+      "candidate_name": "Solivara",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "seriora.in",
+      "com_domain": "seriora.com",
+      "updated_at": "2026-12-13T10:42:21.497+00:00",
+      "candidate_id": "VN-BR-0091",
+      "candidate_name": "Seriora",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "senvora.in",
+      "com_domain": "senvora.com",
+      "updated_at": "2026-12-13T10:42:21.497+00:00",
+      "candidate_id": "VN-BR-0092",
+      "candidate_name": "Senvora",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "saluvia.in",
+      "com_domain": "saluvia.com",
+      "updated_at": "2026-12-13T10:42:21.497+00:00",
+      "candidate_id": "VN-BR-0093",
+      "candidate_name": "Saluvia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "seviora.in",
+      "com_domain": "seviora.com",
+      "updated_at": "2026-12-13T10:42:21.497+00:00",
+      "candidate_id": "VN-BR-0094",
+      "candidate_name": "Seviora",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "serevia.in",
+      "com_domain": "serevia.com",
+      "updated_at": "2026-12-13T10:42:21.497+00:00",
+      "candidate_id": "VN-BR-0095",
+      "candidate_name": "Serevia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "seliora.in",
+      "com_domain": "seliora.com",
+      "updated_at": "2026-12-13T10:42:21.497+00:00",
+      "candidate_id": "VN-BR-0097",
+      "candidate_name": "Seliora",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "sorenta.in",
+      "com_domain": "sorenta.com",
+      "updated_at": "2026-12-13T10:42:21.497+00:00",
+      "candidate_id": "VN-BR-0098",
+      "candidate_name": "Sorenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "solenya.in",
+      "com_domain": "solenya.com",
+      "updated_at": "2026-12-13T10:42:21.497+00:00",
+      "candidate_id": "VN-BR-0099",
+      "candidate_name": "Solenya",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "suravia.in",
+      "com_domain": "suravia.com",
+      "updated_at": "2026-12-13T10:42:21.497+00:00",
+      "candidate_id": "VN-BR-0100",
+      "candidate_name": "Suravia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "saviora.in",
+      "com_domain": "saviora.com",
+      "updated_at": "2026-12-13T10:42:21.497+00:00",
+      "candidate_id": "VN-BR-0101",
+      "candidate_name": "Saviora",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "serenza.in",
+      "com_domain": "serenza.com",
+      "updated_at": "2026-12-13T10:42:21.497+00:00",
+      "candidate_id": "VN-BR-0102",
+      "candidate_name": "Serenza",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "sorevia.in",
+      "com_domain": "sorevia.com",
+      "updated_at": "2026-12-13T10:42:25.562+00:00",
+      "candidate_id": "VN-BR-0103",
+      "candidate_name": "Sorevia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "synara.in",
+      "com_domain": "synara.com",
+      "updated_at": "2026-12-13T10:42:25.562+00:00",
+      "candidate_id": "VN-BR-0104",
+      "candidate_name": "Synara",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "senuvia.in",
+      "com_domain": "senuvia.com",
+      "updated_at": "2026-12-13T10:42:25.562+00:00",
+      "candidate_id": "VN-BR-0105",
+      "candidate_name": "Senuvia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "solviera.in",
+      "com_domain": "solviera.com",
+      "updated_at": "2026-12-13T10:42:25.562+00:00",
+      "candidate_id": "VN-BR-0106",
+      "candidate_name": "Solviera",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "seranex.in",
+      "com_domain": "seranex.com",
+      "updated_at": "2026-12-13T10:42:25.562+00:00",
+      "candidate_id": "VN-BR-0107",
+      "candidate_name": "Seranex",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "selavon.in",
+      "com_domain": "selavon.com",
+      "updated_at": "2026-12-13T10:42:25.562+00:00",
+      "candidate_id": "VN-BR-0108",
+      "candidate_name": "Selavon",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "suviora.in",
+      "com_domain": "suviora.com",
+      "updated_at": "2026-12-13T10:42:25.562+00:00",
+      "candidate_id": "VN-BR-0109",
+      "candidate_name": "Suviora",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "luminavera.in",
+      "com_domain": "luminavera.com",
+      "updated_at": "2026-12-13T10:42:25.562+00:00",
+      "candidate_id": "VN-BR-0110",
+      "candidate_name": "Luminavera",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "lioranexa.in",
+      "com_domain": "lioranexa.com",
+      "updated_at": "2026-12-13T10:42:25.562+00:00",
+      "candidate_id": "VN-BR-0111",
+      "candidate_name": "Lioranexa",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "levantoria.in",
+      "com_domain": "levantoria.com",
+      "updated_at": "2026-12-13T10:42:25.562+00:00",
+      "candidate_id": "VN-BR-0112",
+      "candidate_name": "Levantoria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "lucenvara.in",
+      "com_domain": "lucenvara.com",
+      "updated_at": "2026-12-13T10:42:25.562+00:00",
+      "candidate_id": "VN-BR-0113",
+      "candidate_name": "Lucenvara",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "lumezoria.in",
+      "com_domain": "lumezoria.com",
+      "updated_at": "2026-12-13T10:42:25.562+00:00",
+      "candidate_id": "VN-BR-0114",
+      "candidate_name": "Lumezoria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "lifavanta.in",
+      "com_domain": "lifavanta.com",
+      "updated_at": "2026-12-13T10:42:25.562+00:00",
+      "candidate_id": "VN-BR-0115",
+      "candidate_name": "Lifavanta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "lorenzavia.in",
+      "com_domain": "lorenzavia.com",
+      "updated_at": "2026-12-13T10:42:25.562+00:00",
+      "candidate_id": "VN-BR-0116",
+      "candidate_name": "Lorenzavia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "luminorelle.in",
+      "com_domain": "luminorelle.com",
+      "updated_at": "2026-12-13T10:42:25.562+00:00",
+      "candidate_id": "VN-BR-0117",
+      "candidate_name": "Luminorelle",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "livoresta.in",
+      "com_domain": "livoresta.com",
+      "updated_at": "2026-12-13T10:42:25.562+00:00",
+      "candidate_id": "VN-BR-0118",
+      "candidate_name": "Livoresta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "lusivanta.in",
+      "com_domain": "lusivanta.com",
+      "updated_at": "2026-12-13T10:42:25.562+00:00",
+      "candidate_id": "VN-BR-0119",
+      "candidate_name": "Lusivanta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "lenovielle.in",
+      "com_domain": "lenovielle.com",
+      "updated_at": "2026-12-13T10:42:25.562+00:00",
+      "candidate_id": "VN-BR-0120",
+      "candidate_name": "Lenovielle",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "lucaviora.in",
+      "com_domain": "lucaviora.com",
+      "updated_at": "2026-12-13T10:42:25.562+00:00",
+      "candidate_id": "VN-BR-0121",
+      "candidate_name": "Lucaviora",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "lumirevia.in",
+      "com_domain": "lumirevia.com",
+      "updated_at": "2026-12-13T10:42:25.562+00:00",
+      "candidate_id": "VN-BR-0122",
+      "candidate_name": "Lumirevia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "livenastra.in",
+      "com_domain": "livenastra.com",
+      "updated_at": "2026-12-13T10:42:25.562+00:00",
+      "candidate_id": "VN-BR-0123",
+      "candidate_name": "Livenastra",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "loravienta.in",
+      "com_domain": "loravienta.com",
+      "updated_at": "2026-12-13T10:42:25.562+00:00",
+      "candidate_id": "VN-BR-0124",
+      "candidate_name": "Loravienta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "levonaria.in",
+      "com_domain": "levonaria.com",
+      "updated_at": "2026-12-13T10:42:25.562+00:00",
+      "candidate_id": "VN-BR-0125",
+      "candidate_name": "Levonaria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "luseravia.in",
+      "com_domain": "luseravia.com",
+      "updated_at": "2026-12-13T10:42:25.562+00:00",
+      "candidate_id": "VN-BR-0126",
+      "candidate_name": "Luseravia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "lumivelle.in",
+      "com_domain": "lumivelle.com",
+      "updated_at": "2026-12-13T10:42:25.562+00:00",
+      "candidate_id": "VN-BR-0127",
+      "candidate_name": "Lumivelle",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "liorenova.in",
+      "com_domain": "liorenova.com",
+      "updated_at": "2026-12-13T10:42:25.562+00:00",
+      "candidate_id": "VN-BR-0128",
+      "candidate_name": "Liorenova",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "laventira.in",
+      "com_domain": "laventira.com",
+      "updated_at": "2026-12-13T10:42:25.562+00:00",
+      "candidate_id": "VN-BR-0129",
+      "candidate_name": "Laventira",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "luminovia.in",
+      "com_domain": "luminovia.com",
+      "updated_at": "2026-12-13T10:42:25.562+00:00",
+      "candidate_id": "VN-BR-0130",
+      "candidate_name": "Luminovia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "vayloria.in",
+      "com_domain": "vayloria.com",
+      "updated_at": "2026-12-13T10:42:25.562+00:00",
+      "candidate_id": "VN-BR-0131",
+      "candidate_name": "Vayloria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "virelanta.in",
+      "com_domain": "virelanta.com",
+      "updated_at": "2026-12-13T10:42:25.562+00:00",
+      "candidate_id": "VN-BR-0132",
+      "candidate_name": "Virelanta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "velanovia.in",
+      "com_domain": "velanovia.com",
+      "updated_at": "2026-12-13T10:42:25.562+00:00",
+      "candidate_id": "VN-BR-0133",
+      "candidate_name": "Velanovia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "vitanoria.in",
+      "com_domain": "vitanoria.com",
+      "updated_at": "2026-12-13T10:42:25.562+00:00",
+      "candidate_id": "VN-BR-0134",
+      "candidate_name": "Vitanoria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "veralume.in",
+      "com_domain": "veralume.com",
+      "updated_at": "2026-12-13T10:42:25.562+00:00",
+      "candidate_id": "VN-BR-0135",
+      "candidate_name": "Veralume",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "vionastra.in",
+      "com_domain": "vionastra.com",
+      "updated_at": "2026-12-13T10:42:25.562+00:00",
+      "candidate_id": "VN-BR-0136",
+      "candidate_name": "Vionastra",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "valenovia.in",
+      "com_domain": "valenovia.com",
+      "updated_at": "2026-12-13T10:42:25.562+00:00",
+      "candidate_id": "VN-BR-0137",
+      "candidate_name": "Valenovia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "virecenta.in",
+      "com_domain": "virecenta.com",
+      "updated_at": "2026-12-13T10:42:25.562+00:00",
+      "candidate_id": "VN-BR-0138",
+      "candidate_name": "Virecenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "veloravia.in",
+      "com_domain": "veloravia.com",
+      "updated_at": "2026-12-13T10:42:25.562+00:00",
+      "candidate_id": "VN-BR-0139",
+      "candidate_name": "Veloravia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "vaylentra.in",
+      "com_domain": "vaylentra.com",
+      "updated_at": "2026-12-13T10:42:25.562+00:00",
+      "candidate_id": "VN-BR-0140",
+      "candidate_name": "Vaylentra",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "verivanta.in",
+      "com_domain": "verivanta.com",
+      "updated_at": "2026-12-13T10:42:25.562+00:00",
+      "candidate_id": "VN-BR-0141",
+      "candidate_name": "Verivanta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "vitanelle.in",
+      "com_domain": "vitanelle.com",
+      "updated_at": "2026-12-13T10:42:25.562+00:00",
+      "candidate_id": "VN-BR-0142",
+      "candidate_name": "Vitanelle",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "varenovia.in",
+      "com_domain": "varenovia.com",
+      "updated_at": "2026-12-13T10:42:25.562+00:00",
+      "candidate_id": "VN-BR-0143",
+      "candidate_name": "Varenovia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "virestara.in",
+      "com_domain": "virestara.com",
+      "updated_at": "2026-12-13T10:42:25.562+00:00",
+      "candidate_id": "VN-BR-0144",
+      "candidate_name": "Virestara",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "valioraen.in",
+      "com_domain": "valioraen.com",
+      "updated_at": "2026-12-13T10:42:25.562+00:00",
+      "candidate_id": "VN-BR-0145",
+      "candidate_name": "Valioraen",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "velanexa.in",
+      "com_domain": "velanexa.com",
+      "updated_at": "2026-12-13T10:42:25.562+00:00",
+      "candidate_id": "VN-BR-0146",
+      "candidate_name": "Velanexa",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "vitanexa.in",
+      "com_domain": "vitanexa.com",
+      "updated_at": "2026-12-13T10:42:25.562+00:00",
+      "candidate_id": "VN-BR-0147",
+      "candidate_name": "Vitanexa",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "veraliora.in",
+      "com_domain": "veraliora.com",
+      "updated_at": "2026-12-13T10:42:25.562+00:00",
+      "candidate_id": "VN-BR-0148",
+      "candidate_name": "Veraliora",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "virevania.in",
+      "com_domain": "virevania.com",
+      "updated_at": "2026-12-13T10:42:25.562+00:00",
+      "candidate_id": "VN-BR-0149",
+      "candidate_name": "Virevania",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "vayorenta.in",
+      "com_domain": "vayorenta.com",
+      "updated_at": "2026-12-13T10:42:25.562+00:00",
+      "candidate_id": "VN-BR-0150",
+      "candidate_name": "Vayorenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "relivanta.in",
+      "com_domain": "relivanta.com",
+      "updated_at": "2026-12-13T10:42:25.562+00:00",
+      "candidate_id": "VN-BR-0151",
+      "candidate_name": "Relivanta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "rovenaria.in",
+      "com_domain": "rovenaria.com",
+      "updated_at": "2026-12-13T10:42:25.562+00:00",
+      "candidate_id": "VN-BR-0152",
+      "candidate_name": "Rovenaria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "renasovia.in",
+      "com_domain": "renasovia.com",
+      "updated_at": "2026-12-13T10:42:27.996+00:00",
+      "candidate_id": "VN-BR-0153",
+      "candidate_name": "Renasovia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "revialume.in",
+      "com_domain": "revialume.com",
+      "updated_at": "2026-12-13T10:42:27.996+00:00",
+      "candidate_id": "VN-BR-0154",
+      "candidate_name": "Revialume",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "raveliora.in",
+      "com_domain": "raveliora.com",
+      "updated_at": "2026-12-13T10:42:27.996+00:00",
+      "candidate_id": "VN-BR-0155",
+      "candidate_name": "Raveliora",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "rivenastra.in",
+      "com_domain": "rivenastra.com",
+      "updated_at": "2026-12-13T10:42:27.996+00:00",
+      "candidate_id": "VN-BR-0156",
+      "candidate_name": "Rivenastra",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "rosaventa.in",
+      "com_domain": "rosaventa.com",
+      "updated_at": "2026-12-13T10:42:27.996+00:00",
+      "candidate_id": "VN-BR-0157",
+      "candidate_name": "Rosaventa",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "relanovia.in",
+      "com_domain": "relanovia.com",
+      "updated_at": "2026-12-13T10:42:27.996+00:00",
+      "candidate_id": "VN-BR-0158",
+      "candidate_name": "Relanovia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "renavelle.in",
+      "com_domain": "renavelle.com",
+      "updated_at": "2026-12-13T10:42:27.996+00:00",
+      "candidate_id": "VN-BR-0159",
+      "candidate_name": "Renavelle",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "ravioren.in",
+      "com_domain": "ravioren.com",
+      "updated_at": "2026-12-13T10:42:27.996+00:00",
+      "candidate_id": "VN-BR-0160",
+      "candidate_name": "Ravioren",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "resolvia.in",
+      "com_domain": "resolvia.com",
+      "updated_at": "2026-12-13T10:42:27.996+00:00",
+      "candidate_id": "VN-BR-0161",
+      "candidate_name": "Resolvia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "relycenta.in",
+      "com_domain": "relycenta.com",
+      "updated_at": "2026-12-13T10:42:27.996+00:00",
+      "candidate_id": "VN-BR-0162",
+      "candidate_name": "Relycenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "revonaria.in",
+      "com_domain": "revonaria.com",
+      "updated_at": "2026-12-13T10:42:27.996+00:00",
+      "candidate_id": "VN-BR-0163",
+      "candidate_name": "Revonaria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "ravelume.in",
+      "com_domain": "ravelume.com",
+      "updated_at": "2026-12-13T10:42:27.996+00:00",
+      "candidate_id": "VN-BR-0164",
+      "candidate_name": "Ravelume",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "rioranexa.in",
+      "com_domain": "rioranexa.com",
+      "updated_at": "2026-12-13T10:42:27.996+00:00",
+      "candidate_id": "VN-BR-0165",
+      "candidate_name": "Rioranexa",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "rovianelle.in",
+      "com_domain": "rovianelle.com",
+      "updated_at": "2026-12-13T10:42:27.996+00:00",
+      "candidate_id": "VN-BR-0166",
+      "candidate_name": "Rovianelle",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "relynova.in",
+      "com_domain": "relynova.com",
+      "updated_at": "2026-12-13T10:42:27.996+00:00",
+      "candidate_id": "VN-BR-0167",
+      "candidate_name": "Relynova",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "rivenelle.in",
+      "com_domain": "rivenelle.com",
+      "updated_at": "2026-12-13T10:42:27.996+00:00",
+      "candidate_id": "VN-BR-0168",
+      "candidate_name": "Rivenelle",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "raventoria.in",
+      "com_domain": "raventoria.com",
+      "updated_at": "2026-12-13T10:42:27.996+00:00",
+      "candidate_id": "VN-BR-0169",
+      "candidate_name": "Raventoria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "revaliora.in",
+      "com_domain": "revaliora.com",
+      "updated_at": "2026-12-13T10:42:27.996+00:00",
+      "candidate_id": "VN-BR-0170",
+      "candidate_name": "Revaliora",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "nuvacenta.in",
+      "com_domain": "nuvacenta.com",
+      "updated_at": "2026-12-13T10:42:27.996+00:00",
+      "candidate_id": "VN-BR-0171",
+      "candidate_name": "Nuvacenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "neovanta.in",
+      "com_domain": "neovanta.com",
+      "updated_at": "2026-12-13T10:42:27.996+00:00",
+      "candidate_id": "VN-BR-0172",
+      "candidate_name": "Neovanta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "navilume.in",
+      "com_domain": "navilume.com",
+      "updated_at": "2026-12-13T10:42:27.996+00:00",
+      "candidate_id": "VN-BR-0173",
+      "candidate_name": "Navilume",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "nurenovia.in",
+      "com_domain": "nurenovia.com",
+      "updated_at": "2026-12-13T10:42:27.996+00:00",
+      "candidate_id": "VN-BR-0174",
+      "candidate_name": "Nurenovia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "novarenta.in",
+      "com_domain": "novarenta.com",
+      "updated_at": "2026-12-13T10:42:27.996+00:00",
+      "candidate_id": "VN-BR-0175",
+      "candidate_name": "Novarenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "nexaviora.in",
+      "com_domain": "nexaviora.com",
+      "updated_at": "2026-12-13T10:42:27.996+00:00",
+      "candidate_id": "VN-BR-0176",
+      "candidate_name": "Nexaviora",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "nivalenta.in",
+      "com_domain": "nivalenta.com",
+      "updated_at": "2026-12-13T10:42:27.996+00:00",
+      "candidate_id": "VN-BR-0177",
+      "candidate_name": "Nivalenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "neoravia.in",
+      "com_domain": "neoravia.com",
+      "updated_at": "2026-12-13T10:42:27.996+00:00",
+      "candidate_id": "VN-BR-0178",
+      "candidate_name": "Neoravia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "nuveliora.in",
+      "com_domain": "nuveliora.com",
+      "updated_at": "2026-12-13T10:42:27.996+00:00",
+      "candidate_id": "VN-BR-0179",
+      "candidate_name": "Nuveliora",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "navanexa.in",
+      "com_domain": "navanexa.com",
+      "updated_at": "2026-12-13T10:42:27.996+00:00",
+      "candidate_id": "VN-BR-0180",
+      "candidate_name": "Navanexa",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "novirelle.in",
+      "com_domain": "novirelle.com",
+      "updated_at": "2026-12-13T10:42:27.996+00:00",
+      "candidate_id": "VN-BR-0181",
+      "candidate_name": "Novirelle",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "nurestara.in",
+      "com_domain": "nurestara.com",
+      "updated_at": "2026-12-13T10:42:27.996+00:00",
+      "candidate_id": "VN-BR-0182",
+      "candidate_name": "Nurestara",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "nevalume.in",
+      "com_domain": "nevalume.com",
+      "updated_at": "2026-12-13T10:42:27.996+00:00",
+      "candidate_id": "VN-BR-0183",
+      "candidate_name": "Nevalume",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "nuviantra.in",
+      "com_domain": "nuviantra.com",
+      "updated_at": "2026-12-13T10:42:27.996+00:00",
+      "candidate_id": "VN-BR-0184",
+      "candidate_name": "Nuviantra",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "navorelia.in",
+      "com_domain": "navorelia.com",
+      "updated_at": "2026-12-13T10:42:27.996+00:00",
+      "candidate_id": "VN-BR-0185",
+      "candidate_name": "Navorelia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "novacenta.in",
+      "com_domain": "novacenta.com",
+      "updated_at": "2026-12-13T10:42:27.996+00:00",
+      "candidate_id": "VN-BR-0186",
+      "candidate_name": "Novacenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "nelyviora.in",
+      "com_domain": "nelyviora.com",
+      "updated_at": "2026-12-13T10:42:27.996+00:00",
+      "candidate_id": "VN-BR-0187",
+      "candidate_name": "Nelyviora",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "nurevanta.in",
+      "com_domain": "nurevanta.com",
+      "updated_at": "2026-12-13T10:42:27.996+00:00",
+      "candidate_id": "VN-BR-0188",
+      "candidate_name": "Nurevanta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "nexalume.in",
+      "com_domain": "nexalume.com",
+      "updated_at": "2026-12-13T10:42:27.996+00:00",
+      "candidate_id": "VN-BR-0189",
+      "candidate_name": "Nexalume",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "neovella.in",
+      "com_domain": "neovella.com",
+      "updated_at": "2026-12-13T10:42:27.996+00:00",
+      "candidate_id": "VN-BR-0190",
+      "candidate_name": "Neovella",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "solanovia.in",
+      "com_domain": "solanovia.com",
+      "updated_at": "2026-12-13T10:42:27.996+00:00",
+      "candidate_id": "VN-BR-0191",
+      "candidate_name": "Solanovia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "serevanta.in",
+      "com_domain": "serevanta.com",
+      "updated_at": "2026-12-13T10:42:27.996+00:00",
+      "candidate_id": "VN-BR-0192",
+      "candidate_name": "Serevanta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "selanexa.in",
+      "com_domain": "selanexa.com",
+      "updated_at": "2026-12-13T10:42:27.996+00:00",
+      "candidate_id": "VN-BR-0193",
+      "candidate_name": "Selanexa",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "suvicentra.in",
+      "com_domain": "suvicentra.com",
+      "updated_at": "2026-12-13T10:42:27.996+00:00",
+      "candidate_id": "VN-BR-0194",
+      "candidate_name": "Suvicentra",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "serenovia.in",
+      "com_domain": "serenovia.com",
+      "updated_at": "2026-12-13T10:42:27.996+00:00",
+      "candidate_id": "VN-BR-0195",
+      "candidate_name": "Serenovia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "saluvanta.in",
+      "com_domain": "saluvanta.com",
+      "updated_at": "2026-12-13T10:42:27.996+00:00",
+      "candidate_id": "VN-BR-0196",
+      "candidate_name": "Saluvanta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "sorianexa.in",
+      "com_domain": "sorianexa.com",
+      "updated_at": "2026-12-13T10:42:27.996+00:00",
+      "candidate_id": "VN-BR-0197",
+      "candidate_name": "Sorianexa",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "solivelle.in",
+      "com_domain": "solivelle.com",
+      "updated_at": "2026-12-13T10:42:27.996+00:00",
+      "candidate_id": "VN-BR-0198",
+      "candidate_name": "Solivelle",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "senaviora.in",
+      "com_domain": "senaviora.com",
+      "updated_at": "2026-12-13T10:42:27.996+00:00",
+      "candidate_id": "VN-BR-0199",
+      "candidate_name": "Senaviora",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "serecenta.in",
+      "com_domain": "serecenta.com",
+      "updated_at": "2026-12-13T10:42:27.996+00:00",
+      "candidate_id": "VN-BR-0200",
+      "candidate_name": "Serecenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "sylavanta.in",
+      "com_domain": "sylavanta.com",
+      "updated_at": "2026-12-13T10:42:27.996+00:00",
+      "candidate_id": "VN-BR-0201",
+      "candidate_name": "Sylavanta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "soreliora.in",
+      "com_domain": "soreliora.com",
+      "updated_at": "2026-12-13T10:42:27.996+00:00",
+      "candidate_id": "VN-BR-0202",
+      "candidate_name": "Soreliora",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "suranovia.in",
+      "com_domain": "suranovia.com",
+      "updated_at": "2026-12-13T10:42:29.893+00:00",
+      "candidate_id": "VN-BR-0203",
+      "candidate_name": "Suranovia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "solavienta.in",
+      "com_domain": "solavienta.com",
+      "updated_at": "2026-12-13T10:42:29.893+00:00",
+      "candidate_id": "VN-BR-0204",
+      "candidate_name": "Solavienta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "senorelle.in",
+      "com_domain": "senorelle.com",
+      "updated_at": "2026-12-13T10:42:29.893+00:00",
+      "candidate_id": "VN-BR-0205",
+      "candidate_name": "Senorelle",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "seralume.in",
+      "com_domain": "seralume.com",
+      "updated_at": "2026-12-13T10:42:29.893+00:00",
+      "candidate_id": "VN-BR-0206",
+      "candidate_name": "Seralume",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "selaviora.in",
+      "com_domain": "selaviora.com",
+      "updated_at": "2026-12-13T10:42:29.893+00:00",
+      "candidate_id": "VN-BR-0207",
+      "candidate_name": "Selaviora",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "suvenastra.in",
+      "com_domain": "suvenastra.com",
+      "updated_at": "2026-12-13T10:42:29.893+00:00",
+      "candidate_id": "VN-BR-0208",
+      "candidate_name": "Suvenastra",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "sorianelle.in",
+      "com_domain": "sorianelle.com",
+      "updated_at": "2026-12-13T10:42:29.893+00:00",
+      "candidate_id": "VN-BR-0209",
+      "candidate_name": "Sorianelle",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "serenexa.in",
+      "com_domain": "serenexa.com",
+      "updated_at": "2026-12-13T10:42:29.893+00:00",
+      "candidate_id": "VN-BR-0210",
+      "candidate_name": "Serenexa",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "lioracendria.in",
+      "com_domain": "lioracendria.com",
+      "updated_at": "2026-12-13T10:42:29.893+00:00",
+      "candidate_id": "VN-BR-0211",
+      "candidate_name": "Lioracendria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "lumenanavlume.in",
+      "com_domain": "lumenanavlume.com",
+      "updated_at": "2026-12-13T10:42:29.893+00:00",
+      "candidate_id": "VN-BR-0212",
+      "candidate_name": "Lumenanavlume",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "luceravensenta.in",
+      "com_domain": "luceravensenta.com",
+      "updated_at": "2026-12-13T10:42:29.893+00:00",
+      "candidate_id": "VN-BR-0213",
+      "candidate_name": "Luceravensenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "levoracalcenta.in",
+      "com_domain": "levoracalcenta.com",
+      "updated_at": "2026-12-13T10:42:29.893+00:00",
+      "candidate_id": "VN-BR-0214",
+      "candidate_name": "Levoracalcenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "livaramirravia.in",
+      "com_domain": "livaramirravia.com",
+      "updated_at": "2026-12-13T10:42:29.893+00:00",
+      "candidate_id": "VN-BR-0215",
+      "candidate_name": "Livaramirravia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "lorenasoltoria.in",
+      "com_domain": "lorenasoltoria.com",
+      "updated_at": "2026-12-13T10:42:29.893+00:00",
+      "candidate_id": "VN-BR-0216",
+      "candidate_name": "Lorenasoltoria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "lunerarelastra.in",
+      "com_domain": "lunerarelastra.com",
+      "updated_at": "2026-12-13T10:42:29.893+00:00",
+      "candidate_id": "VN-BR-0217",
+      "candidate_name": "Lunerarelastra",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "lusenaviavia.in",
+      "com_domain": "lusenaviavia.com",
+      "updated_at": "2026-12-13T10:42:29.893+00:00",
+      "candidate_id": "VN-BR-0218",
+      "candidate_name": "Lusenaviavia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "laveranurvanta.in",
+      "com_domain": "laveranurvanta.com",
+      "updated_at": "2026-12-13T10:42:29.893+00:00",
+      "candidate_id": "VN-BR-0219",
+      "candidate_name": "Laveranurvanta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "lenoracormora.in",
+      "com_domain": "lenoracormora.com",
+      "updated_at": "2026-12-13T10:42:29.893+00:00",
+      "candidate_id": "VN-BR-0220",
+      "candidate_name": "Lenoracormora",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "lumiravalnexa.in",
+      "com_domain": "lumiravalnexa.com",
+      "updated_at": "2026-12-13T10:42:29.893+00:00",
+      "candidate_id": "VN-BR-0221",
+      "candidate_name": "Lumiravalnexa",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "livenasernelle.in",
+      "com_domain": "livenasernelle.com",
+      "updated_at": "2026-12-13T10:42:29.893+00:00",
+      "candidate_id": "VN-BR-0222",
+      "candidate_name": "Livenasernelle",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "liorasolnelle.in",
+      "com_domain": "liorasolnelle.com",
+      "updated_at": "2026-12-13T10:42:29.893+00:00",
+      "candidate_id": "VN-BR-0223",
+      "candidate_name": "Liorasolnelle",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "lumenareldria.in",
+      "com_domain": "lumenareldria.com",
+      "updated_at": "2026-12-13T10:42:29.893+00:00",
+      "candidate_id": "VN-BR-0224",
+      "candidate_name": "Lumenareldria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "luceravialume.in",
+      "com_domain": "luceravialume.com",
+      "updated_at": "2026-12-13T10:42:29.893+00:00",
+      "candidate_id": "VN-BR-0225",
+      "candidate_name": "Luceravialume",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "levoranursenta.in",
+      "com_domain": "levoranursenta.com",
+      "updated_at": "2026-12-13T10:42:29.893+00:00",
+      "candidate_id": "VN-BR-0226",
+      "candidate_name": "Levoranursenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "livaracorcenta.in",
+      "com_domain": "livaracorcenta.com",
+      "updated_at": "2026-12-13T10:42:29.893+00:00",
+      "candidate_id": "VN-BR-0227",
+      "candidate_name": "Livaracorcenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "lorenavalravia.in",
+      "com_domain": "lorenavalravia.com",
+      "updated_at": "2026-12-13T10:42:29.893+00:00",
+      "candidate_id": "VN-BR-0228",
+      "candidate_name": "Lorenavalravia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "lunerasertoria.in",
+      "com_domain": "lunerasertoria.com",
+      "updated_at": "2026-12-13T10:42:29.893+00:00",
+      "candidate_id": "VN-BR-0229",
+      "candidate_name": "Lunerasertoria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "lusenacenastra.in",
+      "com_domain": "lusenacenastra.com",
+      "updated_at": "2026-12-13T10:42:29.893+00:00",
+      "candidate_id": "VN-BR-0230",
+      "candidate_name": "Lusenacenastra",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "laveranavvia.in",
+      "com_domain": "laveranavvia.com",
+      "updated_at": "2026-12-13T10:42:29.893+00:00",
+      "candidate_id": "VN-BR-0231",
+      "candidate_name": "Laveranavvia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "lenoravenvanta.in",
+      "com_domain": "lenoravenvanta.com",
+      "updated_at": "2026-12-13T10:42:29.893+00:00",
+      "candidate_id": "VN-BR-0232",
+      "candidate_name": "Lenoravenvanta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "lumiracalmora.in",
+      "com_domain": "lumiracalmora.com",
+      "updated_at": "2026-12-13T10:42:29.893+00:00",
+      "candidate_id": "VN-BR-0233",
+      "candidate_name": "Lumiracalmora",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "livenamirnexa.in",
+      "com_domain": "livenamirnexa.com",
+      "updated_at": "2026-12-13T10:42:29.893+00:00",
+      "candidate_id": "VN-BR-0234",
+      "candidate_name": "Livenamirnexa",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "lioravalnexa.in",
+      "com_domain": "lioravalnexa.com",
+      "updated_at": "2026-12-13T10:42:29.893+00:00",
+      "candidate_id": "VN-BR-0235",
+      "candidate_name": "Lioravalnexa",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "lumenasernelle.in",
+      "com_domain": "lumenasernelle.com",
+      "updated_at": "2026-12-13T10:42:29.893+00:00",
+      "candidate_id": "VN-BR-0236",
+      "candidate_name": "Lumenasernelle",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "luceracendria.in",
+      "com_domain": "luceracendria.com",
+      "updated_at": "2026-12-13T10:42:29.893+00:00",
+      "candidate_id": "VN-BR-0237",
+      "candidate_name": "Luceracendria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "levoranavlume.in",
+      "com_domain": "levoranavlume.com",
+      "updated_at": "2026-12-13T10:42:29.893+00:00",
+      "candidate_id": "VN-BR-0238",
+      "candidate_name": "Levoranavlume",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "livaravensenta.in",
+      "com_domain": "livaravensenta.com",
+      "updated_at": "2026-12-13T10:42:29.893+00:00",
+      "candidate_id": "VN-BR-0239",
+      "candidate_name": "Livaravensenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "lorenacalcenta.in",
+      "com_domain": "lorenacalcenta.com",
+      "updated_at": "2026-12-13T10:42:29.893+00:00",
+      "candidate_id": "VN-BR-0240",
+      "candidate_name": "Lorenacalcenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "luneramirravia.in",
+      "com_domain": "luneramirravia.com",
+      "updated_at": "2026-12-13T10:42:29.893+00:00",
+      "candidate_id": "VN-BR-0241",
+      "candidate_name": "Luneramirravia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "lusenasoltoria.in",
+      "com_domain": "lusenasoltoria.com",
+      "updated_at": "2026-12-13T10:42:29.893+00:00",
+      "candidate_id": "VN-BR-0242",
+      "candidate_name": "Lusenasoltoria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "laverarelastra.in",
+      "com_domain": "laverarelastra.com",
+      "updated_at": "2026-12-13T10:42:29.893+00:00",
+      "candidate_id": "VN-BR-0243",
+      "candidate_name": "Laverarelastra",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "lenoraviavia.in",
+      "com_domain": "lenoraviavia.com",
+      "updated_at": "2026-12-13T10:42:29.893+00:00",
+      "candidate_id": "VN-BR-0244",
+      "candidate_name": "Lenoraviavia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "lumiranurvanta.in",
+      "com_domain": "lumiranurvanta.com",
+      "updated_at": "2026-12-13T10:42:29.893+00:00",
+      "candidate_id": "VN-BR-0245",
+      "candidate_name": "Lumiranurvanta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "livenacormora.in",
+      "com_domain": "livenacormora.com",
+      "updated_at": "2026-12-13T10:42:29.893+00:00",
+      "candidate_id": "VN-BR-0246",
+      "candidate_name": "Livenacormora",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "lioracalmora.in",
+      "com_domain": "lioracalmora.com",
+      "updated_at": "2026-12-13T10:42:29.893+00:00",
+      "candidate_id": "VN-BR-0247",
+      "candidate_name": "Lioracalmora",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "lumenamirnexa.in",
+      "com_domain": "lumenamirnexa.com",
+      "updated_at": "2026-12-13T10:42:29.893+00:00",
+      "candidate_id": "VN-BR-0248",
+      "candidate_name": "Lumenamirnexa",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "lucerasolnelle.in",
+      "com_domain": "lucerasolnelle.com",
+      "updated_at": "2026-12-13T10:42:29.893+00:00",
+      "candidate_id": "VN-BR-0249",
+      "candidate_name": "Lucerasolnelle",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "levorareldria.in",
+      "com_domain": "levorareldria.com",
+      "updated_at": "2026-12-13T10:42:29.893+00:00",
+      "candidate_id": "VN-BR-0250",
+      "candidate_name": "Levorareldria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "livaravialume.in",
+      "com_domain": "livaravialume.com",
+      "updated_at": "2026-12-13T10:42:29.893+00:00",
+      "candidate_id": "VN-BR-0251",
+      "candidate_name": "Livaravialume",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "lorenanursenta.in",
+      "com_domain": "lorenanursenta.com",
+      "updated_at": "2026-12-13T10:42:29.893+00:00",
+      "candidate_id": "VN-BR-0252",
+      "candidate_name": "Lorenanursenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "luneracorcenta.in",
+      "com_domain": "luneracorcenta.com",
+      "updated_at": "2026-12-13T10:42:32.394+00:00",
+      "candidate_id": "VN-BR-0253",
+      "candidate_name": "Luneracorcenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "lusenavalravia.in",
+      "com_domain": "lusenavalravia.com",
+      "updated_at": "2026-12-13T10:42:32.394+00:00",
+      "candidate_id": "VN-BR-0254",
+      "candidate_name": "Lusenavalravia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "laverasertoria.in",
+      "com_domain": "laverasertoria.com",
+      "updated_at": "2026-12-13T10:42:32.394+00:00",
+      "candidate_id": "VN-BR-0255",
+      "candidate_name": "Laverasertoria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "lenoracenastra.in",
+      "com_domain": "lenoracenastra.com",
+      "updated_at": "2026-12-13T10:42:32.394+00:00",
+      "candidate_id": "VN-BR-0256",
+      "candidate_name": "Lenoracenastra",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "lumiranavvia.in",
+      "com_domain": "lumiranavvia.com",
+      "updated_at": "2026-12-13T10:42:32.394+00:00",
+      "candidate_id": "VN-BR-0257",
+      "candidate_name": "Lumiranavvia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "livenavenvanta.in",
+      "com_domain": "livenavenvanta.com",
+      "updated_at": "2026-12-13T10:42:32.394+00:00",
+      "candidate_id": "VN-BR-0258",
+      "candidate_name": "Livenavenvanta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "lioranurvanta.in",
+      "com_domain": "lioranurvanta.com",
+      "updated_at": "2026-12-13T10:42:32.394+00:00",
+      "candidate_id": "VN-BR-0259",
+      "candidate_name": "Lioranurvanta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "lumenacormora.in",
+      "com_domain": "lumenacormora.com",
+      "updated_at": "2026-12-13T10:42:32.394+00:00",
+      "candidate_id": "VN-BR-0260",
+      "candidate_name": "Lumenacormora",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "luceravalnexa.in",
+      "com_domain": "luceravalnexa.com",
+      "updated_at": "2026-12-13T10:42:32.394+00:00",
+      "candidate_id": "VN-BR-0261",
+      "candidate_name": "Luceravalnexa",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "levorasernelle.in",
+      "com_domain": "levorasernelle.com",
+      "updated_at": "2026-12-13T10:42:32.394+00:00",
+      "candidate_id": "VN-BR-0262",
+      "candidate_name": "Levorasernelle",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "livaracendria.in",
+      "com_domain": "livaracendria.com",
+      "updated_at": "2026-12-13T10:42:32.394+00:00",
+      "candidate_id": "VN-BR-0263",
+      "candidate_name": "Livaracendria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "lorenanavlume.in",
+      "com_domain": "lorenanavlume.com",
+      "updated_at": "2026-12-13T10:42:32.394+00:00",
+      "candidate_id": "VN-BR-0264",
+      "candidate_name": "Lorenanavlume",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "luneravensenta.in",
+      "com_domain": "luneravensenta.com",
+      "updated_at": "2026-12-13T10:42:32.394+00:00",
+      "candidate_id": "VN-BR-0265",
+      "candidate_name": "Luneravensenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "lusenacalcenta.in",
+      "com_domain": "lusenacalcenta.com",
+      "updated_at": "2026-12-13T10:42:32.394+00:00",
+      "candidate_id": "VN-BR-0266",
+      "candidate_name": "Lusenacalcenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "laveramirravia.in",
+      "com_domain": "laveramirravia.com",
+      "updated_at": "2026-12-13T10:42:32.394+00:00",
+      "candidate_id": "VN-BR-0267",
+      "candidate_name": "Laveramirravia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "lenorasoltoria.in",
+      "com_domain": "lenorasoltoria.com",
+      "updated_at": "2026-12-13T10:42:32.394+00:00",
+      "candidate_id": "VN-BR-0268",
+      "candidate_name": "Lenorasoltoria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "vioracendria.in",
+      "com_domain": "vioracendria.com",
+      "updated_at": "2026-12-13T10:42:32.394+00:00",
+      "candidate_id": "VN-BR-0269",
+      "candidate_name": "Vioracendria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "velenanavlume.in",
+      "com_domain": "velenanavlume.com",
+      "updated_at": "2026-12-13T10:42:32.394+00:00",
+      "candidate_id": "VN-BR-0270",
+      "candidate_name": "Velenanavlume",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "valoravensenta.in",
+      "com_domain": "valoravensenta.com",
+      "updated_at": "2026-12-13T10:42:32.394+00:00",
+      "candidate_id": "VN-BR-0271",
+      "candidate_name": "Valoravensenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "verenacalcenta.in",
+      "com_domain": "verenacalcenta.com",
+      "updated_at": "2026-12-13T10:42:32.394+00:00",
+      "candidate_id": "VN-BR-0272",
+      "candidate_name": "Verenacalcenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "virelamirravia.in",
+      "com_domain": "virelamirravia.com",
+      "updated_at": "2026-12-13T10:42:32.394+00:00",
+      "candidate_id": "VN-BR-0273",
+      "candidate_name": "Virelamirravia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "vitorasoltoria.in",
+      "com_domain": "vitorasoltoria.com",
+      "updated_at": "2026-12-13T10:42:32.394+00:00",
+      "candidate_id": "VN-BR-0274",
+      "candidate_name": "Vitorasoltoria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "venararelastra.in",
+      "com_domain": "venararelastra.com",
+      "updated_at": "2026-12-13T10:42:32.394+00:00",
+      "candidate_id": "VN-BR-0275",
+      "candidate_name": "Venararelastra",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "vayoraviavia.in",
+      "com_domain": "vayoraviavia.com",
+      "updated_at": "2026-12-13T10:42:32.394+00:00",
+      "candidate_id": "VN-BR-0276",
+      "candidate_name": "Vayoraviavia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "viremanurvanta.in",
+      "com_domain": "viremanurvanta.com",
+      "updated_at": "2026-12-13T10:42:32.394+00:00",
+      "candidate_id": "VN-BR-0277",
+      "candidate_name": "Viremanurvanta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "valenacormora.in",
+      "com_domain": "valenacormora.com",
+      "updated_at": "2026-12-13T10:42:32.394+00:00",
+      "candidate_id": "VN-BR-0278",
+      "candidate_name": "Valenacormora",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "vesoravalnexa.in",
+      "com_domain": "vesoravalnexa.com",
+      "updated_at": "2026-12-13T10:42:32.394+00:00",
+      "candidate_id": "VN-BR-0279",
+      "candidate_name": "Vesoravalnexa",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "vionerasernelle.in",
+      "com_domain": "vionerasernelle.com",
+      "updated_at": "2026-12-13T10:42:32.394+00:00",
+      "candidate_id": "VN-BR-0280",
+      "candidate_name": "Vionerasernelle",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "viorasolnelle.in",
+      "com_domain": "viorasolnelle.com",
+      "updated_at": "2026-12-13T10:42:32.394+00:00",
+      "candidate_id": "VN-BR-0281",
+      "candidate_name": "Viorasolnelle",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "velenareldria.in",
+      "com_domain": "velenareldria.com",
+      "updated_at": "2026-12-13T10:42:32.394+00:00",
+      "candidate_id": "VN-BR-0282",
+      "candidate_name": "Velenareldria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "valoravialume.in",
+      "com_domain": "valoravialume.com",
+      "updated_at": "2026-12-13T10:42:32.394+00:00",
+      "candidate_id": "VN-BR-0283",
+      "candidate_name": "Valoravialume",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "verenanursenta.in",
+      "com_domain": "verenanursenta.com",
+      "updated_at": "2026-12-13T10:42:32.394+00:00",
+      "candidate_id": "VN-BR-0284",
+      "candidate_name": "Verenanursenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "virelacorcenta.in",
+      "com_domain": "virelacorcenta.com",
+      "updated_at": "2026-12-13T10:42:32.394+00:00",
+      "candidate_id": "VN-BR-0285",
+      "candidate_name": "Virelacorcenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "vitoravalravia.in",
+      "com_domain": "vitoravalravia.com",
+      "updated_at": "2026-12-13T10:42:32.394+00:00",
+      "candidate_id": "VN-BR-0286",
+      "candidate_name": "Vitoravalravia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "venarasertoria.in",
+      "com_domain": "venarasertoria.com",
+      "updated_at": "2026-12-13T10:42:32.394+00:00",
+      "candidate_id": "VN-BR-0287",
+      "candidate_name": "Venarasertoria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "vayoracenastra.in",
+      "com_domain": "vayoracenastra.com",
+      "updated_at": "2026-12-13T10:42:32.394+00:00",
+      "candidate_id": "VN-BR-0288",
+      "candidate_name": "Vayoracenastra",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "viremanavvia.in",
+      "com_domain": "viremanavvia.com",
+      "updated_at": "2026-12-13T10:42:32.394+00:00",
+      "candidate_id": "VN-BR-0289",
+      "candidate_name": "Viremanavvia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "valenavenvanta.in",
+      "com_domain": "valenavenvanta.com",
+      "updated_at": "2026-12-13T10:42:32.394+00:00",
+      "candidate_id": "VN-BR-0290",
+      "candidate_name": "Valenavenvanta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "vesoracalmora.in",
+      "com_domain": "vesoracalmora.com",
+      "updated_at": "2026-12-13T10:42:32.394+00:00",
+      "candidate_id": "VN-BR-0291",
+      "candidate_name": "Vesoracalmora",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "vioneramirnexa.in",
+      "com_domain": "vioneramirnexa.com",
+      "updated_at": "2026-12-13T10:42:32.394+00:00",
+      "candidate_id": "VN-BR-0292",
+      "candidate_name": "Vioneramirnexa",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "vioravalnexa.in",
+      "com_domain": "vioravalnexa.com",
+      "updated_at": "2026-12-13T10:42:32.394+00:00",
+      "candidate_id": "VN-BR-0293",
+      "candidate_name": "Vioravalnexa",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "velenasernelle.in",
+      "com_domain": "velenasernelle.com",
+      "updated_at": "2026-12-13T10:42:32.394+00:00",
+      "candidate_id": "VN-BR-0294",
+      "candidate_name": "Velenasernelle",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "valoracendria.in",
+      "com_domain": "valoracendria.com",
+      "updated_at": "2026-12-13T10:42:32.394+00:00",
+      "candidate_id": "VN-BR-0295",
+      "candidate_name": "Valoracendria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "verenanavlume.in",
+      "com_domain": "verenanavlume.com",
+      "updated_at": "2026-12-13T10:42:32.394+00:00",
+      "candidate_id": "VN-BR-0296",
+      "candidate_name": "Verenanavlume",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "virelavensenta.in",
+      "com_domain": "virelavensenta.com",
+      "updated_at": "2026-12-13T10:42:32.394+00:00",
+      "candidate_id": "VN-BR-0297",
+      "candidate_name": "Virelavensenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "vitoracalcenta.in",
+      "com_domain": "vitoracalcenta.com",
+      "updated_at": "2026-12-13T10:42:32.394+00:00",
+      "candidate_id": "VN-BR-0298",
+      "candidate_name": "Vitoracalcenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "venaramirravia.in",
+      "com_domain": "venaramirravia.com",
+      "updated_at": "2026-12-13T10:42:32.394+00:00",
+      "candidate_id": "VN-BR-0299",
+      "candidate_name": "Venaramirravia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "vayorasoltoria.in",
+      "com_domain": "vayorasoltoria.com",
+      "updated_at": "2026-12-13T10:42:32.394+00:00",
+      "candidate_id": "VN-BR-0300",
+      "candidate_name": "Vayorasoltoria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "viremarelastra.in",
+      "com_domain": "viremarelastra.com",
+      "updated_at": "2026-12-13T10:42:32.394+00:00",
+      "candidate_id": "VN-BR-0301",
+      "candidate_name": "Viremarelastra",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "valenaviavia.in",
+      "com_domain": "valenaviavia.com",
+      "updated_at": "2026-12-13T10:42:32.394+00:00",
+      "candidate_id": "VN-BR-0302",
+      "candidate_name": "Valenaviavia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "vesoranurvanta.in",
+      "com_domain": "vesoranurvanta.com",
+      "updated_at": "2026-12-13T10:42:34.31+00:00",
+      "candidate_id": "VN-BR-0303",
+      "candidate_name": "Vesoranurvanta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "vioneracormora.in",
+      "com_domain": "vioneracormora.com",
+      "updated_at": "2026-12-13T10:42:34.31+00:00",
+      "candidate_id": "VN-BR-0304",
+      "candidate_name": "Vioneracormora",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "vioracalmora.in",
+      "com_domain": "vioracalmora.com",
+      "updated_at": "2026-12-13T10:42:34.31+00:00",
+      "candidate_id": "VN-BR-0305",
+      "candidate_name": "Vioracalmora",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "velenamirnexa.in",
+      "com_domain": "velenamirnexa.com",
+      "updated_at": "2026-12-13T10:42:34.31+00:00",
+      "candidate_id": "VN-BR-0306",
+      "candidate_name": "Velenamirnexa",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "valorasolnelle.in",
+      "com_domain": "valorasolnelle.com",
+      "updated_at": "2026-12-13T10:42:34.31+00:00",
+      "candidate_id": "VN-BR-0307",
+      "candidate_name": "Valorasolnelle",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "verenareldria.in",
+      "com_domain": "verenareldria.com",
+      "updated_at": "2026-12-13T10:42:34.31+00:00",
+      "candidate_id": "VN-BR-0308",
+      "candidate_name": "Verenareldria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "virelavialume.in",
+      "com_domain": "virelavialume.com",
+      "updated_at": "2026-12-13T10:42:34.31+00:00",
+      "candidate_id": "VN-BR-0309",
+      "candidate_name": "Virelavialume",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "vitoranursenta.in",
+      "com_domain": "vitoranursenta.com",
+      "updated_at": "2026-12-13T10:42:34.31+00:00",
+      "candidate_id": "VN-BR-0310",
+      "candidate_name": "Vitoranursenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "venaracorcenta.in",
+      "com_domain": "venaracorcenta.com",
+      "updated_at": "2026-12-13T10:42:34.31+00:00",
+      "candidate_id": "VN-BR-0311",
+      "candidate_name": "Venaracorcenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "vayoravalravia.in",
+      "com_domain": "vayoravalravia.com",
+      "updated_at": "2026-12-13T10:42:34.31+00:00",
+      "candidate_id": "VN-BR-0312",
+      "candidate_name": "Vayoravalravia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "viremasertoria.in",
+      "com_domain": "viremasertoria.com",
+      "updated_at": "2026-12-13T10:42:34.31+00:00",
+      "candidate_id": "VN-BR-0313",
+      "candidate_name": "Viremasertoria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "valenacenastra.in",
+      "com_domain": "valenacenastra.com",
+      "updated_at": "2026-12-13T10:42:34.31+00:00",
+      "candidate_id": "VN-BR-0314",
+      "candidate_name": "Valenacenastra",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "vesoranavvia.in",
+      "com_domain": "vesoranavvia.com",
+      "updated_at": "2026-12-13T10:42:34.31+00:00",
+      "candidate_id": "VN-BR-0315",
+      "candidate_name": "Vesoranavvia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "vioneravenvanta.in",
+      "com_domain": "vioneravenvanta.com",
+      "updated_at": "2026-12-13T10:42:34.31+00:00",
+      "candidate_id": "VN-BR-0316",
+      "candidate_name": "Vioneravenvanta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "vioranurvanta.in",
+      "com_domain": "vioranurvanta.com",
+      "updated_at": "2026-12-13T10:42:34.31+00:00",
+      "candidate_id": "VN-BR-0317",
+      "candidate_name": "Vioranurvanta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "velenacormora.in",
+      "com_domain": "velenacormora.com",
+      "updated_at": "2026-12-13T10:42:34.31+00:00",
+      "candidate_id": "VN-BR-0318",
+      "candidate_name": "Velenacormora",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "valoravalnexa.in",
+      "com_domain": "valoravalnexa.com",
+      "updated_at": "2026-12-13T10:42:34.31+00:00",
+      "candidate_id": "VN-BR-0319",
+      "candidate_name": "Valoravalnexa",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "verenasernelle.in",
+      "com_domain": "verenasernelle.com",
+      "updated_at": "2026-12-13T10:42:34.31+00:00",
+      "candidate_id": "VN-BR-0320",
+      "candidate_name": "Verenasernelle",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "virelacendria.in",
+      "com_domain": "virelacendria.com",
+      "updated_at": "2026-12-13T10:42:34.31+00:00",
+      "candidate_id": "VN-BR-0321",
+      "candidate_name": "Virelacendria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "vitoranavlume.in",
+      "com_domain": "vitoranavlume.com",
+      "updated_at": "2026-12-13T10:42:34.31+00:00",
+      "candidate_id": "VN-BR-0322",
+      "candidate_name": "Vitoranavlume",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "venaravensenta.in",
+      "com_domain": "venaravensenta.com",
+      "updated_at": "2026-12-13T10:42:34.31+00:00",
+      "candidate_id": "VN-BR-0323",
+      "candidate_name": "Venaravensenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "vayoracalcenta.in",
+      "com_domain": "vayoracalcenta.com",
+      "updated_at": "2026-12-13T10:42:34.31+00:00",
+      "candidate_id": "VN-BR-0324",
+      "candidate_name": "Vayoracalcenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "viremamirravia.in",
+      "com_domain": "viremamirravia.com",
+      "updated_at": "2026-12-13T10:42:34.31+00:00",
+      "candidate_id": "VN-BR-0325",
+      "candidate_name": "Viremamirravia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "valenasoltoria.in",
+      "com_domain": "valenasoltoria.com",
+      "updated_at": "2026-12-13T10:42:34.31+00:00",
+      "candidate_id": "VN-BR-0326",
+      "candidate_name": "Valenasoltoria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "relioracendria.in",
+      "com_domain": "relioracendria.com",
+      "updated_at": "2026-12-13T10:42:34.31+00:00",
+      "candidate_id": "VN-BR-0327",
+      "candidate_name": "Relioracendria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "renovanavlume.in",
+      "com_domain": "renovanavlume.com",
+      "updated_at": "2026-12-13T10:42:34.31+00:00",
+      "candidate_id": "VN-BR-0328",
+      "candidate_name": "Renovanavlume",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "ravenavensenta.in",
+      "com_domain": "ravenavensenta.com",
+      "updated_at": "2026-12-13T10:42:34.31+00:00",
+      "candidate_id": "VN-BR-0329",
+      "candidate_name": "Ravenavensenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "rioracalcenta.in",
+      "com_domain": "rioracalcenta.com",
+      "updated_at": "2026-12-13T10:42:34.31+00:00",
+      "candidate_id": "VN-BR-0330",
+      "candidate_name": "Rioracalcenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "rovenamirravia.in",
+      "com_domain": "rovenamirravia.com",
+      "updated_at": "2026-12-13T10:42:34.31+00:00",
+      "candidate_id": "VN-BR-0331",
+      "candidate_name": "Rovenamirravia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "revirasoltoria.in",
+      "com_domain": "revirasoltoria.com",
+      "updated_at": "2026-12-13T10:42:34.31+00:00",
+      "candidate_id": "VN-BR-0332",
+      "candidate_name": "Revirasoltoria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "relenarelastra.in",
+      "com_domain": "relenarelastra.com",
+      "updated_at": "2026-12-13T10:42:34.31+00:00",
+      "candidate_id": "VN-BR-0333",
+      "candidate_name": "Relenarelastra",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "rosenaviavia.in",
+      "com_domain": "rosenaviavia.com",
+      "updated_at": "2026-12-13T10:42:34.31+00:00",
+      "candidate_id": "VN-BR-0334",
+      "candidate_name": "Rosenaviavia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "rivenanurvanta.in",
+      "com_domain": "rivenanurvanta.com",
+      "updated_at": "2026-12-13T10:42:34.31+00:00",
+      "candidate_id": "VN-BR-0335",
+      "candidate_name": "Rivenanurvanta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "raviracormora.in",
+      "com_domain": "raviracormora.com",
+      "updated_at": "2026-12-13T10:42:34.31+00:00",
+      "candidate_id": "VN-BR-0336",
+      "candidate_name": "Raviracormora",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "relyravalnexa.in",
+      "com_domain": "relyravalnexa.com",
+      "updated_at": "2026-12-13T10:42:34.31+00:00",
+      "candidate_id": "VN-BR-0337",
+      "candidate_name": "Relyravalnexa",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "renarasernelle.in",
+      "com_domain": "renarasernelle.com",
+      "updated_at": "2026-12-13T10:42:34.31+00:00",
+      "candidate_id": "VN-BR-0338",
+      "candidate_name": "Renarasernelle",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "reliorasolnelle.in",
+      "com_domain": "reliorasolnelle.com",
+      "updated_at": "2026-12-13T10:42:34.31+00:00",
+      "candidate_id": "VN-BR-0339",
+      "candidate_name": "Reliorasolnelle",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "renovareldria.in",
+      "com_domain": "renovareldria.com",
+      "updated_at": "2026-12-13T10:42:34.31+00:00",
+      "candidate_id": "VN-BR-0340",
+      "candidate_name": "Renovareldria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "ravenavialume.in",
+      "com_domain": "ravenavialume.com",
+      "updated_at": "2026-12-13T10:42:34.31+00:00",
+      "candidate_id": "VN-BR-0341",
+      "candidate_name": "Ravenavialume",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "rioranursenta.in",
+      "com_domain": "rioranursenta.com",
+      "updated_at": "2026-12-13T10:42:34.31+00:00",
+      "candidate_id": "VN-BR-0342",
+      "candidate_name": "Rioranursenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "rovenacorcenta.in",
+      "com_domain": "rovenacorcenta.com",
+      "updated_at": "2026-12-13T10:42:34.31+00:00",
+      "candidate_id": "VN-BR-0343",
+      "candidate_name": "Rovenacorcenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "reviravalravia.in",
+      "com_domain": "reviravalravia.com",
+      "updated_at": "2026-12-13T10:42:34.31+00:00",
+      "candidate_id": "VN-BR-0344",
+      "candidate_name": "Reviravalravia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "relenasertoria.in",
+      "com_domain": "relenasertoria.com",
+      "updated_at": "2026-12-13T10:42:34.31+00:00",
+      "candidate_id": "VN-BR-0345",
+      "candidate_name": "Relenasertoria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "rosenacenastra.in",
+      "com_domain": "rosenacenastra.com",
+      "updated_at": "2026-12-13T10:42:34.31+00:00",
+      "candidate_id": "VN-BR-0346",
+      "candidate_name": "Rosenacenastra",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "rivenanavvia.in",
+      "com_domain": "rivenanavvia.com",
+      "updated_at": "2026-12-13T10:42:34.31+00:00",
+      "candidate_id": "VN-BR-0347",
+      "candidate_name": "Rivenanavvia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "raviravenvanta.in",
+      "com_domain": "raviravenvanta.com",
+      "updated_at": "2026-12-13T10:42:34.31+00:00",
+      "candidate_id": "VN-BR-0348",
+      "candidate_name": "Raviravenvanta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "relyracalmora.in",
+      "com_domain": "relyracalmora.com",
+      "updated_at": "2026-12-13T10:42:34.31+00:00",
+      "candidate_id": "VN-BR-0349",
+      "candidate_name": "Relyracalmora",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "renaramirnexa.in",
+      "com_domain": "renaramirnexa.com",
+      "updated_at": "2026-12-13T10:42:34.31+00:00",
+      "candidate_id": "VN-BR-0350",
+      "candidate_name": "Renaramirnexa",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "relioravalnexa.in",
+      "com_domain": "relioravalnexa.com",
+      "updated_at": "2026-12-13T10:42:34.31+00:00",
+      "candidate_id": "VN-BR-0351",
+      "candidate_name": "Relioravalnexa",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "renovasernelle.in",
+      "com_domain": "renovasernelle.com",
+      "updated_at": "2026-12-13T10:42:34.31+00:00",
+      "candidate_id": "VN-BR-0352",
+      "candidate_name": "Renovasernelle",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "ravenacendria.in",
+      "com_domain": "ravenacendria.com",
+      "updated_at": "2026-12-13T10:42:37.933+00:00",
+      "candidate_id": "VN-BR-0353",
+      "candidate_name": "Ravenacendria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "rioranavlume.in",
+      "com_domain": "rioranavlume.com",
+      "updated_at": "2026-12-13T10:42:37.933+00:00",
+      "candidate_id": "VN-BR-0354",
+      "candidate_name": "Rioranavlume",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "rovenavensenta.in",
+      "com_domain": "rovenavensenta.com",
+      "updated_at": "2026-12-13T10:42:37.933+00:00",
+      "candidate_id": "VN-BR-0355",
+      "candidate_name": "Rovenavensenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "reviracalcenta.in",
+      "com_domain": "reviracalcenta.com",
+      "updated_at": "2026-12-13T10:42:37.933+00:00",
+      "candidate_id": "VN-BR-0356",
+      "candidate_name": "Reviracalcenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "relenamirravia.in",
+      "com_domain": "relenamirravia.com",
+      "updated_at": "2026-12-13T10:42:37.933+00:00",
+      "candidate_id": "VN-BR-0357",
+      "candidate_name": "Relenamirravia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "rosenasoltoria.in",
+      "com_domain": "rosenasoltoria.com",
+      "updated_at": "2026-12-13T10:42:37.933+00:00",
+      "candidate_id": "VN-BR-0358",
+      "candidate_name": "Rosenasoltoria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "rivenarelastra.in",
+      "com_domain": "rivenarelastra.com",
+      "updated_at": "2026-12-13T10:42:37.933+00:00",
+      "candidate_id": "VN-BR-0359",
+      "candidate_name": "Rivenarelastra",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "raviraviavia.in",
+      "com_domain": "raviraviavia.com",
+      "updated_at": "2026-12-13T10:42:37.933+00:00",
+      "candidate_id": "VN-BR-0360",
+      "candidate_name": "Raviraviavia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "relyranurvanta.in",
+      "com_domain": "relyranurvanta.com",
+      "updated_at": "2026-12-13T10:42:37.933+00:00",
+      "candidate_id": "VN-BR-0361",
+      "candidate_name": "Relyranurvanta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "renaracormora.in",
+      "com_domain": "renaracormora.com",
+      "updated_at": "2026-12-13T10:42:37.933+00:00",
+      "candidate_id": "VN-BR-0362",
+      "candidate_name": "Renaracormora",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "relioracalmora.in",
+      "com_domain": "relioracalmora.com",
+      "updated_at": "2026-12-13T10:42:37.933+00:00",
+      "candidate_id": "VN-BR-0363",
+      "candidate_name": "Relioracalmora",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "renovamirnexa.in",
+      "com_domain": "renovamirnexa.com",
+      "updated_at": "2026-12-13T10:42:37.933+00:00",
+      "candidate_id": "VN-BR-0364",
+      "candidate_name": "Renovamirnexa",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "ravenasolnelle.in",
+      "com_domain": "ravenasolnelle.com",
+      "updated_at": "2026-12-13T10:42:37.933+00:00",
+      "candidate_id": "VN-BR-0365",
+      "candidate_name": "Ravenasolnelle",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "riorareldria.in",
+      "com_domain": "riorareldria.com",
+      "updated_at": "2026-12-13T10:42:37.933+00:00",
+      "candidate_id": "VN-BR-0366",
+      "candidate_name": "Riorareldria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "rovenavialume.in",
+      "com_domain": "rovenavialume.com",
+      "updated_at": "2026-12-13T10:42:37.933+00:00",
+      "candidate_id": "VN-BR-0367",
+      "candidate_name": "Rovenavialume",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "reviranursenta.in",
+      "com_domain": "reviranursenta.com",
+      "updated_at": "2026-12-13T10:42:37.933+00:00",
+      "candidate_id": "VN-BR-0368",
+      "candidate_name": "Reviranursenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "relenacorcenta.in",
+      "com_domain": "relenacorcenta.com",
+      "updated_at": "2026-12-13T10:42:37.933+00:00",
+      "candidate_id": "VN-BR-0369",
+      "candidate_name": "Relenacorcenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "rosenavalravia.in",
+      "com_domain": "rosenavalravia.com",
+      "updated_at": "2026-12-13T10:42:37.933+00:00",
+      "candidate_id": "VN-BR-0370",
+      "candidate_name": "Rosenavalravia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "rivenasertoria.in",
+      "com_domain": "rivenasertoria.com",
+      "updated_at": "2026-12-13T10:42:37.933+00:00",
+      "candidate_id": "VN-BR-0371",
+      "candidate_name": "Rivenasertoria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "raviracenastra.in",
+      "com_domain": "raviracenastra.com",
+      "updated_at": "2026-12-13T10:42:37.933+00:00",
+      "candidate_id": "VN-BR-0372",
+      "candidate_name": "Raviracenastra",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "relyranavvia.in",
+      "com_domain": "relyranavvia.com",
+      "updated_at": "2026-12-13T10:42:37.933+00:00",
+      "candidate_id": "VN-BR-0373",
+      "candidate_name": "Relyranavvia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "renaravenvanta.in",
+      "com_domain": "renaravenvanta.com",
+      "updated_at": "2026-12-13T10:42:37.933+00:00",
+      "candidate_id": "VN-BR-0374",
+      "candidate_name": "Renaravenvanta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "relioranurvanta.in",
+      "com_domain": "relioranurvanta.com",
+      "updated_at": "2026-12-13T10:42:37.933+00:00",
+      "candidate_id": "VN-BR-0375",
+      "candidate_name": "Relioranurvanta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "renovacormora.in",
+      "com_domain": "renovacormora.com",
+      "updated_at": "2026-12-13T10:42:37.933+00:00",
+      "candidate_id": "VN-BR-0376",
+      "candidate_name": "Renovacormora",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "ravenavalnexa.in",
+      "com_domain": "ravenavalnexa.com",
+      "updated_at": "2026-12-13T10:42:37.933+00:00",
+      "candidate_id": "VN-BR-0377",
+      "candidate_name": "Ravenavalnexa",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "riorasernelle.in",
+      "com_domain": "riorasernelle.com",
+      "updated_at": "2026-12-13T10:42:37.933+00:00",
+      "candidate_id": "VN-BR-0378",
+      "candidate_name": "Riorasernelle",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "rovenacendria.in",
+      "com_domain": "rovenacendria.com",
+      "updated_at": "2026-12-13T10:42:37.933+00:00",
+      "candidate_id": "VN-BR-0379",
+      "candidate_name": "Rovenacendria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "reviranavlume.in",
+      "com_domain": "reviranavlume.com",
+      "updated_at": "2026-12-13T10:42:37.933+00:00",
+      "candidate_id": "VN-BR-0380",
+      "candidate_name": "Reviranavlume",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "relenavensenta.in",
+      "com_domain": "relenavensenta.com",
+      "updated_at": "2026-12-13T10:42:37.933+00:00",
+      "candidate_id": "VN-BR-0381",
+      "candidate_name": "Relenavensenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "rosenacalcenta.in",
+      "com_domain": "rosenacalcenta.com",
+      "updated_at": "2026-12-13T10:42:37.933+00:00",
+      "candidate_id": "VN-BR-0382",
+      "candidate_name": "Rosenacalcenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "rivenamirravia.in",
+      "com_domain": "rivenamirravia.com",
+      "updated_at": "2026-12-13T10:42:37.933+00:00",
+      "candidate_id": "VN-BR-0383",
+      "candidate_name": "Rivenamirravia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "ravirasoltoria.in",
+      "com_domain": "ravirasoltoria.com",
+      "updated_at": "2026-12-13T10:42:37.933+00:00",
+      "candidate_id": "VN-BR-0384",
+      "candidate_name": "Ravirasoltoria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "nuviacendria.in",
+      "com_domain": "nuviacendria.com",
+      "updated_at": "2026-12-13T10:42:37.933+00:00",
+      "candidate_id": "VN-BR-0385",
+      "candidate_name": "Nuviacendria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "neoranavlume.in",
+      "com_domain": "neoranavlume.com",
+      "updated_at": "2026-12-13T10:42:37.933+00:00",
+      "candidate_id": "VN-BR-0386",
+      "candidate_name": "Neoranavlume",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "naviravensenta.in",
+      "com_domain": "naviravensenta.com",
+      "updated_at": "2026-12-13T10:42:37.933+00:00",
+      "candidate_id": "VN-BR-0387",
+      "candidate_name": "Naviravensenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "novenacalcenta.in",
+      "com_domain": "novenacalcenta.com",
+      "updated_at": "2026-12-13T10:42:37.933+00:00",
+      "candidate_id": "VN-BR-0388",
+      "candidate_name": "Novenacalcenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "nurelamirravia.in",
+      "com_domain": "nurelamirravia.com",
+      "updated_at": "2026-12-13T10:42:37.933+00:00",
+      "candidate_id": "VN-BR-0389",
+      "candidate_name": "Nurelamirravia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "nivorasoltoria.in",
+      "com_domain": "nivorasoltoria.com",
+      "updated_at": "2026-12-13T10:42:37.933+00:00",
+      "candidate_id": "VN-BR-0390",
+      "candidate_name": "Nivorasoltoria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "nexorarelastra.in",
+      "com_domain": "nexorarelastra.com",
+      "updated_at": "2026-12-13T10:42:37.933+00:00",
+      "candidate_id": "VN-BR-0391",
+      "candidate_name": "Nexorarelastra",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "nuveraviavia.in",
+      "com_domain": "nuveraviavia.com",
+      "updated_at": "2026-12-13T10:42:37.933+00:00",
+      "candidate_id": "VN-BR-0392",
+      "candidate_name": "Nuveraviavia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "neloranurvanta.in",
+      "com_domain": "neloranurvanta.com",
+      "updated_at": "2026-12-13T10:42:37.933+00:00",
+      "candidate_id": "VN-BR-0393",
+      "candidate_name": "Neloranurvanta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "norenacormora.in",
+      "com_domain": "norenacormora.com",
+      "updated_at": "2026-12-13T10:42:37.933+00:00",
+      "candidate_id": "VN-BR-0394",
+      "candidate_name": "Norenacormora",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "nuvoravalnexa.in",
+      "com_domain": "nuvoravalnexa.com",
+      "updated_at": "2026-12-13T10:42:37.933+00:00",
+      "candidate_id": "VN-BR-0395",
+      "candidate_name": "Nuvoravalnexa",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "nerivasernelle.in",
+      "com_domain": "nerivasernelle.com",
+      "updated_at": "2026-12-13T10:42:37.933+00:00",
+      "candidate_id": "VN-BR-0396",
+      "candidate_name": "Nerivasernelle",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "nuviasolnelle.in",
+      "com_domain": "nuviasolnelle.com",
+      "updated_at": "2026-12-13T10:42:37.933+00:00",
+      "candidate_id": "VN-BR-0397",
+      "candidate_name": "Nuviasolnelle",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "neorareldria.in",
+      "com_domain": "neorareldria.com",
+      "updated_at": "2026-12-13T10:42:37.933+00:00",
+      "candidate_id": "VN-BR-0398",
+      "candidate_name": "Neorareldria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "naviravialume.in",
+      "com_domain": "naviravialume.com",
+      "updated_at": "2026-12-13T10:42:37.933+00:00",
+      "candidate_id": "VN-BR-0399",
+      "candidate_name": "Naviravialume",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "novenanursenta.in",
+      "com_domain": "novenanursenta.com",
+      "updated_at": "2026-12-13T10:42:37.933+00:00",
+      "candidate_id": "VN-BR-0400",
+      "candidate_name": "Novenanursenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "nurelacorcenta.in",
+      "com_domain": "nurelacorcenta.com",
+      "updated_at": "2026-12-13T10:42:37.933+00:00",
+      "candidate_id": "VN-BR-0401",
+      "candidate_name": "Nurelacorcenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "nivoravalravia.in",
+      "com_domain": "nivoravalravia.com",
+      "updated_at": "2026-12-13T10:42:37.933+00:00",
+      "candidate_id": "VN-BR-0402",
+      "candidate_name": "Nivoravalravia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "nexorasertoria.in",
+      "com_domain": "nexorasertoria.com",
+      "updated_at": "2026-12-13T10:42:40.944+00:00",
+      "candidate_id": "VN-BR-0403",
+      "candidate_name": "Nexorasertoria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "nuveracenastra.in",
+      "com_domain": "nuveracenastra.com",
+      "updated_at": "2026-12-13T10:42:40.944+00:00",
+      "candidate_id": "VN-BR-0404",
+      "candidate_name": "Nuveracenastra",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "neloranavvia.in",
+      "com_domain": "neloranavvia.com",
+      "updated_at": "2026-12-13T10:42:40.944+00:00",
+      "candidate_id": "VN-BR-0405",
+      "candidate_name": "Neloranavvia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "norenavenvanta.in",
+      "com_domain": "norenavenvanta.com",
+      "updated_at": "2026-12-13T10:42:40.944+00:00",
+      "candidate_id": "VN-BR-0406",
+      "candidate_name": "Norenavenvanta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "nuvoracalmora.in",
+      "com_domain": "nuvoracalmora.com",
+      "updated_at": "2026-12-13T10:42:40.944+00:00",
+      "candidate_id": "VN-BR-0407",
+      "candidate_name": "Nuvoracalmora",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "nerivamirnexa.in",
+      "com_domain": "nerivamirnexa.com",
+      "updated_at": "2026-12-13T10:42:40.944+00:00",
+      "candidate_id": "VN-BR-0408",
+      "candidate_name": "Nerivamirnexa",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "nuviavalnexa.in",
+      "com_domain": "nuviavalnexa.com",
+      "updated_at": "2026-12-13T10:42:40.944+00:00",
+      "candidate_id": "VN-BR-0409",
+      "candidate_name": "Nuviavalnexa",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "neorasernelle.in",
+      "com_domain": "neorasernelle.com",
+      "updated_at": "2026-12-13T10:42:40.944+00:00",
+      "candidate_id": "VN-BR-0410",
+      "candidate_name": "Neorasernelle",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "naviracendria.in",
+      "com_domain": "naviracendria.com",
+      "updated_at": "2026-12-13T10:42:40.944+00:00",
+      "candidate_id": "VN-BR-0411",
+      "candidate_name": "Naviracendria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "novenanavlume.in",
+      "com_domain": "novenanavlume.com",
+      "updated_at": "2026-12-13T10:42:40.944+00:00",
+      "candidate_id": "VN-BR-0412",
+      "candidate_name": "Novenanavlume",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "nurelavensenta.in",
+      "com_domain": "nurelavensenta.com",
+      "updated_at": "2026-12-13T10:42:40.944+00:00",
+      "candidate_id": "VN-BR-0413",
+      "candidate_name": "Nurelavensenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "nivoracalcenta.in",
+      "com_domain": "nivoracalcenta.com",
+      "updated_at": "2026-12-13T10:42:40.944+00:00",
+      "candidate_id": "VN-BR-0414",
+      "candidate_name": "Nivoracalcenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "nexoramirravia.in",
+      "com_domain": "nexoramirravia.com",
+      "updated_at": "2026-12-13T10:42:40.944+00:00",
+      "candidate_id": "VN-BR-0415",
+      "candidate_name": "Nexoramirravia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "nuverasoltoria.in",
+      "com_domain": "nuverasoltoria.com",
+      "updated_at": "2026-12-13T10:42:40.944+00:00",
+      "candidate_id": "VN-BR-0416",
+      "candidate_name": "Nuverasoltoria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "nelorarelastra.in",
+      "com_domain": "nelorarelastra.com",
+      "updated_at": "2026-12-13T10:42:40.944+00:00",
+      "candidate_id": "VN-BR-0417",
+      "candidate_name": "Nelorarelastra",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "norenaviavia.in",
+      "com_domain": "norenaviavia.com",
+      "updated_at": "2026-12-13T10:42:40.944+00:00",
+      "candidate_id": "VN-BR-0418",
+      "candidate_name": "Norenaviavia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "nuvoranurvanta.in",
+      "com_domain": "nuvoranurvanta.com",
+      "updated_at": "2026-12-13T10:42:40.944+00:00",
+      "candidate_id": "VN-BR-0419",
+      "candidate_name": "Nuvoranurvanta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "nerivacormora.in",
+      "com_domain": "nerivacormora.com",
+      "updated_at": "2026-12-13T10:42:40.944+00:00",
+      "candidate_id": "VN-BR-0420",
+      "candidate_name": "Nerivacormora",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "nuviacalmora.in",
+      "com_domain": "nuviacalmora.com",
+      "updated_at": "2026-12-13T10:42:40.944+00:00",
+      "candidate_id": "VN-BR-0421",
+      "candidate_name": "Nuviacalmora",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "neoramirnexa.in",
+      "com_domain": "neoramirnexa.com",
+      "updated_at": "2026-12-13T10:42:40.944+00:00",
+      "candidate_id": "VN-BR-0422",
+      "candidate_name": "Neoramirnexa",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "navirasolnelle.in",
+      "com_domain": "navirasolnelle.com",
+      "updated_at": "2026-12-13T10:42:40.944+00:00",
+      "candidate_id": "VN-BR-0423",
+      "candidate_name": "Navirasolnelle",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "novenareldria.in",
+      "com_domain": "novenareldria.com",
+      "updated_at": "2026-12-13T10:42:40.944+00:00",
+      "candidate_id": "VN-BR-0424",
+      "candidate_name": "Novenareldria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "nurelavialume.in",
+      "com_domain": "nurelavialume.com",
+      "updated_at": "2026-12-13T10:42:40.944+00:00",
+      "candidate_id": "VN-BR-0425",
+      "candidate_name": "Nurelavialume",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "nivoranursenta.in",
+      "com_domain": "nivoranursenta.com",
+      "updated_at": "2026-12-13T10:42:40.944+00:00",
+      "candidate_id": "VN-BR-0426",
+      "candidate_name": "Nivoranursenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "nexoracorcenta.in",
+      "com_domain": "nexoracorcenta.com",
+      "updated_at": "2026-12-13T10:42:40.944+00:00",
+      "candidate_id": "VN-BR-0427",
+      "candidate_name": "Nexoracorcenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "nuveravalravia.in",
+      "com_domain": "nuveravalravia.com",
+      "updated_at": "2026-12-13T10:42:40.944+00:00",
+      "candidate_id": "VN-BR-0428",
+      "candidate_name": "Nuveravalravia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "nelorasertoria.in",
+      "com_domain": "nelorasertoria.com",
+      "updated_at": "2026-12-13T10:42:40.944+00:00",
+      "candidate_id": "VN-BR-0429",
+      "candidate_name": "Nelorasertoria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "norenacenastra.in",
+      "com_domain": "norenacenastra.com",
+      "updated_at": "2026-12-13T10:42:40.944+00:00",
+      "candidate_id": "VN-BR-0430",
+      "candidate_name": "Norenacenastra",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "nuvoranavvia.in",
+      "com_domain": "nuvoranavvia.com",
+      "updated_at": "2026-12-13T10:42:40.944+00:00",
+      "candidate_id": "VN-BR-0431",
+      "candidate_name": "Nuvoranavvia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "nerivavenvanta.in",
+      "com_domain": "nerivavenvanta.com",
+      "updated_at": "2026-12-13T10:42:40.944+00:00",
+      "candidate_id": "VN-BR-0432",
+      "candidate_name": "Nerivavenvanta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "nuvianurvanta.in",
+      "com_domain": "nuvianurvanta.com",
+      "updated_at": "2026-12-13T10:42:40.944+00:00",
+      "candidate_id": "VN-BR-0433",
+      "candidate_name": "Nuvianurvanta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "neoracormora.in",
+      "com_domain": "neoracormora.com",
+      "updated_at": "2026-12-13T10:42:40.944+00:00",
+      "candidate_id": "VN-BR-0434",
+      "candidate_name": "Neoracormora",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "naviravalnexa.in",
+      "com_domain": "naviravalnexa.com",
+      "updated_at": "2026-12-13T10:42:40.944+00:00",
+      "candidate_id": "VN-BR-0435",
+      "candidate_name": "Naviravalnexa",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "novenasernelle.in",
+      "com_domain": "novenasernelle.com",
+      "updated_at": "2026-12-13T10:42:40.944+00:00",
+      "candidate_id": "VN-BR-0436",
+      "candidate_name": "Novenasernelle",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "nurelacendria.in",
+      "com_domain": "nurelacendria.com",
+      "updated_at": "2026-12-13T10:42:40.944+00:00",
+      "candidate_id": "VN-BR-0437",
+      "candidate_name": "Nurelacendria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "nivoranavlume.in",
+      "com_domain": "nivoranavlume.com",
+      "updated_at": "2026-12-13T10:42:40.944+00:00",
+      "candidate_id": "VN-BR-0438",
+      "candidate_name": "Nivoranavlume",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "nexoravensenta.in",
+      "com_domain": "nexoravensenta.com",
+      "updated_at": "2026-12-13T10:42:40.944+00:00",
+      "candidate_id": "VN-BR-0439",
+      "candidate_name": "Nexoravensenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "nuveracalcenta.in",
+      "com_domain": "nuveracalcenta.com",
+      "updated_at": "2026-12-13T10:42:40.944+00:00",
+      "candidate_id": "VN-BR-0440",
+      "candidate_name": "Nuveracalcenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "neloramirravia.in",
+      "com_domain": "neloramirravia.com",
+      "updated_at": "2026-12-13T10:42:40.944+00:00",
+      "candidate_id": "VN-BR-0441",
+      "candidate_name": "Neloramirravia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "norenasoltoria.in",
+      "com_domain": "norenasoltoria.com",
+      "updated_at": "2026-12-13T10:42:40.944+00:00",
+      "candidate_id": "VN-BR-0442",
+      "candidate_name": "Norenasoltoria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "serenacendria.in",
+      "com_domain": "serenacendria.com",
+      "updated_at": "2026-12-13T10:42:40.944+00:00",
+      "candidate_id": "VN-BR-0443",
+      "candidate_name": "Serenacendria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "solenanavlume.in",
+      "com_domain": "solenanavlume.com",
+      "updated_at": "2026-12-13T10:42:40.944+00:00",
+      "candidate_id": "VN-BR-0444",
+      "candidate_name": "Solenanavlume",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "suveravensenta.in",
+      "com_domain": "suveravensenta.com",
+      "updated_at": "2026-12-13T10:42:40.944+00:00",
+      "candidate_id": "VN-BR-0445",
+      "candidate_name": "Suveravensenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "soriacalcenta.in",
+      "com_domain": "soriacalcenta.com",
+      "updated_at": "2026-12-13T10:42:40.944+00:00",
+      "candidate_id": "VN-BR-0446",
+      "candidate_name": "Soriacalcenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "seloramirravia.in",
+      "com_domain": "seloramirravia.com",
+      "updated_at": "2026-12-13T10:42:40.944+00:00",
+      "candidate_id": "VN-BR-0447",
+      "candidate_name": "Seloramirravia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "savenasoltoria.in",
+      "com_domain": "savenasoltoria.com",
+      "updated_at": "2026-12-13T10:42:40.944+00:00",
+      "candidate_id": "VN-BR-0448",
+      "candidate_name": "Savenasoltoria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "serevarelastra.in",
+      "com_domain": "serevarelastra.com",
+      "updated_at": "2026-12-13T10:42:40.944+00:00",
+      "candidate_id": "VN-BR-0449",
+      "candidate_name": "Serevarelastra",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "syloraviavia.in",
+      "com_domain": "syloraviavia.com",
+      "updated_at": "2026-12-13T10:42:40.944+00:00",
+      "candidate_id": "VN-BR-0450",
+      "candidate_name": "Syloraviavia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "sanoranurvanta.in",
+      "com_domain": "sanoranurvanta.com",
+      "updated_at": "2026-12-13T10:42:40.944+00:00",
+      "candidate_id": "VN-BR-0451",
+      "candidate_name": "Sanoranurvanta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "soliracormora.in",
+      "com_domain": "soliracormora.com",
+      "updated_at": "2026-12-13T10:42:40.944+00:00",
+      "candidate_id": "VN-BR-0452",
+      "candidate_name": "Soliracormora",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "suviavalnexa.in",
+      "com_domain": "suviavalnexa.com",
+      "updated_at": "2026-12-13T10:42:42.99+00:00",
+      "candidate_id": "VN-BR-0453",
+      "candidate_name": "Suviavalnexa",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "senarasernelle.in",
+      "com_domain": "senarasernelle.com",
+      "updated_at": "2026-12-13T10:42:42.99+00:00",
+      "candidate_id": "VN-BR-0454",
+      "candidate_name": "Senarasernelle",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "serenasolnelle.in",
+      "com_domain": "serenasolnelle.com",
+      "updated_at": "2026-12-13T10:42:42.99+00:00",
+      "candidate_id": "VN-BR-0455",
+      "candidate_name": "Serenasolnelle",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "solenareldria.in",
+      "com_domain": "solenareldria.com",
+      "updated_at": "2026-12-13T10:42:42.99+00:00",
+      "candidate_id": "VN-BR-0456",
+      "candidate_name": "Solenareldria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "suveravialume.in",
+      "com_domain": "suveravialume.com",
+      "updated_at": "2026-12-13T10:42:42.99+00:00",
+      "candidate_id": "VN-BR-0457",
+      "candidate_name": "Suveravialume",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "sorianursenta.in",
+      "com_domain": "sorianursenta.com",
+      "updated_at": "2026-12-13T10:42:42.99+00:00",
+      "candidate_id": "VN-BR-0458",
+      "candidate_name": "Sorianursenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "seloracorcenta.in",
+      "com_domain": "seloracorcenta.com",
+      "updated_at": "2026-12-13T10:42:42.99+00:00",
+      "candidate_id": "VN-BR-0459",
+      "candidate_name": "Seloracorcenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "savenavalravia.in",
+      "com_domain": "savenavalravia.com",
+      "updated_at": "2026-12-13T10:42:42.99+00:00",
+      "candidate_id": "VN-BR-0460",
+      "candidate_name": "Savenavalravia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "serevasertoria.in",
+      "com_domain": "serevasertoria.com",
+      "updated_at": "2026-12-13T10:42:42.99+00:00",
+      "candidate_id": "VN-BR-0461",
+      "candidate_name": "Serevasertoria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "syloracenastra.in",
+      "com_domain": "syloracenastra.com",
+      "updated_at": "2026-12-13T10:42:42.99+00:00",
+      "candidate_id": "VN-BR-0462",
+      "candidate_name": "Syloracenastra",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "sanoranavvia.in",
+      "com_domain": "sanoranavvia.com",
+      "updated_at": "2026-12-13T11:04:09.386+00:00",
+      "candidate_id": "VN-BR-0463",
+      "candidate_name": "Sanoranavvia",
+      "record_version": 4,
+      "candidate_status": "Not interested"
+    },
+    {
+      "in_domain": "soliravenvanta.in",
+      "com_domain": "soliravenvanta.com",
+      "updated_at": "2026-12-13T10:42:42.99+00:00",
+      "candidate_id": "VN-BR-0464",
+      "candidate_name": "Soliravenvanta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "suviacalmora.in",
+      "com_domain": "suviacalmora.com",
+      "updated_at": "2026-12-13T10:42:42.99+00:00",
+      "candidate_id": "VN-BR-0465",
+      "candidate_name": "Suviacalmora",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "senaramirnexa.in",
+      "com_domain": "senaramirnexa.com",
+      "updated_at": "2026-12-13T10:42:42.99+00:00",
+      "candidate_id": "VN-BR-0466",
+      "candidate_name": "Senaramirnexa",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "serenavalnexa.in",
+      "com_domain": "serenavalnexa.com",
+      "updated_at": "2026-12-13T10:42:42.99+00:00",
+      "candidate_id": "VN-BR-0467",
+      "candidate_name": "Serenavalnexa",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "solenasernelle.in",
+      "com_domain": "solenasernelle.com",
+      "updated_at": "2026-12-13T10:42:42.99+00:00",
+      "candidate_id": "VN-BR-0468",
+      "candidate_name": "Solenasernelle",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "suveracendria.in",
+      "com_domain": "suveracendria.com",
+      "updated_at": "2026-12-13T10:42:42.99+00:00",
+      "candidate_id": "VN-BR-0469",
+      "candidate_name": "Suveracendria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "sorianavlume.in",
+      "com_domain": "sorianavlume.com",
+      "updated_at": "2026-12-13T10:42:42.99+00:00",
+      "candidate_id": "VN-BR-0470",
+      "candidate_name": "Sorianavlume",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "seloravensenta.in",
+      "com_domain": "seloravensenta.com",
+      "updated_at": "2026-12-13T10:42:42.99+00:00",
+      "candidate_id": "VN-BR-0471",
+      "candidate_name": "Seloravensenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "savenacalcenta.in",
+      "com_domain": "savenacalcenta.com",
+      "updated_at": "2026-12-13T10:42:42.99+00:00",
+      "candidate_id": "VN-BR-0472",
+      "candidate_name": "Savenacalcenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "serevamirravia.in",
+      "com_domain": "serevamirravia.com",
+      "updated_at": "2026-12-13T10:42:42.99+00:00",
+      "candidate_id": "VN-BR-0473",
+      "candidate_name": "Serevamirravia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "sylorasoltoria.in",
+      "com_domain": "sylorasoltoria.com",
+      "updated_at": "2026-12-13T10:42:42.99+00:00",
+      "candidate_id": "VN-BR-0474",
+      "candidate_name": "Sylorasoltoria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "sanorarelastra.in",
+      "com_domain": "sanorarelastra.com",
+      "updated_at": "2026-12-13T10:42:42.99+00:00",
+      "candidate_id": "VN-BR-0475",
+      "candidate_name": "Sanorarelastra",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "soliraviavia.in",
+      "com_domain": "soliraviavia.com",
+      "updated_at": "2026-12-13T10:42:42.99+00:00",
+      "candidate_id": "VN-BR-0476",
+      "candidate_name": "Soliraviavia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "suvianurvanta.in",
+      "com_domain": "suvianurvanta.com",
+      "updated_at": "2026-12-13T10:42:42.99+00:00",
+      "candidate_id": "VN-BR-0477",
+      "candidate_name": "Suvianurvanta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "senaracormora.in",
+      "com_domain": "senaracormora.com",
+      "updated_at": "2026-12-13T10:42:42.99+00:00",
+      "candidate_id": "VN-BR-0478",
+      "candidate_name": "Senaracormora",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "serenacalmora.in",
+      "com_domain": "serenacalmora.com",
+      "updated_at": "2026-12-13T10:42:42.99+00:00",
+      "candidate_id": "VN-BR-0479",
+      "candidate_name": "Serenacalmora",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "solenamirnexa.in",
+      "com_domain": "solenamirnexa.com",
+      "updated_at": "2026-12-13T10:42:42.99+00:00",
+      "candidate_id": "VN-BR-0480",
+      "candidate_name": "Solenamirnexa",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "suverasolnelle.in",
+      "com_domain": "suverasolnelle.com",
+      "updated_at": "2026-12-13T10:42:42.99+00:00",
+      "candidate_id": "VN-BR-0481",
+      "candidate_name": "Suverasolnelle",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "soriareldria.in",
+      "com_domain": "soriareldria.com",
+      "updated_at": "2026-12-13T10:42:42.99+00:00",
+      "candidate_id": "VN-BR-0482",
+      "candidate_name": "Soriareldria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "seloravialume.in",
+      "com_domain": "seloravialume.com",
+      "updated_at": "2026-12-13T10:42:42.99+00:00",
+      "candidate_id": "VN-BR-0483",
+      "candidate_name": "Seloravialume",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "savenanursenta.in",
+      "com_domain": "savenanursenta.com",
+      "updated_at": "2026-12-13T10:42:42.99+00:00",
+      "candidate_id": "VN-BR-0484",
+      "candidate_name": "Savenanursenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "serevacorcenta.in",
+      "com_domain": "serevacorcenta.com",
+      "updated_at": "2026-12-13T10:42:42.99+00:00",
+      "candidate_id": "VN-BR-0485",
+      "candidate_name": "Serevacorcenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "syloravalravia.in",
+      "com_domain": "syloravalravia.com",
+      "updated_at": "2026-12-13T10:42:42.99+00:00",
+      "candidate_id": "VN-BR-0486",
+      "candidate_name": "Syloravalravia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "sanorasertoria.in",
+      "com_domain": "sanorasertoria.com",
+      "updated_at": "2026-12-13T10:42:42.99+00:00",
+      "candidate_id": "VN-BR-0487",
+      "candidate_name": "Sanorasertoria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "soliracenastra.in",
+      "com_domain": "soliracenastra.com",
+      "updated_at": "2026-12-13T10:42:42.99+00:00",
+      "candidate_id": "VN-BR-0488",
+      "candidate_name": "Soliracenastra",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "suvianavvia.in",
+      "com_domain": "suvianavvia.com",
+      "updated_at": "2026-12-13T10:42:42.99+00:00",
+      "candidate_id": "VN-BR-0489",
+      "candidate_name": "Suvianavvia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "senaravenvanta.in",
+      "com_domain": "senaravenvanta.com",
+      "updated_at": "2026-12-13T10:42:42.99+00:00",
+      "candidate_id": "VN-BR-0490",
+      "candidate_name": "Senaravenvanta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "serenanurvanta.in",
+      "com_domain": "serenanurvanta.com",
+      "updated_at": "2026-12-13T10:42:42.99+00:00",
+      "candidate_id": "VN-BR-0491",
+      "candidate_name": "Serenanurvanta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "solenacormora.in",
+      "com_domain": "solenacormora.com",
+      "updated_at": "2026-12-13T10:42:42.99+00:00",
+      "candidate_id": "VN-BR-0492",
+      "candidate_name": "Solenacormora",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "suveravalnexa.in",
+      "com_domain": "suveravalnexa.com",
+      "updated_at": "2026-12-13T10:42:42.99+00:00",
+      "candidate_id": "VN-BR-0493",
+      "candidate_name": "Suveravalnexa",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "soriasernelle.in",
+      "com_domain": "soriasernelle.com",
+      "updated_at": "2026-12-13T10:42:42.99+00:00",
+      "candidate_id": "VN-BR-0494",
+      "candidate_name": "Soriasernelle",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "seloracendria.in",
+      "com_domain": "seloracendria.com",
+      "updated_at": "2026-12-13T10:42:42.99+00:00",
+      "candidate_id": "VN-BR-0495",
+      "candidate_name": "Seloracendria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "savenanavlume.in",
+      "com_domain": "savenanavlume.com",
+      "updated_at": "2026-12-13T10:42:42.99+00:00",
+      "candidate_id": "VN-BR-0496",
+      "candidate_name": "Savenanavlume",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "serevavensenta.in",
+      "com_domain": "serevavensenta.com",
+      "updated_at": "2026-12-13T10:42:42.99+00:00",
+      "candidate_id": "VN-BR-0497",
+      "candidate_name": "Serevavensenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "syloracalcenta.in",
+      "com_domain": "syloracalcenta.com",
+      "updated_at": "2026-12-13T10:42:42.99+00:00",
+      "candidate_id": "VN-BR-0498",
+      "candidate_name": "Syloracalcenta",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "sanoramirravia.in",
+      "com_domain": "sanoramirravia.com",
+      "updated_at": "2026-12-13T10:42:42.99+00:00",
+      "candidate_id": "VN-BR-0499",
+      "candidate_name": "Sanoramirravia",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "in_domain": "solirasoltoria.in",
+      "com_domain": "solirasoltoria.com",
+      "updated_at": "2026-12-13T10:42:42.99+00:00",
+      "candidate_id": "VN-BR-0500",
+      "candidate_name": "Solirasoltoria",
+      "record_version": 3,
+      "candidate_status": "Awaiting review"
+    }
+  ]
+}
+
