@@ -50,6 +50,12 @@ Current verified database state on 13 December 2026:
 
 Creative scores are subjective branding assessments, not measured consumer research. Domain availability and acceptable pricing remain mandatory gates, and trademark conflicts remain independent exclusion criteria.
 
+## Database-authoritative registry
+
+The protected Supabase candidate table is the sole source of truth for the naming register. The DPR no longer recreates historical embedded seed candidates when a record has been removed by management.
+
+The 13 December 2026 management reset retains the 10 shortlisted records and adds 490 new, unique, meaning-led candidates beginning with L, V, R, N or S. Every newly generated name is 8-10 letters long, has non-zero provisional researcher ratings, and keeps both `.com` and `.in` explicitly marked as unverified until a live Hostinger check is completed. The active register contains exactly 500 unique names.
+
 ## Release preparation
 
 The release builder replaces only the embedded Brand Discovery CSS and JavaScript inside a controlled DPR file. It does not connect to Supabase:
@@ -61,4 +67,3 @@ node scripts/prepare-international-healthcare-brand-discovery-release.cjs `
 ```
 
 The outer protected page provides a narrow postMessage bridge for approved Brand Discovery actions. The DPR iframe never receives the protected session token or the Hostinger secret.
-
