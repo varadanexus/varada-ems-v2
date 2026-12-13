@@ -164,7 +164,7 @@ create table if not exists public.international_healthcare_brand_domain_monitori
   active_interval_hours integer not null default 168 check (active_interval_hours between 1 and 2160),
   freshness_threshold_hours integer not null default 168 check (freshness_threshold_hours between 1 and 2160),
   maximum_daily_requests integer not null default 500 check (maximum_daily_requests between 1 and 10000),
-  batch_size integer not null default 8 check (batch_size between 1 and 25),
+  batch_size integer not null default 25 check (batch_size between 1 and 25),
   preferred_currency text not null default 'INR' check (preferred_currency ~ '^[A-Z]{3}$'),
   price_change_threshold_percent numeric(7,2) not null default 10 check (price_change_threshold_percent between 0 and 1000),
   monitoring_scope jsonb not null default '{"shortlisted":true,"approved":true,"active":true}'::jsonb check (jsonb_typeof(monitoring_scope)='object'),
@@ -369,7 +369,7 @@ begin
   select jobid into existing_job from cron.job where jobname='international-healthcare-brand-domain-queue';
   if existing_job is not null then perform cron.unschedule(existing_job); end if;
   perform cron.schedule(
-    'international-healthcare-brand-domain-queue','*/5 * * * *',
+    'international-healthcare-brand-domain-queue','* * * * *',
     $job$select net.http_post(
       url:='https://ftejxcycoiagbslnzaab.supabase.co/functions/v1/hostinger-domain-intelligence',
       headers:=jsonb_build_object('Content-Type','application/json','x-brand-cron-secret',(select decrypted_secret from vault.decrypted_secrets where name='international_healthcare_brand_domain_cron' order by created_at desc limit 1)),
@@ -382,4 +382,3 @@ end $$;
 comment on table public.international_healthcare_brand_domain_verifications is 'Append-only Hostinger and manual domain verification evidence for the protected International Healthcare DPR.';
 comment on table public.international_healthcare_brand_domain_current is 'Latest successful registrar result per candidate and TLD. Failed checks never overwrite this table.';
 comment on table public.international_healthcare_brand_domain_jobs is 'Persistent bulk domain verification jobs processed by the secured Edge Function queue worker.';
-
