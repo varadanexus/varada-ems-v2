@@ -487,7 +487,7 @@ async function enqueueMonitoringDue(actor: Actor) {
 async function processQueue(actor: Actor, onlyJobId?: string) {
   if (!onlyJobId) await enqueueMonitoringDue(actor);
   const { data: settings } = await db.from("international_healthcare_brand_domain_monitoring_settings").select("batch_size").eq("document_slug", PROJECT_SLUG).maybeSingle();
-  const batchSize = Math.max(1, Math.min(Number(settings?.batch_size ?? 8), 25));
+  const batchSize = Math.max(1, Math.min(Number(settings?.batch_size ?? 25), 25));
   const worker = `edge:${crypto.randomUUID()}`;
   const { data: claimed, error } = await db.rpc("international_healthcare_brand_claim_job_items", { p_limit: batchSize, p_worker: worker });
   if (error) throw new HttpError(500, "The verification queue could not be claimed.", "queue_claim_failed");
@@ -495,7 +495,7 @@ async function processQueue(actor: Actor, onlyJobId?: string) {
   const groups = new Map<string, any[]>();
   for (const item of items) { const key = `${item.job_id}:${item.candidate_id}`; groups.set(key, [...(groups.get(key) ?? []), item]); }
   const touchedJobs = new Set<string>();
-  for (const group of groups.values()) {
+  const processGroup = async (group: any[]) => {
     const first = group[0]; touchedJobs.add(first.job_id);
     try {
       const result = await verifyCandidate({ id: first.candidate_id, name: first.candidate_name, comDomain: group.find((item: any) => item.tld === "com")?.domain, inDomain: group.find((item: any) => item.tld === "in")?.domain }, group.map((item: any) => item.tld), actor, actor.system ? "scheduled" : "bulk");
@@ -513,6 +513,10 @@ async function processQueue(actor: Actor, onlyJobId?: string) {
         }).eq("id", item.id);
       }
     }
+  };
+  const pendingGroups = [...groups.values()];
+  for (let index = 0; index < pendingGroups.length; index += 3) {
+    await Promise.all(pendingGroups.slice(index, index + 3).map(processGroup));
   }
   for (const jobId of touchedJobs) await db.rpc("international_healthcare_brand_refresh_job", { p_job_id: jobId });
   return { claimed: items.length, jobs: [...touchedJobs] };
@@ -602,4 +606,3 @@ Deno.serve(async (req) => {
     return json(req, { ok: false, error: typed.message, code: typed.code }, typed.status);
   }
 });
-
