@@ -1,0 +1,86 @@
+{
+  "created_at": "2026-12-13T21:35:00+05:30",
+  "purpose": "Additional non-shortlisted compound removals required to maintain exactly 500 after new shortlist decisions occurred during the single-word replacement. Shortlisted records excluded.",
+  "removed_count": 13,
+  "records": [
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1440",
+      "candidate_name": "SanoLight",
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1439",
+      "candidate_name": "SoliAlly",
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1438",
+      "candidate_name": "SuviHeal",
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1437",
+      "candidate_name": "SenaBridge",
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1436",
+      "candidate_name": "SylanPulse",
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1435",
+      "candidate_name": "SanoHealth",
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1434",
+      "candidate_name": "SelorEase",
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1433",
+      "candidate_name": "SaviPulse",
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1432",
+      "candidate_name": "SolenReach",
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1431",
+      "candidate_name": "SuviEase",
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1430",
+      "candidate_name": "SolenLink",
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1429",
+      "candidate_name": "SuvenFlow",
+      "candidate_status": "Awaiting review"
+    },
+    {
+      "updated_at": "2026-12-13T11:14:01.880278+00:00",
+      "candidate_id": "VN-BR-1428",
+      "candidate_name": "SanorWise",
+      "candidate_status": "Awaiting review"
+    }
+  ]
+}
+
