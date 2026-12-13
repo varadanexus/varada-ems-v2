@@ -46,11 +46,11 @@
 
   async function inject(source){
     if(!isLocalPreview())return source;
+    try{window.localStorage.removeItem(STORAGE_KEY)}catch{}
     const bundle=await loadBundle();
     if(!bundle)return source;
 
-    let previewState={};
-    try{previewState=JSON.parse(window.localStorage.getItem(STORAGE_KEY)||'{}')}catch{previewState={}}
+    const previewState={};
 
     let html=source;
     const permanentlyIntegrated=source.includes('VN_BRAND_DISCOVERY_PERMANENT');
@@ -63,7 +63,7 @@
     html=insertOnce(
       html,
       'const pageTitles={',
-      "masterPage('brand-discovery','Brand discovery and naming register','NAMING CONTROL · RESEARCH · MANAGEMENT DECISION','C8','<div id=\"vnBrandDiscoveryRoot\"></div>');\n    const pageTitles={",
+      "masterPage('brand-discovery','Brand discovery and naming register','NAMING CONTROL � RESEARCH � MANAGEMENT DECISION','C8','<div id=\"vnBrandDiscoveryRoot\"></div>');\n    const pageTitles={",
       'page creation'
     );
     html=insertOnce(
@@ -94,14 +94,6 @@
     return html;
   }
 
-  window.addEventListener('message',event=>{
-    if(!isLocalPreview()||event.source!==document.getElementById('dprFrame')?.contentWindow)return;
-    if(event.data?.type!=='vn-brand-preview-state'||typeof event.data.value!=='string')return;
-    try{
-      JSON.parse(event.data.value);
-      window.localStorage.setItem(STORAGE_KEY,event.data.value);
-    }catch(error){console.warn('Ignored invalid Brand Discovery preview state.',error)}
-  });
-
   window.VNBrandDiscoveryPreview={isLocalPreview,inject,storageKey:STORAGE_KEY};
 })();
+
