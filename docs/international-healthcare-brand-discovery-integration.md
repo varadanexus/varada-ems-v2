@@ -46,10 +46,13 @@ Current verified database state on 13 December 2026:
 
 - 500 unique candidate records.
 - 500 candidates with non-zero subjective researcher ratings.
-- 32 shortlisted candidates preserved without alteration.
+- 32 shortlisted candidate names and management decisions preserved.
 - 245 new single-word acronym candidates, with 49 names each beginning with L, V, R, N and S.
 - All 245 new candidates are 8-10 letters long and include a full healthcare-oriented acronym expansion and brand meaning.
 - All 490 exact domains for the new candidates (`.com` and `.in`) were live-checked as available and recorded with immutable verification evidence and current-domain rows.
+- A comprehensive exact-domain audit permanently removed 63 non-shortlisted candidates with only one available domain and 11 non-shortlisted candidates that failed the two-domain gate. They were replaced one-for-one with 74 unique single-word acronym candidates whose exact `.com` and `.in` were both live-verified as available.
+- All 468 non-shortlisted candidates now have both exact domains available in current verification evidence. Across the full register, 493 of 500 candidates have both domains available; the remaining seven are protected shortlisted names retained under the founder's explicit instruction.
+- Domain-current integrity was checked against each candidate's exact stored `.com` and `.in`; no mismatched current-domain rows remain.
 - Existing management records are retained; archive actions never delete candidate event history.
 
 Creative scores are subjective branding assessments, not measured consumer research. Domain availability and acceptable pricing remain mandatory gates, and trademark conflicts remain independent exclusion criteria.
@@ -58,7 +61,7 @@ Creative scores are subjective branding assessments, not measured consumer resea
 
 The protected Supabase candidate table is the sole source of truth for the naming register. The DPR no longer recreates historical embedded seed candidates when a record has been removed by management.
 
-The 13 December 2026 management reset retains all 32 shortlisted records unchanged. Non-shortlisted compound candidates were replaced with 245 unique, single-word, meaning-led healthcare acronyms beginning with L, V, R, N or S. Each new name is 8-10 letters long, has non-zero provisional researcher ratings, and had both exact `.com` and `.in` domains live-verified as available at the recorded check time. The active register contains exactly 500 unique names. Domain availability is time-sensitive and is not guaranteed until registration is completed.
+The 13 December 2026 management reset retains all 32 shortlisted names and decisions. Non-shortlisted compound candidates were replaced with unique, single-word, meaning-led healthcare acronyms beginning with L, V, R, N or S. Each replacement name is 8-10 letters long, has non-zero provisional researcher ratings, and had both exact `.com` and `.in` domains live-verified as available at the recorded check time. The active register contains exactly 500 unique names, and no non-shortlisted candidate remains unless both exact domains are available. Domain availability is time-sensitive and is not guaranteed until registration is completed.
 
 ## Release preparation
 
@@ -71,3 +74,4 @@ node scripts/prepare-international-healthcare-brand-discovery-release.cjs `
 ```
 
 The outer protected page provides a narrow postMessage bridge for approved Brand Discovery actions. The DPR iframe never receives the protected session token or the Hostinger secret.
+
