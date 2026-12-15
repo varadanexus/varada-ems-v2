@@ -8,7 +8,8 @@
 - Published document version: `39`
 - Published document SHA-256: `708bad8ca30b2eb838847e997d902597882bb89d09bb09781a746fdbd8cfa4c7`
 - Edge Function: `hostinger-domain-intelligence`, version `4`
-- The existing `sandbox="allow-scripts allow-modals"`, CSP, authentication, watermarking, permissions, print controls and access restrictions remain unchanged.
+- The existing `sandbox="allow-scripts allow-modals"`, CSP, authentication, permissions, print controls and access restrictions remain unchanged.
+- The protected DPR wrapper adds a repeating `CONFIDENTIAL` watermark paired with the signed-in user's identity. The same attribution remains visible in presentation, print/PDF and protected downloaded copies.
 
 ## Database-first persistence
 
@@ -74,4 +75,3 @@ node scripts/prepare-international-healthcare-brand-discovery-release.cjs `
 ```
 
 The outer protected page provides a narrow postMessage bridge for approved Brand Discovery actions. The DPR iframe never receives the protected session token or the Hostinger secret.
-
